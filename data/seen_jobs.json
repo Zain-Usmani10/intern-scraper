@@ -145,7 +145,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.qualcomm.com/careers/job/446721064018": {
           "title": "FY27 Intern - Machine Learning Compiler & Performance Engineering Intern - Canada (16 months)",
@@ -973,13 +973,21 @@
           "country": "Canada",
           "first_seen": "2026-11-11",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.skyworksinc.com/job/RF-&amp;-Semiconductor-Test-Engineering-Co-Op-%28Jan-Dec-2027%29/78405-en_US": {
           "title": "RF & Semiconductor Test Engineering Co-Op (Jan-Dec 2027)",
           "location": "",
           "country": "Canada",
           "first_seen": "2026-11-23",
+          "last_seen": "2026-11-30",
+          "missed_runs": 0
+        },
+        "https://careers.skyworksinc.com/job/Business-Analyst-Co-Op-AI%2C-Python-&amp;-Automation/78404-en_US": {
+          "title": "Business Analyst Co-Op - AI, Python & Automation",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-11-30",
           "last_seen": "2026-11-30",
           "missed_runs": 0
         }
@@ -1585,8 +1593,7 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         }
-      },
-      "broken_runs": 1
+      }
     },
     "Avidbots": {
       "failures": 0,
@@ -1743,7 +1750,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-SCM-Data-Analyst-ON/1449998233": {
           "title": "Student Intern, SCM Data Analyst",
@@ -2001,7 +2008,7 @@
     "Thales Canada": {
       "failures": 0,
       "seen": {},
-      "broken_runs": 1
+      "broken_runs": 2
     },
     "Lockheed Martin Canada": {
       "failures": 0,
@@ -2996,6 +3003,13 @@
       "location": "Montreal (St. Laurent)",
       "country": "",
       "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556"
+    },
+    {
+      "company": "Skyworks",
+      "title": "Business Analyst Co-Op - AI, Python & Automation",
+      "location": "",
+      "country": "Canada",
+      "url": "https://careers.skyworksinc.com/job/Business-Analyst-Co-Op-AI%2C-Python-&amp;-Automation/78404-en_US"
     }
   ],
   "last_email_slot": "2026-11-30T08:30:00-05:00",
