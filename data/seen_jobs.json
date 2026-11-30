@@ -1,7 +1,7 @@
 {
   "companies": {
     "Qualcomm": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://careers.qualcomm.com/careers/job/446721862429": {
           "title": "FY27 Intern - AI Software Engineering Co-op - Canada (4 months)",
@@ -386,7 +386,7 @@
       "seen": {}
     },
     "OPG": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "NXP": {
@@ -1055,7 +1055,7 @@
           "country": "Canada",
           "first_seen": "2026-11-23",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -1300,7 +1300,7 @@
       }
     },
     "Infineon": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Renesas": {
@@ -1543,7 +1543,8 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Linamar": {
       "failures": 0,
@@ -1562,7 +1563,7 @@
           "country": "Canada",
           "first_seen": "2026-11-27",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -1591,7 +1592,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
@@ -1626,7 +1627,8 @@
     },
     "ecobee": {
       "failures": 0,
-      "seen": {}
+      "seen": {},
+      "broken_runs": 1
     },
     "D-Wave": {
       "failures": 0,
@@ -1694,7 +1696,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Supply-Chain-Management-Strategic-Sourcing-Value-Creation-ON/1454907033": {
           "title": "Student Intern, Supply Chain Management | Strategic Sourcing | Value Creation",
@@ -1766,7 +1768,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-SCM-Data-Scientist-ON/1442072133": {
           "title": "Student Intern, SCM Data Scientist",
@@ -1782,7 +1784,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-SCM-Data-Analyst-ON/1449998233": {
           "title": "Student Intern, SCM Data Analyst",
@@ -1948,16 +1950,7 @@
     },
     "Siemens": {
       "failures": 0,
-      "seen": {
-        "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523351": {
-          "title": "B2B Marketing Student - Jan 2027 - April 2027",
-          "location": "",
-          "country": "Canada",
-          "first_seen": "2026-11-10",
-          "last_seen": "2026-11-27",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "ABB": {
       "failures": 0,
@@ -2072,7 +2065,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=216d347b-2abb-43e8-8fbc-268adecf0aa3": {
           "title": "Engineering Student - FPGA Designer - Winter 2027",
@@ -2080,7 +2073,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=a1b3ef37-d94c-490b-b779-2f19d5eb884d": {
           "title": "Engineering Student - Radiofrequency - Winter 2027",
@@ -2096,7 +2089,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=f87390fd-73d1-4e9d-8431-174633462d18": {
           "title": "Engineering Student - Electronic Manufacturing - Winter 2027",
@@ -2104,7 +2097,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=4620a5ce-7260-4d2c-bb1a-d6beff72610e": {
           "title": "Engineering Student - Electronics Production and AI&T - Winter 2027",
@@ -2112,7 +2105,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=934fbc92-ebb2-4ca3-9e7e-139a39855511": {
           "title": "Engineering Student - Electronics Production and AI&T - Winter 2027",
@@ -2120,7 +2113,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0": {
           "title": "Engineering Student - Python Test Data Processing - Winter 2027",
@@ -2128,7 +2121,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=080ac9a6-c9f4-4d51-bcf6-b4085e35e941": {
           "title": "Engineering Student - Digital Electronics Test Station Design - Winter 2027",
@@ -2136,7 +2129,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=f0e69c62-7bd2-48e9-b3d5-e419027d2712": {
           "title": "Engineering Student - Systems - Winter 2027",
@@ -2152,7 +2145,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=38d976f8-97b0-44e6-9bb9-d9d8589b8f79": {
           "title": "Engineering Student - DevOps - Winter 2027",
@@ -2160,7 +2153,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=a76fc83c-7852-43cf-a5c7-1951f9b04cf4": {
           "title": "Engineering student - Industrial Engineering - Winter 2027",
@@ -2168,7 +2161,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-27",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f": {
           "title": "Engineering Student – AI/ML Specialist - Winter 2027",
