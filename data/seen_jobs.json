@@ -906,8 +906,7 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         }
-      },
-      "broken_runs": 1
+      }
     },
     "Skyworks": {
       "failures": 0,
@@ -1980,8 +1979,7 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         }
-      },
-      "broken_runs": 1
+      }
     },
     "Thales Canada": {
       "failures": 0,
@@ -2937,6 +2935,14 @@
           "first_seen": "2026-11-26",
           "last_seen": "2026-11-30",
           "missed_runs": 0
+        },
+        "https://jobs.bombardier.com/job/Intern%2C-in-Engineering-Aircraft-Integrator-Global-75008000-%28Winter-2027%29/15595-en_US": {
+          "title": "Intern, in Engineering - Aircraft Integrator Global 7500/8000 (Winter 2027)",
+          "location": "St-Laurent, QC, CAN,",
+          "country": "Canada",
+          "first_seen": "2026-11-30",
+          "last_seen": "2026-11-30",
+          "missed_runs": 0
         }
       }
     },
@@ -2951,7 +2957,15 @@
   },
   "last_heartbeat": "2026-11-30",
   "telegram_queue": [],
-  "email_queue": [],
+  "email_queue": [
+    {
+      "company": "Bombardier",
+      "title": "Intern, in Engineering - Aircraft Integrator Global 7500/8000 (Winter 2027)",
+      "location": "St-Laurent, QC, CAN,",
+      "country": "Canada",
+      "url": "https://jobs.bombardier.com/job/Intern%2C-in-Engineering-Aircraft-Integrator-Global-75008000-%28Winter-2027%29/15595-en_US"
+    }
+  ],
   "last_email_slot": "2026-11-30T08:30:00-05:00",
   "pending_alerts": []
 }
