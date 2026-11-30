@@ -145,7 +145,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-11-30",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.qualcomm.com/careers/job/446721064018": {
           "title": "FY27 Intern - Machine Learning Compiler & Performance Engineering Intern - Canada (16 months)",
@@ -169,7 +169,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.qualcomm.com/careers/job/446721989047": {
           "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
@@ -776,7 +776,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Stagiaire-en-maintenance--Maintenance-Intern_R0148370": {
           "title": "Stagiaire en maintenance/ Maintenance Intern",
@@ -973,7 +973,7 @@
           "country": "Canada",
           "first_seen": "2026-11-11",
           "last_seen": "2026-11-30",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.skyworksinc.com/job/RF-&amp;-Semiconductor-Test-Engineering-Co-Op-%28Jan-Dec-2027%29/78405-en_US": {
           "title": "RF & Semiconductor Test Engineering Co-Op (Jan-Dec 2027)",
@@ -1295,7 +1295,7 @@
           "country": "Canada",
           "first_seen": "2026-11-12",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1750,7 +1750,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-30",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-SCM-Data-Analyst-ON/1449998233": {
           "title": "Student Intern, SCM Data Analyst",
@@ -2003,12 +2003,12 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Thales Canada": {
       "failures": 0,
-      "seen": {},
-      "broken_runs": 2
+      "seen": {}
     },
     "Lockheed Martin Canada": {
       "failures": 0,
@@ -2311,7 +2311,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.bombardier.com/job/Intern%2C-Organizational-Learning-&amp;-Development-%28Winter-2027%29/16301-en_US": {
           "title": "Intern, Organizational Learning & Development (Winter 2027)",
@@ -2831,7 +2831,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-30",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.bombardier.com/job/Intern%2C-Project-Engineering-New-development-%28Winter-2027%29/15386-en_US": {
           "title": "Intern, Project Engineering - New development (Winter 2027)",
