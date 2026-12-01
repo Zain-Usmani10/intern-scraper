@@ -1,7 +1,7 @@
 {
   "companies": {
     "Qualcomm": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://careers.qualcomm.com/careers/job/446721862429": {
           "title": "FY27 Intern - AI Software Engineering Co-op - Canada (4 months)",
@@ -49,7 +49,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-01",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.qualcomm.com/careers/job/446721876037": {
           "title": "FY27 Intern - Camera Systems Internship - Canada (16 months)",
@@ -169,7 +169,7 @@
           "country": "Canada",
           "first_seen": "2026-11-06",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.qualcomm.com/careers/job/446722003454": {
           "title": "FY27 Intern - Software Validation Engineering Internship - Canada (16 months)",
@@ -1000,8 +1000,7 @@
           "last_seen": "2026-12-01",
           "missed_runs": 0
         }
-      },
-      "broken_runs": 2
+      }
     },
     "Aptiv": {
       "failures": 0,
@@ -1508,7 +1507,16 @@
     },
     "Ford": {
       "failures": 0,
-      "seen": {}
+      "seen": {
+        "https://www.careers.ford.com/en/job/oakville/manufacturing-engineering-intern/48560/104049562704": {
+          "title": "Manufacturing Engineering Intern",
+          "location": "Oakville, Ontario",
+          "country": "Canada",
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01",
+          "missed_runs": 0
+        }
+      }
     },
     "Rockwell Automation": {
       "failures": 0,
@@ -1839,6 +1847,14 @@
           "first_seen": "2026-11-30",
           "last_seen": "2026-12-01",
           "missed_runs": 0
+        },
+        "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Program-Management-ON/1453951233": {
+          "title": "Student Intern, Program Management",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01",
+          "missed_runs": 0
         }
       }
     },
@@ -2036,7 +2052,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.smartrecruiters.com/GDMSI/744000147511629": {
           "title": "Co-op Winter 2027 - Software Engineering - 4-8 months",
@@ -2510,7 +2526,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.bombardier.com/job/Intern%2C-Charge-and-Dynamics-Technical-Engineering-%28Winter-2027%29/15920-en_US": {
           "title": "Intern, Charge and Dynamics - Technical Engineering (Winter 2027)",
@@ -2701,7 +2717,22 @@
   },
   "last_heartbeat": "2026-12-01",
   "telegram_queue": [],
-  "email_queue": [],
+  "email_queue": [
+    {
+      "company": "Ford",
+      "title": "Manufacturing Engineering Intern",
+      "location": "Oakville, Ontario",
+      "country": "Canada",
+      "url": "https://www.careers.ford.com/en/job/oakville/manufacturing-engineering-intern/48560/104049562704"
+    },
+    {
+      "company": "Celestica",
+      "title": "Student Intern, Program Management",
+      "location": "",
+      "country": "Canada",
+      "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Program-Management-ON/1453951233"
+    }
+  ],
   "last_email_slot": "2026-12-01T08:30:00-05:00",
   "pending_alerts": []
 }
