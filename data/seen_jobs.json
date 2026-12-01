@@ -1,7 +1,7 @@
 {
   "companies": {
     "Qualcomm": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://careers.qualcomm.com/careers/job/446721862429": {
           "title": "FY27 Intern - AI Software Engineering Co-op - Canada (4 months)",
@@ -139,14 +139,6 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         },
-        "https://careers.qualcomm.com/careers/job/446721143440": {
-          "title": "FY27 Intern - Low Power AI Software Development Internship - Canada (16 months)",
-          "location": "Markham, ON, Canada",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-11-30",
-          "missed_runs": 3
-        },
         "https://careers.qualcomm.com/careers/job/446721064018": {
           "title": "FY27 Intern - Machine Learning Compiler & Performance Engineering Intern - Canada (16 months)",
           "location": "Markham, ON, Canada",
@@ -169,7 +161,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-11-30",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.qualcomm.com/careers/job/446721989047": {
           "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
@@ -786,14 +778,6 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         },
-        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Bid-Management-intern--Winter-2027--12months-_R0146871": {
-          "title": "Bid Management intern (Winter 2027, 12months)",
-          "location": "Toronto, Ontario, Canada",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-11-30",
-          "missed_runs": 3
-        },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Stagiaire-en-maintenance--Maintenance-Intern_R0148370": {
           "title": "Stagiaire en maintenance/ Maintenance Intern",
           "location": "Varennes, Quebec, Canada",
@@ -1296,14 +1280,6 @@
           "first_seen": "2026-11-12",
           "last_seen": "2026-11-30",
           "missed_runs": 0
-        },
-        "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Analog-Design-Engineering-Intern_R267446": {
-          "title": "Analog Design Engineering Intern",
-          "location": "Canada, Ottawa",
-          "country": "Canada",
-          "first_seen": "2026-11-12",
-          "last_seen": "2026-11-30",
-          "missed_runs": 3
         }
       }
     },
@@ -2312,14 +2288,6 @@
           "last_seen": "2026-11-30",
           "missed_runs": 0
         },
-        "https://jobs.bombardier.com/job/Intern%2C-Organizational-Learning-Processes-and-Tools-Project-Management-%28Winter-2027%29/16251-en_US": {
-          "title": "Intern, Organizational Learning Processes and Tools Project Management (Winter 2027)",
-          "location": "Mississauga, ON, CAN, L5S 1W1",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-11-30",
-          "missed_runs": 3
-        },
         "https://jobs.bombardier.com/job/Intern%2C-Organizational-Learning-&amp;-Development-%28Winter-2027%29/16301-en_US": {
           "title": "Intern, Organizational Learning & Development (Winter 2027)",
           "location": "Mississauga, ON, CAN, L5S 1W1",
@@ -2831,14 +2799,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-30",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Project-Engineering-New-development-%28Winter-2027%29/15387-en_US": {
-          "title": "Intern, Project Engineering - New development (Winter 2027)",
-          "location": "St-Laurent, QC, CAN,",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-11-30",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Project-Engineering-New-development-%28Winter-2027%29/15386-en_US": {
           "title": "Intern, Project Engineering - New development (Winter 2027)",
