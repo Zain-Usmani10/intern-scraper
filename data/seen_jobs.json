@@ -49,7 +49,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.qualcomm.com/careers/job/446721876037": {
           "title": "FY27 Intern - Camera Systems Internship - Canada (16 months)",
@@ -353,7 +353,7 @@
       "seen": {}
     },
     "OPG": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "NXP": {
@@ -979,14 +979,6 @@
           "last_seen": "2026-12-01",
           "missed_runs": 0
         },
-        "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Software-Engineer-Intern_R03445": {
-          "title": "FPGA Software Engineer Intern",
-          "location": "Toronto, Ontario, Canada",
-          "country": "Canada",
-          "first_seen": "2026-11-19",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
-        },
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512": {
           "title": "Embedded Solutions Intern",
           "location": "Toronto, Ontario, Canada",
@@ -1008,7 +1000,8 @@
           "last_seen": "2026-12-01",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Aptiv": {
       "failures": 0,
@@ -1184,7 +1177,7 @@
       }
     },
     "Microchip": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Synopsys": {
@@ -1243,7 +1236,7 @@
       }
     },
     "Infineon": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Renesas": {
@@ -1630,14 +1623,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
           "missed_runs": 0
-        },
-        "https://careers.celestica.com/job/Toronto-Student-Intern%2C-HealthTech-Product-Data-Management-and-Material-Pricing-ON/1454920933": {
-          "title": "Student Intern, HealthTech - Product Data Management and Material Pricing",
-          "location": "",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Process-and-Applications-%28SCM%29-ON/1452625733": {
           "title": "Student Intern, Process and Applications (SCM)",
@@ -2051,7 +2036,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.smartrecruiters.com/GDMSI/744000147511629": {
           "title": "Co-op Winter 2027 - Software Engineering - 4-8 months",
@@ -2117,7 +2102,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Project-Manager-%28Winter-2027%29/16450-en_US": {
           "title": "Intern, Project Manager (Winter 2027)",
@@ -2501,14 +2486,6 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Logistics-Process-Improvements-%28Winter-2027%29/15496-en_US": {
-          "title": "Intern, Logistics Process Improvements (Winter 2027)",
-          "location": "Mississauga, ON, CAN, L5S 1W1",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
           "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Program-Management-Completions-%28Winter-2027%29/16060-en_US": {
@@ -2549,7 +2526,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-University-Partnerships-and-Talent-strategy-coordinator-%28Winter-2027%29/16183-en_US": {
           "title": "Intern, University Partnerships and Talent strategy coordinator (Winter 2027)",
@@ -2565,7 +2542,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-in-Technical-Publications-Support-&amp;-Business-process-Automation-%28Winter-2027%29/15701-en_US": {
           "title": "Intern, in Technical Publications Support & Business process Automation (Winter 2027)",
@@ -2573,7 +2550,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Charge-and-Dynamics-Technical-Engineering-%28Winter-2027%29/15920-en_US": {
           "title": "Intern, Charge and Dynamics - Technical Engineering (Winter 2027)",
@@ -2663,14 +2640,6 @@
           "last_seen": "2026-12-01",
           "missed_runs": 0
         },
-        "https://jobs.bombardier.com/job/Intern%2C-Research-and-Technology%2C-Aircraft-Systems-Architectures-%28Winter-2027%29/15481-en_US": {
-          "title": "Intern, Research and Technology, Aircraft Systems Architectures (Winter 2027)",
-          "location": "St-Laurent, QC, CAN,",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
-        },
         "https://jobs.bombardier.com/job/Intern%2C-Manufacturing-Engineering%2C-Reliability-%28Winter-2027%29/16017-en_US": {
           "title": "Intern, Manufacturing Engineering, Reliability (Winter 2027)",
           "location": "St-Laurent, QC, CAN, H4R 1K2",
@@ -2709,7 +2678,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Electromechanical-EWIS-Design-%28EWIS%29-%28Winter-2027%29/15816-en_US": {
           "title": "Intern, Electromechanical EWIS Design (EWIS) (Winter 2027)",
@@ -2717,27 +2686,11 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Developer-%28Winter-2027%29/15658-en_US": {
           "title": "Intern, Developer (Winter 2027)",
           "location": "Mississauga, ON, CAN, L5S 1W1",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 2
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-MDO-Tools-Development-%28Winter-2027%29/15372-en_US": {
-          "title": "Intern, MDO Tools Development (Winter 2027)",
-          "location": "St-Laurent, QC, CAN,",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Geometry-optimization-tools-&amp;-Application-%28Winter-2027%29/15373-en_US": {
-          "title": "Intern, Geometry optimization tools & Application (Winter 2027)",
-          "location": "St-Laurent, QC, CAN,",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
@@ -2749,19 +2702,11 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Research-and-Technology%2C-Program-Office-%28Winter-2027%29/15616-en_US": {
           "title": "Intern, Research and Technology, Program Office (Winter 2027)",
           "location": "St-Laurent, QC, CAN,",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 2
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Project-Engineering-New-development-%28Winter-2027%29/15386-en_US": {
-          "title": "Intern, Project Engineering - New development (Winter 2027)",
-          "location": "Mississauga, ON, CAN, L5S 1W1",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
@@ -2773,7 +2718,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-in-Technical-Publications%2C-Production-PlanningAnalyst-%28Winter%2C-2027%29/15705-en_US": {
           "title": "Intern, in Technical Publications, Production Planning/Analyst (Winter, 2027)",
@@ -2781,7 +2726,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Marketing-Employer-Brand-%28Winter-2027%29/15761-en_US": {
           "title": "Intern, Marketing Employer Brand (Winter 2027)",
@@ -2789,7 +2734,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Contracts-&amp;-Legal-Services-%28Winter-2027%29/15779-en_US": {
           "title": "Intern, Contracts & Legal Services (Winter 2027)",
@@ -2801,38 +2746,6 @@
         },
         "https://jobs.bombardier.com/job/Intern%2C-Immigration-Law-%28Winter-2027%29/15819-en_US": {
           "title": "Intern, Immigration Law (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 2
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Sales-support-%28Winter-2027%29/15059-en_US": {
-          "title": "Intern, Sales support (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Research-&amp;-Technology-EcoJet-Project-Engineering-Management-%28Winter-2027%29/15536-en_US": {
-          "title": "Intern, Research & Technology - EcoJet Project Engineering Management (Winter 2027)",
-          "location": "Mississauga, ON, CAN, L5S 1W1",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-EcoJet-Technology-Development-Test-Integration-Flight-Control-%28Winter-2027%29/15535-en_US": {
-          "title": "Intern, EcoJet - Technology Development Test Integration - Flight Control (Winter 2027)",
-          "location": "St-Laurent, QC, CAN,",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Hydromechanical-systems-%28Winter-2027%29/15210-en_US": {
-          "title": "Intern, Hydromechanical systems (Winter 2027)",
           "location": "Dorval, QC, CAN, H4S 1Y9",
           "country": "Canada",
           "first_seen": "2026-11-05",
@@ -2878,14 +2791,6 @@
           "first_seen": "2026-11-23",
           "last_seen": "2026-12-01",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Instructional-Design-and-Digital-Learning-%28Winter-2027%29/15262-en_US": {
-          "title": "Intern, Instructional Design and Digital Learning (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-12-01",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-in-Engineering-Aircraft-Integrator-Global-75008000-%28Winter-2027%29/15595-en_US": {
           "title": "Intern, in Engineering - Aircraft Integrator Global 7500/8000 (Winter 2027)",
