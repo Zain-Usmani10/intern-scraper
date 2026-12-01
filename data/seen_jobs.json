@@ -1,7 +1,7 @@
 {
   "companies": {
     "Qualcomm": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://careers.qualcomm.com/careers/job/446721862429": {
           "title": "FY27 Intern - AI Software Engineering Co-op - Canada (4 months)",
@@ -259,7 +259,7 @@
           "country": "",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a": {
           "title": "CAN Software Engineering Internships Summer 2027",
@@ -267,7 +267,7 @@
           "country": "Canada",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://www.shopify.com/careers/data-internships-summer-2027_33763bbb-341b-4d78-be50-4076570e5e95": {
           "title": "Data Internships - Summer 2027",
@@ -275,7 +275,7 @@
           "country": "",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -459,7 +459,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-11-30",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.l3harris.com/en/job/waterdown/supply-chain-co-op-waterdown-can/4832/100436629200": {
           "title": "Supply Chain Co-op (Waterdown, CAN)",
@@ -898,8 +898,7 @@
           "last_seen": "2026-12-01",
           "missed_runs": 0
         }
-      },
-      "broken_runs": 1
+      }
     },
     "Skyworks": {
       "failures": 0,
@@ -1528,7 +1527,8 @@
           "last_seen": "2026-12-01",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Linamar": {
       "failures": 0,
