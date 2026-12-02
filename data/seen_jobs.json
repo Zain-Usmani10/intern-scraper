@@ -206,7 +206,7 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982": {
           "title": "ASIC Verification Intern - Summer 2027",
@@ -273,7 +273,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625": {
           "title": "Analog Design Intern",
@@ -342,7 +342,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "OPG": {
@@ -354,7 +354,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Fortinet": {
@@ -688,7 +688,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -946,7 +946,7 @@
       "seen": {}
     },
     "Altera": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/IP-Design-PEY-Intern_R03341": {
           "title": "IP Design PEY Intern",
@@ -983,7 +983,7 @@
       }
     },
     "Intel": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -996,7 +996,7 @@
       }
     },
     "Aptiv": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
           "title": "Cloud Engineering Intern",
@@ -1194,7 +1194,7 @@
       }
     },
     "Cadence": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2": {
           "title": "Analog/Mixed-Signal IC Design Co-Op/Intern (Summer 2026) / Stage/Co-Op en Conception de CI Analogiques/Signal Mixte (Été 2026)",
@@ -1207,14 +1207,14 @@
       }
     },
     "Analog Devices": {
-      "failures": 4,
+      "failures": 0,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
           "location": "Canada, Ottawa",
           "country": "Canada",
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-02",
           "missed_runs": 0
         }
       }
@@ -1520,7 +1520,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--User-Experience---Robotics_R26-8569": {
           "title": "Co-op, User Experience - Robotics (Jan - Apr 2027)",
@@ -1562,7 +1562,7 @@
       }
     },
     "ecobee": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "D-Wave": {
@@ -1570,7 +1570,7 @@
       "seen": {}
     },
     "Lumentum": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Project-Manager-Analyst---Co-op-Intern_20261145": {
           "title": "Project Manager Analyst – Co-op/Intern",
@@ -1864,7 +1864,7 @@
       "seen": {}
     },
     "ABB": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Quality-Intern---Winter-2027_JR00054235": {
           "title": "Quality Intern - Winter 2027",
@@ -1885,7 +1885,7 @@
       }
     },
     "CAE": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1930,7 +1930,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1951,7 +1951,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2029,7 +2029,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-02",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.smartrecruiters.com/GDMSI/744000149046839": {
           "title": "Co-op Winter 2027 – Systems Engineering – 4-8-Months",
@@ -2053,7 +2053,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-02",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.smartrecruiters.com/GDMSI/744000163696169": {
           "title": "Articling Student (In-House Legal Department) August 2027",
@@ -2066,7 +2066,7 @@
       }
     },
     "Honeywell": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160043": {
           "title": "Internship Manufacturing Engineering Technician",
@@ -2696,7 +2696,7 @@
       "seen": {}
     },
     "Ballard Power Systems": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     }
   },
