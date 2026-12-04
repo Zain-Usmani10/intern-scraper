@@ -206,14 +206,14 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 10,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982": {
           "title": "ASIC Verification Intern - Summer 2027",
           "location": "Canada, Toronto",
           "country": "Canada",
           "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-04",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997": {
@@ -221,7 +221,7 @@
           "location": "Canada, Toronto",
           "country": "Canada",
           "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-04",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": {
@@ -229,7 +229,7 @@
           "location": "Canada, Toronto",
           "country": "Canada",
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-04",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
@@ -237,15 +237,15 @@
           "location": "Canada, Toronto; Canada, Remote; Canada",
           "country": "Canada",
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-04",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-04",
           "missed_runs": 0
         }
       }
@@ -271,7 +271,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625": {
           "title": "Analog Design Intern",
@@ -340,7 +340,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 8,
+      "failures": 9,
       "seen": {}
     },
     "OPG": {
@@ -348,11 +348,11 @@
       "seen": {}
     },
     "NXP": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "Fortinet": {
@@ -566,7 +566,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 30,
+      "failures": 31,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -833,7 +833,7 @@
       "seen": {}
     },
     "Altera": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440": {
           "title": "FPGA Design Verification Intern",
@@ -862,7 +862,7 @@
       }
     },
     "Intel": {
-      "failures": 15,
+      "failures": 16,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -907,7 +907,7 @@
       }
     },
     "Aptiv": {
-      "failures": 6,
+      "failures": 7,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
           "title": "Cloud Engineering Intern",
@@ -1105,7 +1105,7 @@
       }
     },
     "Cadence": {
-      "failures": 3,
+      "failures": 0,
       "seen": {
         "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2": {
           "title": "Analog/Mixed-Signal IC Design Co-Op/Intern (Summer 2026) / Stage/Co-Op en Conception de CI Analogiques/Signal Mixte (Été 2026)",
@@ -1118,7 +1118,7 @@
       }
     },
     "Analog Devices": {
-      "failures": 3,
+      "failures": 4,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
@@ -1139,7 +1139,7 @@
       "seen": {}
     },
     "Marvell": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/DSP---Systems-Architecture-Intern_2604806-1": {
           "title": "DSP & Systems Architecture Intern",
@@ -1179,12 +1179,12 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-04",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525": {
           "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Ottawa, Canada; Toronto, Canada; Canada",
+          "country": "Canada",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-04",
           "missed_runs": 0
@@ -1414,7 +1414,7 @@
       }
     },
     "General Motors": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1464,7 +1464,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
@@ -1506,7 +1506,7 @@
       }
     },
     "ecobee": {
-      "failures": 30,
+      "failures": 31,
       "seen": {}
     },
     "D-Wave": {
@@ -1809,7 +1809,7 @@
       }
     },
     "ABB": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Quality-Intern---Winter-2027_JR00054235": {
           "title": "Quality Intern - Winter 2027",
@@ -1846,7 +1846,7 @@
       }
     },
     "CAE": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1891,7 +1891,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 5,
+      "failures": 6,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1921,7 +1921,7 @@
       "broken_runs": 2
     },
     "Thales Canada": {
-      "failures": 30,
+      "failures": 31,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2624,50 +2624,7 @@
   },
   "last_heartbeat": "2026-12-04",
   "telegram_queue": [],
-  "email_queue": [
-    {
-      "company": "ABB",
-      "title": "Cybersecurity and Digital Solution Intern-Winter 2027",
-      "location": "Saint-Laurent, Quebec, Canada",
-      "country": "Canada",
-      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Cybersecurity-and-Digital-Solution-Intern-Winter-2027_JR00054654"
-    },
-    {
-      "company": "ABB",
-      "title": "Electrical Engineering Intern-Winter 2027",
-      "location": "Saint-Laurent, Quebec, Canada",
-      "country": "Canada",
-      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Electrical-Engineering-Intern-Winter-2027_JR00054491"
-    },
-    {
-      "company": "Pratt & Whitney Canada",
-      "title": "Structural Systems Intern 12 Months Starting Fall 2027",
-      "location": "CA-ON-MISSISSAUGA-P22M01 ~ 1801 Courtney Park Dr ~ P22M01 BLDG",
-      "country": "Canada",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358"
-    },
-    {
-      "company": "General Motors",
-      "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
-      "location": "St. Catharines, Ontario, Canada",
-      "country": "Canada",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233"
-    },
-    {
-      "company": "General Motors",
-      "title": "2027 Summer Co-op Environmental Engineering – Non- Manufacturing Operations Oshawa",
-      "location": "Oshawa, Ontario, Canada",
-      "country": "Canada",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232"
-    },
-    {
-      "company": "General Motors",
-      "title": "2027 Summer Co-op Environmental Engineering Co-op – Oshawa Assembly Plant MFG",
-      "location": "Oshawa, Ontario, Canada",
-      "country": "Canada",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---Oshawa-Assembly-Plant-MFG_JR-202625229"
-    }
-  ],
-  "last_email_slot": "2026-12-04T08:30:00-05:00",
+  "email_queue": [],
+  "last_email_slot": "2026-12-04T16:30:00-05:00",
   "pending_alerts": []
 }
