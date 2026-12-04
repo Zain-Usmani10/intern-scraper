@@ -206,7 +206,7 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982": {
           "title": "ASIC Verification Intern - Summer 2027",
@@ -259,7 +259,7 @@
           "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-03",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -280,7 +280,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625": {
           "title": "Analog Design Intern",
@@ -349,7 +349,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 8,
+      "failures": 0,
       "seen": {}
     },
     "OPG": {
@@ -361,7 +361,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Fortinet": {
@@ -396,14 +396,6 @@
     "L3Harris": {
       "failures": 0,
       "seen": {
-        "https://careers.l3harris.com/en/job/waterdown/program-management-co-op-waterdown-ontario-1/4832/102173096992": {
-          "title": "Program Management Co-op (Waterdown, Ontario) 1",
-          "location": "Waterdown, Ontario",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
-          "missed_runs": 3
-        },
         "https://careers.l3harris.com/en/job/waterdown/materials-receiving-co-op-waterdown-can/4832/102173096832": {
           "title": "Materials - Receiving Co-op (Waterdown, CAN)",
           "location": "Waterdown, Ontario",
@@ -426,7 +418,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-03",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.l3harris.com/en/job/waterdown/procurement-co-op-waterdown-can/4832/102173096768": {
           "title": "Procurement Co-op (Waterdown, CAN)",
@@ -476,14 +468,6 @@
           "last_seen": "2026-12-03",
           "missed_runs": 0
         },
-        "https://careers.l3harris.com/en/job/waterdown/sales-operations-support-co-op-waterdown-can/4832/100667892752": {
-          "title": "Sales Operations Support Co-Op (Waterdown, CAN)",
-          "location": "Waterdown, Ontario",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
-          "missed_runs": 3
-        },
         "https://careers.l3harris.com/en/job/waterdown/systems-engineering-r-and-a-co-op-waterdown-can/4832/101356263312": {
           "title": "Systems Engineering (R&A) Co-Op (Waterdown, CAN)",
           "location": "Waterdown, Ontario",
@@ -499,30 +483,6 @@
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-03",
           "missed_runs": 0
-        },
-        "https://careers.l3harris.com/en/job/waterdown/project-engineering-co-op-waterdown-can/4832/100667892640": {
-          "title": "Project Engineering Co-Op (Waterdown, CAN)",
-          "location": "Waterdown, Ontario",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
-          "missed_runs": 3
-        },
-        "https://careers.l3harris.com/en/job/waterdown/project-engineering-co-op-waterdown-can/4832/100989140976": {
-          "title": "Project Engineering Co-Op (Waterdown, CAN)",
-          "location": "Waterdown, Ontario",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
-          "missed_runs": 3
-        },
-        "https://careers.l3harris.com/en/job/waterdown/fpga-designer-coop-waterdown-can/4832/100667892560": {
-          "title": "FPGA Designer Coop (Waterdown, CAN)",
-          "location": "Waterdown, Ontario",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
-          "missed_runs": 3
         },
         "https://careers.l3harris.com/en/job/waterdown/operations-test-engineering-mechanical-tooling-co-op-waterdown-can/4832/101356263296": {
           "title": "Operations Test Engineering, Mechanical Tooling Co-Op (Waterdown, CAN)",
@@ -596,14 +556,6 @@
           "last_seen": "2026-12-03",
           "missed_runs": 0
         },
-        "https://careers.l3harris.com/en/job/waterdown/specialty-engineering-co-op-waterdown-can/4832/100436629088": {
-          "title": "Specialty Engineering Co-Op Waterdown, CAN)",
-          "location": "Waterdown, Ontario",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-03",
-          "missed_runs": 3
-        },
         "https://careers.l3harris.com/en/job/waterdown/electrical-engineering-co-op-waterdown-can/4832/100436629024": {
           "title": "Electrical Engineering Co-Op (Waterdown, CAN)",
           "location": "Waterdown, Ontario",
@@ -647,7 +599,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 21,
+      "failures": 22,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -884,7 +836,7 @@
           "country": "Canada",
           "first_seen": "2026-11-23",
           "last_seen": "2026-12-03",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.skyworksinc.com/job/Business-Analyst-Co-Op-AI%2C-Python-&amp;-Automation/78404-en_US": {
           "title": "Business Analyst Co-Op - AI, Python & Automation",
@@ -898,14 +850,31 @@
     },
     "4AG Robotics": {
       "failures": 0,
-      "seen": {}
+      "seen": {
+        "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc": {
+          "title": "Multidisciplinary Data Analyst Co-op Student (Winter 2027)",
+          "location": "British Columbia, Canada",
+          "country": "Canada",
+          "first_seen": "2026-12-03",
+          "last_seen": "2026-12-03",
+          "missed_runs": 0
+        },
+        "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
+          "title": "Robotics Software Co-op Student (Winter 2027)",
+          "location": "Salmon Arm, British Columbia, Canada",
+          "country": "Canada",
+          "first_seen": "2026-12-03",
+          "last_seen": "2026-12-03",
+          "missed_runs": 0
+        }
+      }
     },
     "Novarc": {
       "failures": 0,
       "seen": {}
     },
     "Altera": {
-      "failures": 6,
+      "failures": 0,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440": {
           "title": "FPGA Design Verification Intern",
@@ -937,12 +906,12 @@
           "country": "",
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-03",
-          "missed_runs": 2
+          "missed_runs": 0
         }
       }
     },
     "Intel": {
-      "failures": 6,
+      "failures": 7,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -987,7 +956,7 @@
       }
     },
     "Aptiv": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
           "title": "Cloud Engineering Intern",
@@ -1185,7 +1154,7 @@
       }
     },
     "Cadence": {
-      "failures": 8,
+      "failures": 9,
       "seen": {
         "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2": {
           "title": "Analog/Mixed-Signal IC Design Co-Op/Intern (Summer 2026) / Stage/Co-Op en Conception de CI Analogiques/Signal Mixte (Été 2026)",
@@ -1198,7 +1167,7 @@
       }
     },
     "Analog Devices": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
@@ -1219,7 +1188,7 @@
       "seen": {}
     },
     "Marvell": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/DSP---Systems-Architecture-Intern_2604806-1": {
           "title": "DSP & Systems Architecture Intern",
@@ -1494,7 +1463,7 @@
       }
     },
     "General Motors": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Ford": {
@@ -1519,7 +1488,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--User-Experience---Robotics_R26-8569": {
           "title": "Co-op, User Experience - Robotics (Jan - Apr 2027)",
@@ -1569,7 +1538,7 @@
       }
     },
     "ecobee": {
-      "failures": 21,
+      "failures": 22,
       "seen": {}
     },
     "D-Wave": {
@@ -1614,7 +1583,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-03",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Aerospace-and-Defense-Engineering-Associate-ON/1440660533": {
           "title": "Student Intern, Aerospace and Defense Engineering Associate",
@@ -1871,7 +1840,7 @@
       "seen": {}
     },
     "ABB": {
-      "failures": 21,
+      "failures": 22,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Quality-Intern---Winter-2027_JR00054235": {
           "title": "Quality Intern - Winter 2027",
@@ -1892,7 +1861,7 @@
       }
     },
     "CAE": {
-      "failures": 21,
+      "failures": 22,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1937,7 +1906,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 13,
+      "failures": 14,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1959,7 +1928,7 @@
       "broken_runs": 1
     },
     "Thales Canada": {
-      "failures": 21,
+      "failures": 22,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2670,7 +2639,22 @@
   },
   "last_heartbeat": "2026-12-03",
   "telegram_queue": [],
-  "email_queue": [],
+  "email_queue": [
+    {
+      "company": "4AG Robotics",
+      "title": "Multidisciplinary Data Analyst Co-op Student (Winter 2027)",
+      "location": "British Columbia, Canada",
+      "country": "Canada",
+      "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc"
+    },
+    {
+      "company": "4AG Robotics",
+      "title": "Robotics Software Co-op Student (Winter 2027)",
+      "location": "Salmon Arm, British Columbia, Canada",
+      "country": "Canada",
+      "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077"
+    }
+  ],
   "last_email_slot": "2026-12-03T16:30:00-05:00",
   "pending_alerts": []
 }
