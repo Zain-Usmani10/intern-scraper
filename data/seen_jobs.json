@@ -9,7 +9,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-08",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.qualcomm.com/careers/job/446721862430": {
           "title": "FY27 Intern - AI Software Systems Co-op - Canada (4 months)",
@@ -17,7 +17,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-08",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.qualcomm.com/careers/job/446721914045": {
           "title": "FY27 Intern - Qualcomm SoC Engineering Internship - Canada (16 months)",
@@ -65,7 +65,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-08",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.qualcomm.com/careers/job/446721678727": {
           "title": "FY27 Intern - Camera Design Implementation Intern - Canada (16 months)",
@@ -190,7 +190,7 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982": {
           "title": "ASIC Verification Intern - Summer 2027",
@@ -264,6 +264,14 @@
           "first_seen": "2026-12-08",
           "last_seen": "2026-12-08",
           "missed_runs": 0
+        },
+        "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d": {
+          "title": "IT Intern (May 2027) (4 - 8 months)",
+          "location": "Toronto, Ontario; CA",
+          "country": "Canada",
+          "first_seen": "2026-12-08",
+          "last_seen": "2026-12-08",
+          "missed_runs": 0
         }
       }
     },
@@ -280,7 +288,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 3,
+      "failures": 4,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625": {
           "title": "Analog Design Intern",
@@ -357,7 +365,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "OPG": {
@@ -378,7 +386,7 @@
       }
     },
     "BlackBerry QNX": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "Fortinet": {
@@ -576,7 +584,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 50,
+      "failures": 51,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -819,7 +827,7 @@
       "seen": {}
     },
     "Altera": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440": {
           "title": "FPGA Design Verification Intern",
@@ -856,7 +864,7 @@
       }
     },
     "Intel": {
-      "failures": 17,
+      "failures": 18,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -909,7 +917,7 @@
       }
     },
     "Aptiv": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
           "title": "Cloud Engineering Intern",
@@ -1094,7 +1102,7 @@
           "country": "",
           "first_seen": "2026-11-10",
           "last_seen": "2026-12-08",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.synopsys.com/job/waterloo/summer-2027-computational-fluid-dynamics-cfd-testing-internship/44408/103833808176": {
           "title": "Summer 2027: Computational Fluid Dynamics (CFD) Testing Internship",
@@ -1103,11 +1111,19 @@
           "first_seen": "2026-11-26",
           "last_seen": "2026-12-08",
           "missed_runs": 0
+        },
+        "https://careers.synopsys.com/job/nepean/summer-2027-engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960": {
+          "title": "Summer 2027: Engineering Documentation and AI Automation Internship (16-Month Co-op)",
+          "location": "",
+          "country": "",
+          "first_seen": "2026-12-08",
+          "last_seen": "2026-12-08",
+          "missed_runs": 0
         }
       }
     },
     "Cadence": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2": {
           "title": "Analog/Mixed-Signal IC Design Co-Op/Intern (Summer 2026) / Stage/Co-Op en Conception de CI Analogiques/Signal Mixte (Été 2026)",
@@ -1120,7 +1136,7 @@
       }
     },
     "Analog Devices": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
@@ -1141,7 +1157,7 @@
       "seen": {}
     },
     "Marvell": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/DSP---Systems-Architecture-Intern_2604806-1": {
           "title": "DSP & Systems Architecture Intern",
@@ -1278,7 +1294,7 @@
           "country": "Canada",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-08",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/St-Thomas--Formet-Ontario-CA/Engineering-Student_R00266422": {
           "title": "Engineering Student",
@@ -1302,7 +1318,7 @@
           "country": "Canada",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-08",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Industrial-Engineering-Co-op--Material-Flow_R00259404": {
           "title": "Industrial Engineering Co-op, Material Flow",
@@ -1400,7 +1416,7 @@
       }
     },
     "General Motors": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1450,7 +1466,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
@@ -1492,7 +1508,7 @@
       }
     },
     "ecobee": {
-      "failures": 50,
+      "failures": 51,
       "seen": {}
     },
     "D-Wave": {
@@ -1500,7 +1516,7 @@
       "seen": {}
     },
     "Lumentum": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Project-Manager-Analyst---Co-op-Intern_20261145": {
           "title": "Project Manager Analyst – Co-op/Intern",
@@ -1673,7 +1689,7 @@
           "country": "Canada",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-08",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Category-Management-ON/1457621533": {
           "title": "Student Intern, Category Management",
@@ -1762,6 +1778,14 @@
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-08",
           "missed_runs": 0
+        },
+        "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Organizational-Excellence-ON/1464426933": {
+          "title": "Student Intern, Engineering Organizational Excellence",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-08",
+          "last_seen": "2026-12-08",
+          "missed_runs": 0
         }
       }
     },
@@ -1779,7 +1803,7 @@
       }
     },
     "ABB": {
-      "failures": 6,
+      "failures": 7,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Quality-Intern---Winter-2027_JR00054235": {
           "title": "Quality Intern - Winter 2027",
@@ -1816,7 +1840,7 @@
       }
     },
     "CAE": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1861,7 +1885,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1890,11 +1914,11 @@
       }
     },
     "Thales Canada": {
-      "failures": 50,
+      "failures": 51,
       "seen": {}
     },
     "Lockheed Martin Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://lockheedmartin.eightfold.ai/careers/job/996477136451": {
           "title": "Technical Co-op I: Software Development Intern",
@@ -2563,6 +2587,27 @@
       "location": "Toronto, Ontario; CA",
       "country": "Canada",
       "url": "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa"
+    },
+    {
+      "company": "Kepler Communications",
+      "title": "IT Intern (May 2027) (4 - 8 months)",
+      "location": "Toronto, Ontario; CA",
+      "country": "Canada",
+      "url": "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d"
+    },
+    {
+      "company": "Synopsys",
+      "title": "Summer 2027: Engineering Documentation and AI Automation Internship (16-Month Co-op)",
+      "location": "",
+      "country": "",
+      "url": "https://careers.synopsys.com/job/nepean/summer-2027-engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960"
+    },
+    {
+      "company": "Celestica",
+      "title": "Student Intern, Engineering Organizational Excellence",
+      "location": "",
+      "country": "Canada",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Organizational-Excellence-ON/1464426933"
     }
   ],
   "last_email_slot": "2026-12-08T08:30:00-05:00",
