@@ -166,7 +166,7 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 8,
+      "failures": 9,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982": {
           "title": "ASIC Verification Intern - Summer 2027",
@@ -264,7 +264,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625": {
           "title": "Analog Design Intern",
@@ -341,7 +341,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "OPG": {
@@ -362,7 +362,7 @@
       }
     },
     "BlackBerry QNX": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Fortinet": {
@@ -560,7 +560,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 54,
+      "failures": 55,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -803,7 +803,7 @@
       "seen": {}
     },
     "Altera": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440": {
           "title": "FPGA Design Verification Intern",
@@ -840,7 +840,7 @@
       }
     },
     "Intel": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -893,7 +893,7 @@
       }
     },
     "Aptiv": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
           "title": "Cloud Engineering Intern",
@@ -1104,14 +1104,14 @@
       }
     },
     "Analog Devices": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
           "location": "Canada, Ottawa",
           "country": "Canada",
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-08",
+          "last_seen": "2026-12-09",
           "missed_runs": 0
         }
       }
@@ -1169,8 +1169,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424": {
           "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
-          "location": "CA-ON - Ontario - Toronto; CA-ON - Ottawa; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-09",
           "missed_runs": 0
@@ -1368,7 +1368,7 @@
       }
     },
     "General Motors": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1418,14 +1418,14 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
-          "last_seen": "2026-12-08",
+          "last_seen": "2026-12-09",
           "missed_runs": 0
         }
       }
@@ -1460,7 +1460,7 @@
       }
     },
     "ecobee": {
-      "failures": 54,
+      "failures": 55,
       "seen": {}
     },
     "D-Wave": {
@@ -1468,7 +1468,7 @@
       "seen": {}
     },
     "Lumentum": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Project-Manager-Analyst---Co-op-Intern_20261145": {
           "title": "Project Manager Analyst – Co-op/Intern",
@@ -1734,20 +1734,20 @@
       }
     },
     "Siemens": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531758": {
           "title": "Internal Controls Trainee, Experience@Siemens",
           "location": "",
           "country": "Canada",
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-08",
+          "last_seen": "2026-12-09",
           "missed_runs": 0
         }
       }
     },
     "ABB": {
-      "failures": 10,
+      "failures": 0,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Quality-Intern---Winter-2027_JR00054235": {
           "title": "Quality Intern - Winter 2027",
@@ -1755,7 +1755,7 @@
           "country": "Canada",
           "first_seen": "2026-11-20",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791": {
           "title": "Software Intern - Winter 2027",
@@ -1763,7 +1763,7 @@
           "country": "Canada",
           "first_seen": "2026-11-25",
           "last_seen": "2026-12-01",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Cybersecurity-and-Digital-Solution-Intern-Winter-2027_JR00054654": {
           "title": "Cybersecurity and Digital Solution Intern-Winter 2027",
@@ -1771,20 +1771,20 @@
           "country": "Canada",
           "first_seen": "2026-12-04",
           "last_seen": "2026-12-04",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Electrical-Engineering-Intern-Winter-2027_JR00054491": {
           "title": "Electrical Engineering Intern-Winter 2027",
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-08",
+          "last_seen": "2026-12-09",
           "missed_runs": 0
         }
       }
     },
     "CAE": {
-      "failures": 8,
+      "failures": 9,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1829,7 +1829,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 6,
+      "failures": 7,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1858,7 +1858,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 54,
+      "failures": 55,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2097,7 +2097,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-08",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Brand-Marketing-%28Winter-2027%29/16138-en_US": {
           "title": "Intern, Brand Marketing (Winter 2027)",
@@ -2497,6 +2497,6 @@
   "last_heartbeat": "2026-12-09",
   "telegram_queue": [],
   "email_queue": [],
-  "last_email_slot": "2026-12-08T16:30:00-05:00",
+  "last_email_slot": "2026-12-09T08:30:00-05:00",
   "pending_alerts": []
 }
