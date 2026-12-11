@@ -158,7 +158,7 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982": {
           "title": "ASIC Verification Intern - Summer 2027",
@@ -232,7 +232,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620": {
           "title": "Digital IC Design Engineering Intern",
@@ -269,7 +269,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "OPG": {
@@ -281,7 +281,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "Fortinet": {
@@ -479,7 +479,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 84,
+      "failures": 85,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -722,7 +722,7 @@
       "seen": {}
     },
     "Altera": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440": {
           "title": "FPGA Design Verification Intern",
@@ -751,7 +751,7 @@
       }
     },
     "Intel": {
-      "failures": 15,
+      "failures": 16,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -788,7 +788,7 @@
       }
     },
     "Aptiv": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
           "title": "Cloud Engineering Intern",
@@ -1020,7 +1020,7 @@
       "seen": {}
     },
     "Marvell": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/DSP---Systems-Architecture-Intern_2604806-1": {
           "title": "DSP & Systems Architecture Intern",
@@ -1287,7 +1287,7 @@
       }
     },
     "General Motors": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1345,7 +1345,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
@@ -1403,7 +1403,7 @@
       }
     },
     "ecobee": {
-      "failures": 84,
+      "failures": 85,
       "seen": {}
     },
     "D-Wave": {
@@ -1411,7 +1411,7 @@
       "seen": {}
     },
     "Lumentum": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Engineering-Co-op_20261023-1": {
           "title": "Optical Engineering Co-op",
@@ -1674,7 +1674,7 @@
       }
     },
     "ABB": {
-      "failures": 29,
+      "failures": 30,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Quality-Intern---Winter-2027_JR00054235": {
           "title": "Quality Intern - Winter 2027",
@@ -1711,7 +1711,7 @@
       }
     },
     "CAE": {
-      "failures": 38,
+      "failures": 39,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1756,7 +1756,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1785,7 +1785,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 84,
+      "failures": 85,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2349,22 +2349,7 @@
   },
   "last_heartbeat": "2026-12-11",
   "telegram_queue": [],
-  "email_queue": [
-    {
-      "company": "Rockwell Automation",
-      "title": "Co-op, Robotics Research – Computer Vision (Summer 2027)",
-      "location": "Waterloo, Ontario, Canada",
-      "country": "Canada",
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1"
-    },
-    {
-      "company": "Rockwell Automation",
-      "title": "Co-op, Robotics Integration & Development (May - Aug 2027)",
-      "location": "Waterloo, Ontario, Canada",
-      "country": "Canada",
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1"
-    }
-  ],
-  "last_email_slot": "2026-12-11T08:30:00-05:00",
+  "email_queue": [],
+  "last_email_slot": "2026-12-11T16:30:00-05:00",
   "pending_alerts": []
 }
