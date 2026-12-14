@@ -33,6 +33,13 @@
     "max_api_pages": 100,
     "max_browser_pages": 20
   },
+  "workday": {
+    "company_delay_seconds": 3,
+    "first_try_waits_seconds": [5],
+    "retry_cooldown_seconds": 60,
+    "retry_waits_seconds": [10, 30, 60],
+    "time_limit_seconds": 600
+  },
   "add_company": {
     "seconds_between_validation_scrapes": 3,
     "stability_tolerance_percent": 1,

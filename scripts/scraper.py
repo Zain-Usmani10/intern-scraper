@@ -8,6 +8,7 @@ Usage:
 
 import argparse
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -51,11 +52,48 @@ def scrape_company(company, settings):
     return {"jobs": jobs, "empty": not result["jobs"], "broken": broken}
 
 
+def scrape_workday(companies, settings):
+    """Scrape Workday companies one at a time, then retry the refused ones.
+
+    All Workday sites share one rate limiter. Since December 2026 it refuses
+    GitHub's servers (HTTP 429) when several companies are read at once.
+    """
+    patience = settings["workday"]
+
+    def scrape(company, waits):
+        scraping = {**settings["scraping"], "rate_limit_waits_seconds": waits}
+        result = scrape_company(company, {**settings, "scraping": scraping})
+        time.sleep(patience["company_delay_seconds"])
+        return result
+
+    started = time.monotonic()
+    results = {c["name"]: scrape(c, patience["first_try_waits_seconds"]) for c in companies}
+    refused = [c for c in companies if "HTTP Error 429" in results[c["name"]].get("error", "")]
+    if refused:
+        time.sleep(patience["retry_cooldown_seconds"])
+    recovered = 0
+    for company in refused:
+        # Stop in time for the run to send alerts and save. The rest stay failed.
+        if time.monotonic() - started > patience["time_limit_seconds"]:
+            break
+        results[company["name"]] = scrape(company, patience["retry_waits_seconds"])
+        recovered += "error" not in results[company["name"]]
+    print(f"Workday: {len(refused)} of {len(companies)} refused at first, {recovered} recovered, "
+          f"{time.monotonic() - started:.0f} s.")
+    return results
+
+
 def scrape_all(companies, settings):
+    workday = [company for company in companies if company["method"] == "workday"]
+    others = [company for company in companies if company["method"] != "workday"]
     workers = settings["scraping"]["companies_at_once"]
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = pool.map(lambda company: scrape_company(company, settings), companies)
-        return {company["name"]: result for company, result in zip(companies, results)}
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        workday_results = pool.submit(scrape_workday, workday, settings)
+        with ThreadPoolExecutor(max_workers=workers) as other_pool:
+            results = list(other_pool.map(lambda company: scrape_company(company, settings), others))
+        found = {company["name"]: result for company, result in zip(others, results)}
+        found.update(workday_results.result())
+    return {company["name"]: found[company["name"]] for company in companies}
 
 
 def print_dry_run(results):

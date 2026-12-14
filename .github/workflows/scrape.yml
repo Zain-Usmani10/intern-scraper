@@ -46,8 +46,9 @@ jobs:
     if: ${{ !inputs.reminder }}
     runs-on: ubuntu-latest
     # A safety cap, not reserved compute: only the real run time is billed.
-    # A normal run takes about 3 minutes. Raise this as companies grow.
-    timeout-minutes: 10
+    # A normal run takes about 5 minutes, or up to 15 when Workday refuses many
+    # requests (see "workday" in data/settings.json). Raise this as companies grow.
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
