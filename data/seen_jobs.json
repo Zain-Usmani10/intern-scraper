@@ -1,7 +1,7 @@
 {
   "companies": {
     "Qualcomm": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://careers.qualcomm.com/careers/job/446721914045": {
           "title": "FY27 Intern - Qualcomm SoC Engineering Internship - Canada (16 months)",
@@ -158,14 +158,14 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997": {
           "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027",
           "location": "Canada, Toronto",
           "country": "Canada",
           "first_seen": "2026-11-03",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": {
@@ -173,7 +173,7 @@
           "location": "Canada, Toronto",
           "country": "Canada",
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
@@ -181,7 +181,7 @@
           "location": "Canada, Toronto; Canada, Remote; Canada",
           "country": "Canada",
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
@@ -189,7 +189,7 @@
           "location": "Canada, Toronto; Canada, Remote; Canada",
           "country": "Canada",
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         }
       }
@@ -252,7 +252,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 9,
+      "failures": 0,
       "seen": {}
     },
     "OPG": {
@@ -264,7 +264,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Fortinet": {
@@ -454,7 +454,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 100,
+      "failures": 0,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Supply-Chain-Intern--Winter-2027---12-months-_R0147289": {
           "title": "Supply Chain Intern (Winter 2027 - 12 months)",
@@ -462,14 +462,14 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-01",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043": {
           "title": "AI Intern, Supply Chain (Winter 2027, 12months)",
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
@@ -477,7 +477,7 @@
           "location": "Kelowna, British Columbia, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/CI-Maturity-Development-Intern_R0146696": {
@@ -486,14 +486,14 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187": {
           "title": "ITV Automation Specialist Intern (Winter 2027, 12months)",
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Stagiaire-en-maintenance--Maintenance-Intern_R0148370": {
@@ -502,7 +502,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Stagiaire-en-Gnie-Manufacturier-Manufacturing-Engineering-Intern_R0148373": {
           "title": "Stagiaire en Génie Manufacturier/Manufacturing Engineering Intern",
@@ -510,14 +510,14 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/Stagiaire-en-administration---t-2027---Administrative-Intern---Summer-2027_R0145352": {
           "title": "Stagiaire en administration - été 2027 / Administrative Intern – Summer 2027",
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Project-Management-Intern--Winter-2027--12months-_R0146678": {
@@ -526,7 +526,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/Stagiaire-en-administration---Hiver-2027---Administration-Intern---Winter-2027_R0145350-1": {
           "title": "Stagiaire en administration - Hiver 2027 / Administration Intern - Winter 2027",
@@ -534,14 +534,14 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/Improvement-Project-Implementation-Intern_R0146693": {
           "title": "Improvement Project Implementation Intern",
           "location": "Stoney Creek, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Product-HSE-Compliance-Engineering-Intern--Summer-2027--16months-_R0145360": {
@@ -549,7 +549,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electrical-Component-Engineering-Intern--Winter-2027--16months-_R0145359": {
@@ -557,7 +557,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Quality-Assurance-Intern--Winter-2027--12months-_R0145764": {
@@ -565,7 +565,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/Stagiaire-d-t-2027---Saint-Laurent-2027-Summer-Intern---Saint-Laurent_R0143629": {
@@ -573,7 +573,7 @@
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Stagiaire-d-t-2027---Varennes-2027-Summer-Intern---Varennes_R0143628": {
@@ -581,7 +581,7 @@
           "location": "Varennes, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern--Fall-2026--16-months-_R0139829": {
@@ -589,7 +589,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineer---Master-or-PhD_R0095605": {
@@ -597,7 +597,7 @@
           "location": "Saint-Laurent, Quebec, Canada; Remote - Quebec, Canada; Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineering_R0077925": {
@@ -605,7 +605,7 @@
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Burnaby-British-Columbia-Canada/Signalling-Design-Intern--Winter-2027-_R0146876": {
@@ -614,14 +614,46 @@
           "country": "Canada",
           "first_seen": "2026-11-10",
           "last_seen": "2026-12-01",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Logistique-et-gestion-des-inventaires-Logistics-and-Inventory-Management-Intern_R0150385": {
           "title": "Logistique et gestion des inventaires/Logistics and Inventory Management Intern",
           "location": "Varennes, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-17",
-          "last_seen": "2026-12-01",
+          "last_seen": "2026-12-15",
+          "missed_runs": 0
+        },
+        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Network-Design-Intern--Winter-2027--4months-_R0146650": {
+          "title": "Network Design Intern (Winter 2027, 4months)",
+          "location": "Toronto, Ontario, Canada",
+          "country": "Canada",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "missed_runs": 0
+        },
+        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861": {
+          "title": "Software Analyst Intern (Winter 2027, 8months)",
+          "location": "Toronto, Ontario, Canada",
+          "country": "Canada",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "missed_runs": 0
+        },
+        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/Production-Planner-Intern_R0154768": {
+          "title": "Production Planner Intern",
+          "location": "Stoney Creek, Ontario, Canada",
+          "country": "Canada",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "missed_runs": 0
+        },
+        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern_R0141181": {
+          "title": "Electro-Mechanical Engineering Intern (Winter or Summer 2027, 16months)",
+          "location": "Toronto, Ontario, Canada",
+          "country": "Canada",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         }
       }
@@ -697,7 +729,7 @@
       "seen": {}
     },
     "Altera": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440": {
           "title": "FPGA Design Verification Intern",
@@ -721,7 +753,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-15",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -742,7 +774,7 @@
           "country": "",
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-14",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661": {
           "title": "AI-Driven Physical Design Engineering (PhD Intern)",
@@ -750,7 +782,7 @@
           "country": "",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-15",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1254,14 +1286,14 @@
       }
     },
     "General Motors": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
           "location": "St. Catharines, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232": {
@@ -1269,7 +1301,7 @@
           "location": "Oshawa, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---Oshawa-Assembly-Plant-MFG_JR-202625229": {
@@ -1277,7 +1309,7 @@
           "location": "Oshawa, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         },
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Strategic-Environmental-Solutions_JR-202625583": {
@@ -1285,7 +1317,7 @@
           "location": "Oshawa, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-12-10",
-          "last_seen": "2026-12-14",
+          "last_seen": "2026-12-15",
           "missed_runs": 0
         }
       }
@@ -1378,7 +1410,7 @@
       }
     },
     "ecobee": {
-      "failures": 100,
+      "failures": 0,
       "seen": {}
     },
     "D-Wave": {
@@ -1386,7 +1418,7 @@
       "seen": {}
     },
     "Lumentum": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Engineering-Co-op_20261023-1": {
           "title": "Optical Engineering Co-op",
@@ -1471,7 +1503,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-15",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Communication-Enablement-%28Business-Excellence%29-ON/1444127233": {
           "title": "Student Intern, Communication Enablement (Business Excellence)",
@@ -1624,6 +1656,14 @@
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-15",
           "missed_runs": 0
+        },
+        "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Supply-Line-Management-ON/1466392033": {
+          "title": "Student Intern, Supply Line Management",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "missed_runs": 0
         }
       }
     },
@@ -1637,11 +1677,19 @@
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-15",
           "missed_runs": 0
+        },
+        "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532911": {
+          "title": "Proposal Specialist co-op",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-15",
+          "last_seen": "2026-12-15",
+          "missed_runs": 0
         }
       }
     },
     "ABB": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Electrical-Engineering-Intern-Winter-2027_JR00054491": {
           "title": "Electrical Engineering Intern-Winter 2027",
@@ -1654,7 +1702,7 @@
       }
     },
     "CAE": {
-      "failures": 54,
+      "failures": 55,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -1699,7 +1747,7 @@
       }
     },
     "Pratt & Whitney Canada": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1720,7 +1768,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 100,
+      "failures": 101,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1838,14 +1886,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-15",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Continuous-Improvement-Agent-%28BOE%29-%28Winter-2027%29/16081-en_US": {
-          "title": "Intern, Continuous Improvement Agent (BOE) (Winter 2027)",
-          "location": "St-Laurent, QC, CAN, H4R 1K2",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-14",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Brand-Marketing-%28Winter-2027%29/16138-en_US": {
           "title": "Intern, Brand Marketing (Winter 2027)",
@@ -1991,14 +2031,6 @@
           "last_seen": "2026-12-15",
           "missed_runs": 0
         },
-        "https://jobs.bombardier.com/job/Intern%2C-Government-and-Industry-Public-Affairs-%28Winter-2027%29/15964-en_US": {
-          "title": "Intern, Government and Industry Public Affairs (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-14",
-          "missed_runs": 3
-        },
         "https://jobs.bombardier.com/job/Intern%2C-Government-and-Industry-Affairs-%28Winter-2027%29/15965-en_US": {
           "title": "Intern, Government and Industry Affairs (Winter 2027)",
           "location": "Dorval, QC, CAN, H4S 1Y9",
@@ -2006,14 +2038,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-15",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Government-Affairs-%28Winter-2027%29/15966-en_US": {
-          "title": "Intern, Government Affairs (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-14",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Stress-Engineering-Final-Assembly-Line-%28Winter-2027%29/15981-en_US": {
           "title": "Intern, Stress Engineering - Final Assembly Line (Winter 2027)",
@@ -2155,7 +2179,7 @@
       }
     },
     "Ciena": {
-      "failures": 2
+      "failures": 3
     },
     "Nokia": {
       "failures": 0,
@@ -2264,8 +2288,66 @@
     }
   },
   "last_heartbeat": "2026-12-15",
-  "telegram_queue": [],
-  "email_queue": [],
+  "telegram_queue": [
+    {
+      "company": "Hitachi Rail",
+      "title": "Electro-Mechanical Engineering Intern (Winter or Summer 2027, 16months)",
+      "location": "Toronto, Ontario, Canada",
+      "country": "Canada",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern_R0141181"
+    },
+    {
+      "company": "Siemens",
+      "title": "Proposal Specialist co-op",
+      "location": "",
+      "country": "Canada",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532911"
+    }
+  ],
+  "email_queue": [
+    {
+      "company": "Hitachi Rail",
+      "title": "Network Design Intern (Winter 2027, 4months)",
+      "location": "Toronto, Ontario, Canada",
+      "country": "Canada",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Network-Design-Intern--Winter-2027--4months-_R0146650"
+    },
+    {
+      "company": "Hitachi Rail",
+      "title": "Software Analyst Intern (Winter 2027, 8months)",
+      "location": "Toronto, Ontario, Canada",
+      "country": "Canada",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861"
+    },
+    {
+      "company": "Hitachi Rail",
+      "title": "Production Planner Intern",
+      "location": "Stoney Creek, Ontario, Canada",
+      "country": "Canada",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/Production-Planner-Intern_R0154768"
+    },
+    {
+      "company": "Hitachi Rail",
+      "title": "Electro-Mechanical Engineering Intern (Winter or Summer 2027, 16months)",
+      "location": "Toronto, Ontario, Canada",
+      "country": "Canada",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern_R0141181"
+    },
+    {
+      "company": "Celestica",
+      "title": "Student Intern, Supply Line Management",
+      "location": "",
+      "country": "Canada",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Supply-Line-Management-ON/1466392033"
+    },
+    {
+      "company": "Siemens",
+      "title": "Proposal Specialist co-op",
+      "location": "",
+      "country": "Canada",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532911"
+    }
+  ],
   "last_email_slot": "2026-12-15T08:30:00-05:00",
   "pending_alerts": []
 }
