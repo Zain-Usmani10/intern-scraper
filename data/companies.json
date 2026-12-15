@@ -1168,5 +1168,240 @@
       "internships": 0,
       "internships_in_locations": 0
     }
+  },
+  {
+    "name": "Astera Labs",
+    "method": "greenhouse",
+    "params": {
+      "board": "asteralabs"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 179,
+      "reported_total": 179,
+      "internships": 1,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "Amazon Annapurna Labs",
+    "method": "amazon",
+    "params": {
+      "query": " ",
+      "extra_query": {
+        "business_category[]": "annapurna"
+      }
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 285,
+      "reported_total": 285,
+      "internships": 17,
+      "internships_in_locations": 1
+    }
+  },
+  {
+    "name": "Ciena",
+    "method": "workday",
+    "params": {
+      "host": "ciena.wd5.myworkdayjobs.com",
+      "tenant": "ciena",
+      "site": "Careers",
+      "search_text": "",
+      "applied_facets": {
+        "Location_Country": [
+          "a30a87ed25634629aa6c3958aa2b91ea"
+        ]
+      }
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 74,
+      "reported_total": 74,
+      "internships": 3,
+      "internships_in_locations": 3
+    }
+  },
+  {
+    "name": "Nokia",
+    "method": "oracle_hcm",
+    "params": {
+      "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
+      "site": "CX_1",
+      "location_ids": [
+        "300000000471544"
+      ]
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 67,
+      "reported_total": 67,
+      "internships": 1,
+      "internships_in_locations": 1
+    }
+  },
+  {
+    "name": "Hydro One",
+    "method": "browser_paginated",
+    "params": {
+      "url": "https://jobs.hydroone.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
+      "page_param": "startrow",
+      "first_page": 0,
+      "page_step": 25,
+      "link_pattern": "/job/[^/]+/\\d+",
+      "total_regex": "Results\\s*[\\d,]+\\D{1,5}[\\d,]+\\s+of\\s+([\\d,]+)"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 27,
+      "reported_total": 27,
+      "internships": 0,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "Apple",
+    "method": "browser_paginated",
+    "params": {
+      "url": "https://jobs.apple.com/en-ca/search?location=canada-CANC",
+      "page_param": "page",
+      "first_page": 1,
+      "page_step": 1,
+      "link_pattern": "/en-ca/details/[\\d-]+/[^/]+$",
+      "total_regex": "([\\d,]+) Results?\\b"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 30,
+      "reported_total": 30,
+      "internships": 2,
+      "internships_in_locations": 2
+    }
+  },
+  {
+    "name": "Arista Networks",
+    "method": "smartrecruiters",
+    "params": {
+      "company": "AristaNetworks"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 225,
+      "reported_total": 225,
+      "internships": 3,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "Jane Street",
+    "method": "greenhouse",
+    "params": {
+      "board": "janestreet"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 218,
+      "reported_total": 218,
+      "internships": 7,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "Optiver",
+    "method": "greenhouse",
+    "params": {
+      "board": "optiverus"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 138,
+      "reported_total": 138,
+      "internships": 15,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "IMC",
+    "method": "greenhouse",
+    "params": {
+      "board": "imc"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 140,
+      "reported_total": 140,
+      "internships": 13,
+      "internships_in_locations": 1
+    }
+  },
+  {
+    "name": "Hudson River Trading",
+    "method": "greenhouse",
+    "params": {
+      "board": "wehrtyou"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 82,
+      "reported_total": 82,
+      "internships": 8,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "DRW",
+    "method": "greenhouse",
+    "params": {
+      "board": "drweng"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 147,
+      "reported_total": 147,
+      "internships": 7,
+      "internships_in_locations": 0
+    }
+  },
+  {
+    "name": "Squarepoint",
+    "method": "greenhouse",
+    "params": {
+      "board": "squarepointcapital"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 86,
+      "reported_total": 86,
+      "internships": 6,
+      "internships_in_locations": 1
+    }
+  },
+  {
+    "name": "Tower Research",
+    "method": "greenhouse",
+    "params": {
+      "board": "towerresearchcapital"
+    },
+    "verified": {
+      "date": "2026-12-15",
+      "status": "pass",
+      "all_jobs": 90,
+      "reported_total": 90,
+      "internships": 13,
+      "internships_in_locations": 2
+    }
   }
 ]

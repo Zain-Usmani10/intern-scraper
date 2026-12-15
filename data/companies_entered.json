@@ -550,5 +550,125 @@
     "status": "added",
     "method": "browser_page",
     "reason": "The site reports no total, so compare these results with the site before approving."
+  },
+  {
+    "name": "Astera Labs",
+    "careers_url": "https://job-boards.greenhouse.io/asteralabs",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Amazon Annapurna Labs",
+    "careers_url": "https://www.amazon.jobs/en/business_categories/annapurna",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "amazon",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Ciena",
+    "careers_url": "https://ciena.wd5.myworkdayjobs.com/Careers",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "workday",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Nokia",
+    "careers_url": "https://jobs.nokia.com/en/sites/CX_1",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "oracle_hcm",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Hydro One",
+    "careers_url": "https://jobs.hydroone.com/search/",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "browser_paginated",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Apple",
+    "careers_url": "https://jobs.apple.com/en-ca/search?location=canada-CANC",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "browser_paginated",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Arista Networks",
+    "careers_url": "https://careers.smartrecruiters.com/AristaNetworks",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "smartrecruiters",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Jane Street",
+    "careers_url": "https://www.janestreet.com/join-jane-street/open-roles/",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Optiver",
+    "careers_url": "https://optiver.com/working-at-optiver/career-opportunities/",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "IMC",
+    "careers_url": "https://www.imc.com/us/careers/jobs",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Hudson River Trading",
+    "careers_url": "https://www.hudsonrivertrading.com/careers/",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "DRW",
+    "careers_url": "https://drw.com/work-at-drw/listings",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Squarepoint",
+    "careers_url": "https://www.squarepoint-capital.com/open-opportunities",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Tower Research",
+    "careers_url": "https://www.tower-research.com/open-positions",
+    "entered": "2026-12-15",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Citadel Securities",
+    "careers_url": "https://www.citadelsecurities.com/careers/open-opportunities/",
+    "entered": "2026-12-15",
+    "status": "needs new method",
+    "method": null,
+    "reason": "Custom WordPress listing, 10 jobs a page. Paging past page 1 returns HTTP 403 (bot protection), and per_page is ignored, so a full read can't be verified without bypassing that protection."
   }
 ]
