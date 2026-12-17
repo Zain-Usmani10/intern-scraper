@@ -83,8 +83,37 @@ def scrape_workday(companies, settings):
     return results
 
 
-def scrape_all(companies, settings):
-    workday = [company for company in companies if company["method"] == "workday"]
+def retry_failed(companies, found, settings):
+    """Give each failed company one more try, one at a time, after a pause.
+
+    Timeouts, server errors, partial reads and pages that load slowly often
+    work a minute later. Without this, a company waits an hour for the next run.
+    """
+    failed = [company for company in companies if "error" in found[company["name"]]]
+    if not failed:
+        return
+    time.sleep(settings["scraping"]["retry_failed_after_seconds"])
+    recovered = 0
+    for company in failed:
+        result = scrape_company(company, settings)
+        if "error" not in result:
+            found[company["name"]] = result
+            recovered += 1
+    print(f"Retry: {recovered} of {len(failed)} failed companies recovered.")
+
+
+def scrape_all(companies, settings, failures=None):
+    """failures: {name: failed runs in a row}, from the saved state.
+
+    Workday companies that have failed longest go first, while the shared
+    rate limit still has room. So each one gets read every few runs, instead
+    of the same ones being refused every time.
+    """
+    failures = failures or {}
+    workday = sorted(
+        (company for company in companies if company["method"] == "workday"),
+        key=lambda company: -failures.get(company["name"], 0),
+    )
     others = [company for company in companies if company["method"] != "workday"]
     workers = settings["scraping"]["companies_at_once"]
     with ThreadPoolExecutor(max_workers=1) as pool:
@@ -92,6 +121,7 @@ def scrape_all(companies, settings):
         with ThreadPoolExecutor(max_workers=workers) as other_pool:
             results = list(other_pool.map(lambda company: scrape_company(company, settings), others))
         found = {company["name"]: result for company, result in zip(others, results)}
+        retry_failed(others, found, settings)  # Runs while Workday is still going.
         found.update(workday_results.result())
     return {company["name"]: found[company["name"]] for company in companies}
 
@@ -138,14 +168,15 @@ def main():
         return 1
 
     companies = config.load_companies()
-    results = scrape_all(companies, settings)
+    state = state_store.load_state()
+    failures = {name: record.get("failures", 0) for name, record in state["companies"].items()}
+    results = scrape_all(companies, settings, failures)
 
     if args.dry_run:
         print_dry_run(results)
         return 0
 
     today = datetime.now(ZoneInfo(settings["alerts"]["timezone"])).date().isoformat()
-    state = state_store.load_state()
     new_jobs, messages = state_store.apply_results(state, results, today, settings)
 
     # New jobs wait in these saved queues until each one is delivered.

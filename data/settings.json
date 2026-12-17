@@ -3,6 +3,17 @@
     "allowed_countries": ["Canada"],
     "include_unknown_locations": true
   },
+  "title_groups": {
+    "_note": "A company with \"filters\": {\"title_group\": \"hardware\"} only alerts on titles with one of these words.",
+    "hardware": [
+      "hardware", "firmware", "embedded", "asic", "asics", "silicon", "post-silicon", "soc", "socs", "rtl",
+      "verification", "dv", "fpga", "chip", "chips", "circuit", "circuits", "analog", "mixed signal",
+      "digital design", "design engineer", "physical design", "dft", "validation", "electrical",
+      "semiconductor", "cpu", "gpu", "architecture", "vlsi", "layout", "rf", "signal integrity",
+      "power", "emulation", "test", "product engineer", "product engineering", "packaging", "systems engineer", "systems engineering", "hardware systems",
+      "device", "devices", "memory", "dram", "nand", "photonics", "optical", "sensor", "sensors"
+    ]
+  },
   "internship_filter": {
     "enabled_by_default": true,
     "keywords": [
@@ -29,6 +40,7 @@
     "request_timeout_seconds": 30,
     "page_settle_seconds": 8,
     "api_page_delay_seconds": 1,
+    "retry_failed_after_seconds": 30,
     "rate_limit_waits_seconds": [5, 20],
     "max_api_pages": 100,
     "max_browser_pages": 20

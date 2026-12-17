@@ -232,14 +232,6 @@
     "reason": "Read every job the site reports, twice, with stable results."
   },
   {
-    "name": "Tesla",
-    "careers_url": "https://www.tesla.com/careers/search/?query=intern",
-    "entered": "2026-11-03",
-    "status": "needs new method",
-    "method": null,
-    "reason": "Tesla runs its own in-house applicant tracking system behind bot protection, which returns 403 Access Denied to automated clients. None of the supported methods can reach it without bypassing that protection."
-  },
-  {
     "name": "Novarc",
     "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d355e8f6-9a6c-48a9-b7ba-45a41dc5daad&ccId=9200648065638_2&lang=en_CA",
     "entered": "2026-11-03",
@@ -670,5 +662,93 @@
     "status": "needs new method",
     "method": null,
     "reason": "Custom WordPress listing, 10 jobs a page. Paging past page 1 returns HTTP 403 (bot protection), and per_page is ignored, so a full read can't be verified without bypassing that protection."
+  },
+  {
+    "name": "Tenstorrent University",
+    "careers_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Astera Labs Early Career",
+    "careers_url": "https://job-boards.greenhouse.io/asteraearlycareer2027",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "NVIDIA (US)",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "workday",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Marvell (US)",
+    "careers_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "workday",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Micron",
+    "careers_url": "https://micron.wd1.myworkdayjobs.com/External",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "workday",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Qualcomm (US)",
+    "careers_url": "https://careers.qualcomm.com/careers",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "eightfold",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Apple (US)",
+    "careers_url": "https://jobs.apple.com/en-us/search?team=internships-STDNT-INTRN",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "browser_paginated",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Google",
+    "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?employment_type=INTERN",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "browser_paginated",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Meta",
+    "careers_url": "https://www.metacareers.com/jobsearch/?roles[0]=Internship",
+    "entered": "2026-12-16",
+    "status": "added",
+    "method": "browser_paginated",
+    "reason": "Read every job the site reports, twice, with stable results."
+  },
+  {
+    "name": "Microsoft",
+    "careers_url": "https://apply.careers.microsoft.com/careers?query=intern",
+    "entered": "2026-12-16",
+    "status": "rejected",
+    "method": null,
+    "reason": "Eightfold search API returns HTTP 429 (rate limited) while paging, even with slow pacing, so a full read can't be verified."
+  },
+  {
+    "name": "Tesla",
+    "careers_url": "https://www.tesla.com/careers/search/?query=intern",
+    "entered": "2026-12-16",
+    "status": "needs new method",
+    "method": null,
+    "reason": "Rechecked 2026-12-16: still HTTP 403 from bot protection."
   }
 ]

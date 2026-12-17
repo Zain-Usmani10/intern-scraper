@@ -1200,6 +1200,12 @@
       "reported_total": 285,
       "internships": 17,
       "internships_in_locations": 1
+    },
+    "filters": {
+      "countries": [
+        "Canada",
+        "United States"
+      ]
     }
   },
   {
@@ -1402,6 +1408,231 @@
       "reported_total": 90,
       "internships": 13,
       "internships_in_locations": 2
+    }
+  },
+  {
+    "name": "Tenstorrent University",
+    "method": "greenhouse",
+    "params": {
+      "board": "tenstorrentuniversity"
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 12,
+      "reported_total": 12,
+      "internships": 12,
+      "internships_in_locations": 6
+    }
+  },
+  {
+    "name": "Astera Labs Early Career",
+    "method": "greenhouse",
+    "params": {
+      "board": "asteraearlycareer2027"
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 67,
+      "reported_total": 67,
+      "internships": 53,
+      "internships_in_locations": 8
+    }
+  },
+  {
+    "name": "NVIDIA (US)",
+    "method": "workday",
+    "params": {
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite",
+      "search_text": "",
+      "applied_facets": {
+        "workerSubType": [
+          "0c40f6bd1d8f10adf6dae42e46d44a17"
+        ],
+        "locationHierarchy1": [
+          "2fcb99c455831013ea52fb338f2932d8"
+        ]
+      }
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 90,
+      "reported_total": 90,
+      "internships": 90,
+      "internships_in_locations": 90
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Marvell (US)",
+    "method": "workday",
+    "params": {
+      "host": "marvell.wd1.myworkdayjobs.com",
+      "tenant": "marvell",
+      "site": "MarvellCareers",
+      "search_text": "",
+      "applied_facets": {
+        "workerSubType": [
+          "65dea26481d001e09dfbab4927173419"
+        ],
+        "Country": [
+          "bc33aa3152ec42d4995f4791a106ed09"
+        ]
+      }
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 25,
+      "reported_total": 25,
+      "internships": 25,
+      "internships_in_locations": 25
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Micron",
+    "method": "workday",
+    "params": {
+      "host": "micron.wd1.myworkdayjobs.com",
+      "tenant": "micron",
+      "site": "External",
+      "search_text": "",
+      "applied_facets": {
+        "jobFamilyGroup": [
+          "bff7a31dbdd3010ca04a790caa01fe61"
+        ]
+      }
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 227,
+      "reported_total": 227,
+      "internships": 226,
+      "internships_in_locations": 69
+    },
+    "filters": {
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Qualcomm (US)",
+    "method": "eightfold",
+    "params": {
+      "url": "https://careers.qualcomm.com/careers?start=0&location=United%20States&pid=446721874877&sort_by=timestamp&filter_include_remote=0&filter_include_relocation=0&filter_seniority=Intern"
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 19,
+      "reported_total": 19,
+      "internships": 17,
+      "internships_in_locations": 17
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Apple (US)",
+    "method": "browser_paginated",
+    "params": {
+      "url": "https://jobs.apple.com/en-us/search?location=united-states-USA&team=internships-STDNT-INTRN",
+      "page_param": "page",
+      "first_page": 1,
+      "page_step": 1,
+      "link_pattern": "/en-us/details/[\\d-]+/[^/]+$",
+      "total_regex": "([\\d,]+) Results?\\b"
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 25,
+      "reported_total": 25,
+      "internships": 25,
+      "internships_in_locations": 25
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Google",
+    "method": "browser_paginated",
+    "params": {
+      "url": "https://www.google.com/about/careers/applications/jobs/results/?employment_type=INTERN&location=United%20States&location=Canada",
+      "page_param": "page",
+      "first_page": 1,
+      "page_step": 1,
+      "link_pattern": "/jobs/results/\\d+",
+      "total_regex": "([\\d,]+) jobs? matched"
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 17,
+      "reported_total": 17,
+      "internships": 17,
+      "internships_in_locations": 17
+    },
+    "filters": {
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Meta",
+    "method": "browser_paginated",
+    "params": {
+      "url": "https://www.metacareers.com/jobsearch/?roles[0]=Internship&offices[0]=North%20America",
+      "page_param": "page",
+      "first_page": 1,
+      "page_step": 1,
+      "link_pattern": "/profile/job_details/\\d+",
+      "total_regex": "([\\d,]+) Items"
+    },
+    "verified": {
+      "date": "2026-12-16",
+      "status": "pass",
+      "all_jobs": 134,
+      "reported_total": 134,
+      "internships": 134,
+      "internships_in_locations": 94
+    },
+    "filters": {
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "title_group": "hardware"
     }
   }
 ]
