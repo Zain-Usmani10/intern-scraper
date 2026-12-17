@@ -304,7 +304,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.garmin.com/jobs/19976": {
           "title": "Transportation Analyst Intern",
@@ -813,8 +813,8 @@
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineer---Master-or-PhD_R0095605": {
           "title": "Electrical Engineering Intern HVDC Master or PhD",
-          "location": "Saint-Laurent, Quebec, Canada; Remote - Quebec, Canada; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -956,7 +956,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-17",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -973,8 +973,8 @@
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/System-Technology-Research-Engineer----PhD-Intern-_JR0287000": {
           "title": "System Technology Research Engineer - (PhD Intern)",
-          "location": "US, Oregon, Hillsboro; US, California, Santa Clara; US, Texas, Austin",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1380,7 +1380,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.renesas.com/job/reliability-stress-lab-engineering-intern-in-palm-bay-florida-united-states-jid-7754": {
           "title": "Reliability Stress Lab Engineering Intern",
@@ -1461,8 +1461,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424": {
           "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "CA-ON - Ontario - Toronto; CA-ON - Ottawa; Canada",
+          "country": "Canada",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1739,7 +1739,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-17",
@@ -2265,7 +2265,7 @@
       }
     },
     "ABB": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "CAE": {
@@ -2278,30 +2278,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-17",
           "missed_runs": 0
-        },
-        "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-156--Supplier-Data-Agent-Intern_124527-1": {
-          "title": "C-GSS-156 Supplier Data Agent Intern",
-          "location": "Montreal (St. Laurent)",
-          "country": "",
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-12-08",
-          "missed_runs": 3
-        },
-        "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528": {
-          "title": "C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement",
-          "location": "Montreal (St. Laurent)",
-          "country": "",
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-12-08",
-          "missed_runs": 3
-        },
-        "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-MO-420-Manufacturing-Operations-Management-Intern_123305": {
-          "title": "C-MO-420 Manufacturing Operations Management Intern",
-          "location": "Montreal (St. Laurent)",
-          "country": "",
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-12-08",
-          "missed_runs": 3
         }
       }
     },
@@ -2327,7 +2303,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -3622,7 +3598,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -3778,8 +3754,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174": {
           "title": "PhD Research Intern, Circuits - 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "US, CA, Santa Clara; US, NC, Durham; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3839,8 +3815,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3863,8 +3839,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3887,8 +3863,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Silicon-Photonics---Optical-Communications_2604414": {
           "title": "Ph.D. Intern - Silicon Photonics & Optical Communications",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
+          "location": "9 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -4012,8 +3988,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -4052,8 +4028,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
