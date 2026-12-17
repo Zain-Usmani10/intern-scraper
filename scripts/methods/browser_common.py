@@ -30,7 +30,10 @@ BLOCKED_RESOURCES = {"image", "media", "font"}
 def browser_page(settings):
     """Yield one Chromium page that skips images, video, and fonts."""
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
+        try:
+            browser = playwright.chromium.launch()
+        except Exception:  # Linux laptop: no Playwright Chromium, so use the installed Google Chrome
+            browser = playwright.chromium.launch(channel="chrome")
         try:
             context = browser.new_context(user_agent=USER_AGENT)
             context.route(

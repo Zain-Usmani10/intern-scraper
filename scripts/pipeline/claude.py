@@ -7,6 +7,7 @@ captures the reply, so nothing prints to your terminal.
 
 import json
 import shutil
+import os
 import subprocess
 import time
 from datetime import datetime
@@ -72,7 +73,10 @@ def run(prompt_key, values, timeout_seconds, settings):
         stdout, stderr = process.communicate(build_prompt(prompt_key, values), timeout=timeout_seconds)
     except subprocess.TimeoutExpired:
         # Kill Claude and anything it started.
-        subprocess.run(["taskkill", "/T", "/F", "/PID", str(process.pid)], capture_output=True)
+        if os.name == "nt":
+            subprocess.run(["taskkill", "/T", "/F", "/PID", str(process.pid)], capture_output=True)
+        else:
+            process.kill()
         process.communicate()
         entry.update(seconds=round(time.time() - started), error="timed out")
         log_call(entry)
