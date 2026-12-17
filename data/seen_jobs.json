@@ -813,8 +813,8 @@
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineer---Master-or-PhD_R0095605": {
           "title": "Electrical Engineering Intern HVDC Master or PhD",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Saint-Laurent, Quebec, Canada; Remote - Quebec, Canada; Canada",
+          "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -850,14 +850,6 @@
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-17",
           "missed_runs": 0
-        },
-        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/Production-Planner-Intern_R0154768": {
-          "title": "Production Planner Intern",
-          "location": "Stoney Creek, Ontario, Canada",
-          "country": "Canada",
-          "first_seen": "2026-12-15",
-          "last_seen": "2026-12-16",
-          "missed_runs": 3
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern_R0141181": {
           "title": "Electro-Mechanical Engineering Intern (Winter or Summer 2027, 16months)",
@@ -964,7 +956,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -989,8 +981,8 @@
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661": {
           "title": "AI-Driven Physical Design Engineering (PhD Intern)",
-          "location": "US, California, Santa Clara; US, Colorado, Fort Collins; US, Massachusetts, Beaver Brook",
-          "country": "United States",
+          "location": "5 Locations",
+          "country": "",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1160,38 +1152,6 @@
     "Aptiv": {
       "failures": 0,
       "seen": {
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383": {
-          "title": "Cloud Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704364": {
-          "title": "Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704365": {
-          "title": "Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704366": {
-          "title": "Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704357": {
           "title": "Engineering Intern",
           "location": "CAN Kanata (2), ON - WR",
@@ -1216,30 +1176,6 @@
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371": {
-          "title": "Linux Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370": {
-          "title": "Linux Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/HVP-Cert---Engineering-Intern_J000704374": {
-          "title": "HVP/Cert Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375": {
           "title": "Cloud Software Engineer Intern",
           "location": "CAN Kanata (2), ON - WR",
@@ -1247,14 +1183,6 @@
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-17",
           "missed_runs": 0
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376": {
-          "title": "Cloud Engineer Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
         },
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378": {
           "title": "HVP/Cert Engineer Intern",
@@ -1272,22 +1200,6 @@
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/HVP-Cert-Engineering-Intern_J000704377": {
-          "title": "HVP/Cert Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704381": {
-          "title": "Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380": {
           "title": "Cloud Engineer Intern",
           "location": "CAN Kanata (2), ON - WR",
@@ -1295,22 +1207,6 @@
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-17",
           "missed_runs": 0
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineering-Intern_J000704372": {
-          "title": "HVP/Cert Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
-        },
-        "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704361": {
-          "title": "Engineering Intern",
-          "location": "CAN Kanata (2), ON - WR",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-15",
-          "missed_runs": 3
         },
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704362": {
           "title": "Engineering Intern",
@@ -1368,7 +1264,7 @@
           "country": "",
           "first_seen": "2026-11-26",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.synopsys.com/job/nepean/summer-2027-engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960": {
           "title": "Summer 2027: Engineering Documentation and AI Automation Internship (16-Month Co-op)",
@@ -1565,8 +1461,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525": {
           "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
-          "location": "Ottawa, Canada; Toronto, Canada; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -2378,19 +2274,10 @@
     },
     "ABB": {
       "failures": 0,
-      "seen": {
-        "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Saint-Laurent-Quebec-Canada/Electrical-Engineering-Intern-Winter-2027_JR00054491": {
-          "title": "Electrical Engineering Intern-Winter 2027",
-          "location": "Saint-Laurent, Quebec, Canada",
-          "country": "Canada",
-          "first_seen": "2026-12-04",
-          "last_seen": "2026-12-14",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "CAE": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -3891,8 +3778,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395": {
           "title": "PhD Research Intern, Architecture – 2027",
-          "location": "US, CA, Santa Clara; US, MA, Westford; US, WA, Seattle",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3960,8 +3847,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -4008,16 +3895,16 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Silicon-Photonics---Optical-Communications_2604414": {
           "title": "Ph.D. Intern - Silicon Photonics & Optical Communications",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
+          "location": "9 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -4133,8 +4020,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -4165,16 +4052,16 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
