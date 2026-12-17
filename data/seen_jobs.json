@@ -227,8 +227,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -304,7 +304,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.garmin.com/jobs/19976": {
           "title": "Transportation Analyst Intern",
@@ -489,7 +489,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-17",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -956,7 +956,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -973,16 +973,16 @@
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/System-Technology-Research-Engineer----PhD-Intern-_JR0287000": {
           "title": "System Technology Research Engineer - (PhD Intern)",
-          "location": "3 Locations",
-          "country": "",
+          "location": "US, Oregon, Hillsboro; US, California, Santa Clara; US, Texas, Austin",
+          "country": "United States",
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661": {
           "title": "AI-Driven Physical Design Engineering (PhD Intern)",
-          "location": "US, California, Santa Clara; US, Colorado, Fort Collins; US, Massachusetts, Beaver Brook",
-          "country": "United States",
+          "location": "5 Locations",
+          "country": "",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1380,7 +1380,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.renesas.com/job/reliability-stress-lab-engineering-intern-in-palm-bay-florida-united-states-jid-7754": {
           "title": "Reliability Stress Lab Engineering Intern",
@@ -1457,12 +1457,12 @@
           "country": "",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-17",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424": {
           "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
-          "location": "CA-ON - Ontario - Toronto; CA-ON - Ottawa; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1739,7 +1739,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
+          "location": "4 Locations",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-17",
@@ -1881,7 +1881,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Whitewater-WI---USA/EHS-Intern_JR18055": {
           "title": "EHS Intern",
@@ -2304,7 +2304,8 @@
     },
     "Thales Canada": {
       "failures": 0,
-      "seen": {}
+      "seen": {},
+      "broken_runs": 1
     },
     "Lockheed Martin Canada": {
       "failures": 0,
@@ -3754,8 +3755,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174": {
           "title": "PhD Research Intern, Circuits - 2027",
-          "location": "US, CA, Santa Clara; US, NC, Durham; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3791,8 +3792,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Architecture--DSP---Systems-Architecture_2604415": {
           "title": "Ph.D. Intern - Architecture, DSP & Systems Architecture",
-          "location": "7 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3815,8 +3816,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3839,8 +3840,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3855,8 +3856,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Advanced-Packaging---Physical-Integration_2604413": {
           "title": "Ph.D. Intern - Advanced Packaging & Physical Integration",
-          "location": "7 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3871,8 +3872,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3988,8 +3989,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
