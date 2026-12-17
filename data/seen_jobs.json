@@ -227,8 +227,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -248,7 +248,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -489,7 +489,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -510,7 +510,7 @@
       }
     },
     "AMD": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -956,7 +956,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -973,8 +973,8 @@
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/System-Technology-Research-Engineer----PhD-Intern-_JR0287000": {
           "title": "System Technology Research Engineer - (PhD Intern)",
-          "location": "US, Oregon, Hillsboro; US, California, Santa Clara; US, Texas, Austin",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1374,14 +1374,6 @@
     "Renesas": {
       "failures": 0,
       "seen": {
-        "https://jobs.renesas.com/job/design-verification-intern-in-duluth-georgia-united-states-jid-7769": {
-          "title": "Design Verification Intern",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://jobs.renesas.com/job/reliability-stress-lab-engineering-intern-in-palm-bay-florida-united-states-jid-7754": {
           "title": "Reliability Stress Lab Engineering Intern",
           "location": "",
@@ -1457,12 +1449,12 @@
           "country": "",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424": {
           "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "CA-ON - Ontario - Toronto; CA-ON - Ottawa; Canada",
+          "country": "Canada",
           "first_seen": "2026-11-16",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1801,7 +1793,7 @@
       }
     },
     "ecobee": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046": {
           "title": "Summer 2027 - Operations Engineering Intern",
@@ -2305,7 +2297,7 @@
     "Thales Canada": {
       "failures": 0,
       "seen": {},
-      "broken_runs": 1
+      "broken_runs": 2
     },
     "Lockheed Martin Canada": {
       "failures": 0,
@@ -3755,8 +3747,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174": {
           "title": "PhD Research Intern, Circuits - 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "US, CA, Santa Clara; US, NC, Durham; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3792,8 +3784,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Architecture--DSP---Systems-Architecture_2604415": {
           "title": "Ph.D. Intern - Architecture, DSP & Systems Architecture",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
+          "location": "7 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3816,8 +3808,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3840,15 +3832,15 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "location": "3 Locations",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
@@ -3856,8 +3848,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Advanced-Packaging---Physical-Integration_2604413": {
           "title": "Ph.D. Intern - Advanced Packaging & Physical Integration",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
+          "location": "7 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3880,8 +3872,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Analog--Mixed-Signal---Circuit-Design_2604142": {
           "title": "Ph.D. Intern - Analog, Mixed Signal & Circuit Design",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -4029,8 +4021,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
