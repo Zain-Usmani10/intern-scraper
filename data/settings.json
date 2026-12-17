@@ -1,36 +1,101 @@
 {
   "locations": {
-    "allowed_countries": ["Canada"],
+    "allowed_countries": [
+      "Canada",
+      "United States"
+    ],
     "include_unknown_locations": true
   },
   "title_groups": {
     "_note": "A company with \"filters\": {\"title_group\": \"hardware\"} only alerts on titles with one of these words.",
     "hardware": [
-      "hardware", "firmware", "embedded", "asic", "asics", "silicon", "post-silicon", "soc", "socs", "rtl",
-      "verification", "dv", "fpga", "chip", "chips", "circuit", "circuits", "analog", "mixed signal",
-      "digital design", "design engineer", "physical design", "dft", "validation", "electrical",
-      "semiconductor", "cpu", "gpu", "architecture", "vlsi", "layout", "rf", "signal integrity",
-      "power", "emulation", "test", "product engineer", "product engineering", "packaging", "systems engineer", "systems engineering", "hardware systems",
-      "device", "devices", "memory", "dram", "nand", "photonics", "optical", "sensor", "sensors"
+      "hardware",
+      "firmware",
+      "embedded",
+      "asic",
+      "asics",
+      "silicon",
+      "post-silicon",
+      "soc",
+      "socs",
+      "rtl",
+      "verification",
+      "dv",
+      "fpga",
+      "chip",
+      "chips",
+      "circuit",
+      "circuits",
+      "analog",
+      "mixed signal",
+      "digital design",
+      "design engineer",
+      "physical design",
+      "dft",
+      "validation",
+      "electrical",
+      "semiconductor",
+      "cpu",
+      "gpu",
+      "architecture",
+      "vlsi",
+      "layout",
+      "rf",
+      "signal integrity",
+      "power",
+      "emulation",
+      "test",
+      "product engineer",
+      "product engineering",
+      "packaging",
+      "systems engineer",
+      "systems engineering",
+      "hardware systems",
+      "device",
+      "devices",
+      "memory",
+      "dram",
+      "nand",
+      "photonics",
+      "optical",
+      "sensor",
+      "sensors"
     ]
   },
   "internship_filter": {
     "enabled_by_default": true,
     "keywords": [
-      "intern", "interns", "internship", "internships",
-      "co-op", "co-ops",
-      "student", "students",
-      "university", "universities", "campus",
-      "early career", "early careers",
-      "apprentice", "apprentices", "apprenticeship", "apprenticeships",
-      "trainee", "trainees",
-      "summer analyst", "summer analysts",
-      "summer associate", "summer associates"
+      "intern",
+      "interns",
+      "internship",
+      "internships",
+      "co-op",
+      "co-ops",
+      "student",
+      "students",
+      "university",
+      "universities",
+      "campus",
+      "early career",
+      "early careers",
+      "apprentice",
+      "apprentices",
+      "apprenticeship",
+      "apprenticeships",
+      "trainee",
+      "trainees",
+      "summer analyst",
+      "summer analysts",
+      "summer associate",
+      "summer associates"
     ]
   },
   "alerts": {
     "timezone": "America/Toronto",
-    "email_times": ["08:30", "16:30"],
+    "email_times": [
+      "08:30",
+      "16:30"
+    ],
     "failures_before_alert": 3,
     "forget_after_missed_runs": 3,
     "telegram_delay_seconds": 1
@@ -41,15 +106,24 @@
     "page_settle_seconds": 8,
     "api_page_delay_seconds": 1,
     "retry_failed_after_seconds": 30,
-    "rate_limit_waits_seconds": [5, 20],
+    "rate_limit_waits_seconds": [
+      5,
+      20
+    ],
     "max_api_pages": 100,
     "max_browser_pages": 20
   },
   "workday": {
     "company_delay_seconds": 3,
-    "first_try_waits_seconds": [5],
+    "first_try_waits_seconds": [
+      5
+    ],
     "retry_cooldown_seconds": 60,
-    "retry_waits_seconds": [10, 30, 60],
+    "retry_waits_seconds": [
+      10,
+      30,
+      60
+    ],
     "time_limit_seconds": 600
   },
   "add_company": {
