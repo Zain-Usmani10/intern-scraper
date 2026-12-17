@@ -483,14 +483,6 @@
     "Semtech": {
       "failures": 1,
       "seen": {
-        "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620": {
-          "title": "Digital IC Design Engineering Intern",
-          "location": "CAN - Ottawa, ON",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
           "location": "CAN - Burlington, ON",
@@ -813,8 +805,8 @@
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineer---Master-or-PhD_R0095605": {
           "title": "Electrical Engineering Intern HVDC Master or PhD",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Saint-Laurent, Quebec, Canada; Remote - Quebec, Canada; Canada",
+          "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -977,12 +969,12 @@
           "country": "",
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661": {
           "title": "AI-Driven Physical Design Engineering (PhD Intern)",
-          "location": "5 Locations",
-          "country": "",
+          "location": "US, California, Santa Clara; US, Colorado, Fort Collins; US, Massachusetts, Beaver Brook",
+          "country": "United States",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -1041,7 +1033,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640": {
           "title": "SOC Design Verification Intern (2026 intern)",
@@ -1442,14 +1434,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-17",
           "missed_runs": 0
-        },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525": {
-          "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
-          "location": "2 Locations",
-          "country": "",
-          "first_seen": "2026-11-13",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424": {
           "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
@@ -1881,7 +1865,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Whitewater-WI---USA/EHS-Intern_JR18055": {
           "title": "EHS Intern",
@@ -2303,9 +2287,8 @@
       }
     },
     "Thales Canada": {
-      "failures": 1,
-      "seen": {},
-      "broken_runs": 3
+      "failures": 0,
+      "seen": {}
     },
     "Lockheed Martin Canada": {
       "failures": 0,
@@ -3747,8 +3730,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395": {
           "title": "PhD Research Intern, Architecture – 2027",
-          "location": "3 Locations",
-          "country": "",
+          "location": "US, CA, Santa Clara; US, MA, Westford; US, WA, Seattle",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3840,8 +3823,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3872,16 +3855,16 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Analog--Mixed-Signal---Circuit-Design_2604142": {
           "title": "Ph.D. Intern - Analog, Mixed Signal & Circuit Design",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3969,7 +3952,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115379": {
           "title": "Intern - Process Integration, Advanced Packaging",
