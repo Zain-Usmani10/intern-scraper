@@ -139,68 +139,11 @@
     },
     "Figma": {
       "failures": 0,
-      "seen": {
-        "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004": {
-          "title": "PhD Intern, AI Applied Scientist (2027)",
-          "location": "San Francisco, CA • New York, NY; US",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004": {
-          "title": "PhD Intern, Data Science (2027)",
-          "location": "San Francisco, CA • New York, NY; US",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004": {
-          "title": "PhD Intern, Security Engineer (2027)",
-          "location": "San Francisco, CA • New York, NY; US",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004": {
-          "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-          "location": "San Francisco, CA • New York, NY; US",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004": {
-          "title": "Product Design Intern (2027)",
-          "location": "San Francisco, CA • New York, NY; US",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004": {
-          "title": "Software Engineer Intern (Summer 2027)",
-          "location": "San Francisco, CA • New York, NY; US",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "NVIDIA": {
       "failures": 0,
       "seen": {
-        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997": {
-          "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027",
-          "location": "Canada, Toronto",
-          "country": "Canada",
-          "first_seen": "2026-11-03",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": {
           "title": "Deep Learning Applied Research Intern – Summer 2027",
           "location": "Canada, Toronto",
@@ -240,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 13,
+      "failures": 14,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -494,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 13,
+      "failures": 14,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -523,7 +466,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "Fortinet": {
@@ -795,14 +738,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineer---Master-or-PhD_R0095605": {
-          "title": "Electrical Engineering Intern HVDC Master or PhD",
-          "location": "Saint-Laurent, Quebec, Canada; Remote - Quebec, Canada; Canada",
-          "country": "Canada",
-          "first_seen": "2026-11-04",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineering_R0077925": {
           "title": "Stagiaire en génie électrique",
           "location": "Saint-Laurent, Quebec, Canada",
@@ -899,7 +834,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -940,7 +875,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-18",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -954,158 +889,6 @@
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661": {
-          "title": "AI-Driven Physical Design Engineering (PhD Intern)",
-          "location": "US, California, Santa Clara; US, Colorado, Fort Collins; US, Massachusetts, Beaver Brook",
-          "country": "United States",
-          "first_seen": "2026-12-15",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233": {
-          "title": "AI/LLM Engineering PhD Intern",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975": {
-          "title": "Facilities Technician Intern",
-          "location": "US, Arizona, Phoenix",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1": {
-          "title": "Graduate Technical Intern - Foundry Construction Engineering",
-          "location": "US, Arizona, Phoenix",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044": {
-          "title": "Agentic AI - Data Science & Analytics (Graduate Intern)",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065": {
-          "title": "Facilities Services Undergraduate Intern",
-          "location": "US, Arizona, Phoenix",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305": {
-          "title": "Research PhD Intern - AI Systems",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640": {
-          "title": "SOC Design Verification Intern (2026 intern)",
-          "location": "US, California, Santa Clara",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Semiconductor-Device-Modeling-Intern_JR0289406": {
-          "title": "Semiconductor Device Modeling PhD Intern",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Facilities-Water-Treatment-Technician-Intern_JR0287403": {
-          "title": "Facilities Water Treatment Technician Intern",
-          "location": "US, New Mexico, Albuquerque",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/New-Mexico-WPM-Manufacturing-Technician-Internship_JR0285454": {
-          "title": "New Mexico WPM Manufacturing Technician Internship",
-          "location": "US, New Mexico, Albuquerque",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136": {
-          "title": "AI Data Science / Software Engineering PhD Intern New 2027",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140": {
-          "title": "AI Data Science / Software Engineering PhD Intern New 2027",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Facilities-Technician-Intern_JR0286923": {
-          "title": "Facilities Technician Intern",
-          "location": "US, New Mexico, Albuquerque",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083": {
-          "title": "Process Integ and Yield Eng PhD Intern Grade 029 new 2027",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951": {
-          "title": "Module Engineer PhD Intern New 2027",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Eng-PhD-Intern--2027_JR0288068": {
-          "title": "Process Integration and Yield Eng PhD Intern, 2027",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1": {
-          "title": "Software Engineering - PhD Intern",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0287021": {
-          "title": "Module Engineering PhD Intern New 2027",
-          "location": "US, Oregon, Hillsboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -1188,32 +971,7 @@
     },
     "Microchip": {
       "failures": 0,
-      "seen": {
-        "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/OR---Gresham/Intern-Equipment-Technician_R4577-26": {
-          "title": "Intern-Equipment Technician",
-          "location": "OR - Gresham",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26": {
-          "title": "Intern - Device Engineer",
-          "location": "CA - San Jose - Fortune Dr (Micrel HDQ)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/TX---Houston---Compaq-Center-Dr/Intern-Engineering--Applications-_R3714-26": {
-          "title": "Intern-Engineering (Applications)",
-          "location": "TX - Houston - Compaq Center Dr",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Synopsys": {
       "failures": 0,
@@ -1256,125 +1014,11 @@
     },
     "Infineon": {
       "failures": 0,
-      "seen": {
-        "https://jobs.infineon.com/careers/job/563808972303150": {
-          "title": "Intern- Analog Design",
-          "location": "Austin, TX, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808972077332": {
-          "title": "Internship – R&D Project Specialist",
-          "location": "Leominster, MA, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808970287558": {
-          "title": "Internship - Applications Engineer",
-          "location": "Warwick, RI, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808971909400": {
-          "title": "Internship - Product Marketing Engineer",
-          "location": "Dallas, TX, United States; El Segundo, CA, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808972409766": {
-          "title": "Internship – Environmental Health and Safety",
-          "location": "Leominster, MA, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808968881692": {
-          "title": "Internship - Analog Mixed-Signal Design",
-          "location": "San Jose, CA, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808971993440": {
-          "title": "Internship - Assembly Equipment Engineer",
-          "location": "Leominster, MA, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808971999082": {
-          "title": "Internship - PDK Engineer",
-          "location": "Lexington, KY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.infineon.com/careers/job/563808971993442": {
-          "title": "Internship - Calibration Equipment Engineering",
-          "location": "Leominster, MA, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Renesas": {
       "failures": 0,
-      "seen": {
-        "https://jobs.renesas.com/job/reliability-stress-lab-engineering-intern-in-palm-bay-florida-united-states-jid-7754": {
-          "title": "Reliability Stress Lab Engineering Intern",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.renesas.com/job/failure-analysis-engineering-intern-in-palm-bay-florida-united-states-jid-7753": {
-          "title": "Failure Analysis Engineering Intern",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.renesas.com/job/intern-process-engineer-in-palm-bay-florida-united-states-jid-7748": {
-          "title": "Intern, Process Engineer",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.renesas.com/job/intern-equipment-maintenance-technician-in-palm-bay-florida-united-states-jid-7648": {
-          "title": "Intern- Equipment Maintenance Technician",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.renesas.com/job/intern-equipment-maintenance-technician-in-palm-bay-florida-united-states-jid-7562": {
-          "title": "Intern- Equipment Maintenance Technician",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Marvell": {
       "failures": 0,
@@ -1403,14 +1047,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Ontario---Toronto/System-Engineer---Optical-DSP-Intern--PhD----Co-Op-2027_2604424": {
-          "title": "System Engineer - Optical DSP Intern (PhD) - Co-Op 2027",
-          "location": "CA-ON - Ontario - Toronto; CA-ON - Ottawa; Canada",
-          "country": "Canada",
-          "first_seen": "2026-11-16",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621": {
           "title": "Analog Design Intern",
           "location": "Ottawa, Canada",
@@ -1418,37 +1054,12 @@
           "first_seen": "2026-11-23",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159": {
-          "title": "Model Correlation & SI Intern (MS/PhD) – Co-Op 2027",
-          "location": "Ottawa, Canada",
-          "country": "Canada",
-          "first_seen": "2026-11-30",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
     "Cerebras": {
       "failures": 0,
-      "seen": {
-        "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b": {
-          "title": "System Engineer Intern",
-          "location": "Sunnyvale, CA; United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75": {
-          "title": "SI/PI Intern",
-          "location": "Sunnyvale, CA; United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Magna": {
       "failures": 0,
@@ -1697,14 +1308,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1": {
-          "title": "Co-op, Robotics Integration & Development (May - Aug 2027)",
-          "location": "Waterloo, Ontario, Canada",
-          "country": "Canada",
-          "first_seen": "2026-12-11",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1": {
           "title": "Co-op, Robotics Research - Physical AI (Summer 2027)",
           "location": "Waterloo, Ontario, Canada",
@@ -1745,7 +1348,7 @@
       }
     },
     "ecobee": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046": {
           "title": "Summer 2027 - Operations Engineering Intern",
@@ -1753,7 +1356,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-Engineering_JR16473": {
           "title": "Intern Engineering",
@@ -1761,7 +1364,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Shelton-CT---USA/Generator-Technician-Trainee_JR19100": {
           "title": "Generator Technician Trainee",
@@ -1769,7 +1372,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Trenton-SC---USA/Operations-Intern_JR19048-1": {
           "title": "2027 Summer Operations Training & Development Intern",
@@ -1777,7 +1380,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-Sourcing_JR18479-1": {
           "title": "Intern Sourcing",
@@ -1785,7 +1388,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Pewaukee-WI---USA/Consumer-Experience-Program-Coordinator-Intern_JR17204": {
           "title": "Consumer Experience Program Coordinator Intern",
@@ -1793,7 +1396,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Trenton-SC---USA/Operations-Engineering-Intern---Spring-2027_JR19047": {
           "title": "Operations Engineering Intern - Spring 2027",
@@ -1801,7 +1404,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511": {
           "title": "Intern AI Engineering",
@@ -1809,7 +1412,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Beaver-Dam-WI---USA/Material-Handler-Student--1st-Shift_JR18992-1": {
           "title": "Material Handler Student- 1st Shift",
@@ -1817,7 +1420,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Whitewater-WI---USA/EHS-Intern_JR18055": {
           "title": "EHS Intern",
@@ -1825,7 +1428,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-Human-Resources-Shared-Services_JR18062-1": {
           "title": "Intern Human Resources Shared Services",
@@ -1833,7 +1436,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Operations-Intern---Quality_JR17128": {
           "title": "Operations Intern - Quality",
@@ -1841,7 +1444,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/XMLNAME-2027-Summer-Intern-Digital-Manufacturing-Engineering_JR16255": {
           "title": "2027 Summer Intern Digital Manufacturing Engineering",
@@ -1849,7 +1452,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/North-Billerica-MA---USA/Mechanical-Design-Engineering-Intern_JR14679": {
           "title": "Mechanical Design Engineering Intern",
@@ -1857,7 +1460,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://generac.wd5.myworkdayjobs.com/External/job/Santa-Monica-CA----USA/Lab-Technician-Intern_JR14695": {
           "title": "Lab Technician Intern",
@@ -1865,12 +1468,12 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1883,70 +1486,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Sales-Support-and-Market-Analyst_20261647": {
-          "title": "Internship - Sales Support and Market Analyst",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Test-Development_20261580": {
-          "title": "Internship - Test Development",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771": {
-          "title": "Internship - Data Science & Analytics",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261644": {
-          "title": "Internship - Field Application Engineer",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261645": {
-          "title": "Internship - Field Application Engineer",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261646": {
-          "title": "Internship - Field Application Engineer",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Mechanical-Engineer_20261465": {
-          "title": "Internship - Mechanical Engineer",
-          "location": "USA - CA - San Jose (Ridder)",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---NC--Greensboro/Internship---MOCVD-Process-Engineer_20261460": {
-          "title": "Internship - MOCVD Process Engineer",
-          "location": "USA - NC- Greensboro",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -2213,7 +1752,7 @@
       "seen": {}
     },
     "CAE": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
           "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
@@ -2247,7 +1786,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2717,74 +2256,15 @@
     },
     "Arista Networks": {
       "failures": 0,
-      "seen": {
-        "https://jobs.smartrecruiters.com/AristaNetworks/744000160961018": {
-          "title": "Data Analytics Intern",
-          "location": "Austin, TX, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://jobs.smartrecruiters.com/AristaNetworks/744000151659973": {
-          "title": "Hardware Intern",
-          "location": "Nashua, NH, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Jane Street": {
       "failures": 0,
-      "seen": {
-        "https://www.janestreet.com/join-jane-street/apply/8448713002?gh_jid=8448713002": {
-          "title": "Campus Recruiter, Early Careers Partnerships & Initiatives",
-          "location": "New York, New York, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.janestreet.com/join-jane-street/apply/8229056002?gh_jid=8229056002": {
-          "title": "Campus Recruiter, Machine Learning and Quantitative Research",
-          "location": "New York, New York, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.janestreet.com/join-jane-street/apply/8345570002?gh_jid=8345570002": {
-          "title": "Campus Recruiter, Technology",
-          "location": "New York, New York, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Optiver": {
       "failures": 0,
-      "seen": {
-        "https://www.optiver.com/join-us/jobs/8641352002?gh_jid=8641352002": {
-          "title": "FPGA Engineer Intern (Summer 2027 - Austin)",
-          "location": "Austin, Texas, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.optiver.com/join-us/jobs/8402114002?gh_jid=8402114002": {
-          "title": "FPGA Engineer Intern (Summer 2027 - Chicago)",
-          "location": "Chicago, Illinois, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "IMC": {
       "failures": 0,
@@ -2796,122 +2276,16 @@
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101": {
-          "title": "Deep Learning Research Intern - Summer 2027 - New York",
-          "location": "New York, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.eu.greenhouse.io/imc/jobs/4962456101": {
-          "title": "Machine Learning Engineer Intern - Summer 2027",
-          "location": "New York, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.eu.greenhouse.io/imc/jobs/4907399101": {
-          "title": "Quantitative Research Intern (BS/MS) - Summer 2027",
-          "location": "Chicago, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.eu.greenhouse.io/imc/jobs/4907400101": {
-          "title": "Quantitative Research Intern (PhD) - Summer 2027",
-          "location": "Chicago, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101": {
-          "title": "Research Analyst Intern - Summer 2027",
-          "location": "Chicago, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.eu.greenhouse.io/imc/jobs/4796143101": {
-          "title": "Software Engineer, Early Career",
-          "location": "Chicago, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
     "Hudson River Trading": {
       "failures": 0,
-      "seen": {
-        "https://www.hudsonrivertrading.com/careers/job?gh_jid=8059837": {
-          "title": "Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027",
-          "location": "London, United Kingdom; New York, NY, United States; Singapore; London, United Kingdom; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.hudsonrivertrading.com/careers/job?gh_jid=8257369": {
-          "title": "Data Scientist Intern - 2027",
-          "location": "London, United Kingdom; New York, NY, United States; London, United Kingdom; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.hudsonrivertrading.com/careers/job?gh_jid=7899574": {
-          "title": "Hardware Engineer Internship - Summer 2027",
-          "location": "New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.hudsonrivertrading.com/careers/job?gh_jid=8052083": {
-          "title": "Software Engineering Internship (C++ or Python) – Summer 2027",
-          "location": "Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore; London, United Kingdom; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "DRW": {
       "failures": 0,
-      "seen": {
-        "https://job-boards.greenhouse.io/drweng/jobs/7818540": {
-          "title": "Quantitative Research Intern",
-          "location": "Chicago, New York City; Chicago, IL, United States; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/drweng/jobs/7668776": {
-          "title": "Quantitative Trading Analyst Intern",
-          "location": "Chicago, Illinois; Chicago, IL, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/drweng/jobs/8394092": {
-          "title": "University Talent Acquisition Analyst",
-          "location": "Chicago, IL, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Squarepoint": {
       "failures": 0,
@@ -2923,22 +2297,6 @@
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://www.squarepoint-capital.com/open-opportunities?gh_jid=8203583&id=8203583": {
-          "title": "Campus Recruitment Specialist",
-          "location": "London, Paris, New York; London, United Kingdom; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.squarepoint-capital.com/open-opportunities?gh_jid=243853&id=243853": {
-          "title": "Intern Quant Researcher",
-          "location": "London, Paris, New York, Singapore, Hong Kong; Hong Kong; London, United Kingdom",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -2960,38 +2318,6 @@
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://www.tower-research.com/open-positions?gh_jid=8372658": {
-          "title": "Finance Intern",
-          "location": "New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.tower-research.com/open-positions?gh_jid=8044334": {
-          "title": "Quantitative Developer Intern - Summer 2027",
-          "location": "New York, Chicago; Chicago, IL, United States; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.tower-research.com/open-positions?gh_jid=8024138": {
-          "title": "Quantitative Trader Intern, PhD",
-          "location": "New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.tower-research.com/open-positions?gh_jid=8024128": {
-          "title": "Quantitative Trader/Researcher Intern - Summer 2027",
-          "location": "New York, Chicago; Chicago, IL, United States; New York, NY, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -3045,54 +2371,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007": {
-          "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)",
-          "location": "Austin, Texas, United States; Santa Clara, California, United States; Austin, Texas, United States; Santa Clara, California, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007": {
-          "title": "AI Software Intern (USA)",
-          "location": "Austin, Texas, United States; Santa Clara, California, United States; Austin, Texas, United States; Santa Clara, California, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007": {
-          "title": "Hardware Intern - Architecture, AI HW & SoC (USA)",
-          "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States; Austin, Texas, United States; Boston, Massachusetts, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256699007": {
-          "title": "Intern, RISC-V CPU (USA)",
-          "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States; Austin, Texas, United States; Boston, Massachusetts, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256706007": {
-          "title": "Silicon Intern - Physical Design & DFT (USA)",
-          "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States; Austin, Texas, United States; Fort Collins, Colorado, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264424007": {
-          "title": "Systems Intern - Validation, Software, Design, Architecture & Packaging (USA)",
-          "location": "Austin, Texas, United States; Santa Clara, California, United States; Austin, Texas, United States; Santa Clara, California, United States",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -3162,366 +2440,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731412005": {
-          "title": "Advanced DV Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743360005": {
-          "title": "AMS Design Verification Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739915005": {
-          "title": "AMS Digital Design Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739767005": {
-          "title": "Analog Mixed Signal Engineer Intern",
-          "location": "San Jose, CA or Irvine, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005": {
-          "title": "Applied AI Engineer Intern (Silicon Engineering)",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731409005": {
-          "title": "ATE Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005": {
-          "title": "Business Acceleration Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732417005": {
-          "title": "Compensation and Benefits Analyst Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4736085005": {
-          "title": "Corporate Marketing Intern - Communications",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743021005": {
-          "title": "CyberSecurity Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731995005": {
-          "title": "Data Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731413005": {
-          "title": "Design Architecture Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727655005": {
-          "title": "Design Engineering Intern (CCE2)",
-          "location": "San Jose, CA, United States; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4722012005": {
-          "title": "Design Verification Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728387005": {
-          "title": "DFT Engineering Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731407005": {
-          "title": "Digital Design Engineering Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724534005": {
-          "title": "Electrical Validation Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731394005": {
-          "title": "Emulation Engineering Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731411005": {
-          "title": "Engineering Ops Technology Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731393005": {
-          "title": "Facilities Intern",
-          "location": "San Jose, CA; India",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732412005": {
-          "title": "Finance Intern (Accounting)",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738565005": {
-          "title": "Firmware Engineering Intern (Optical)",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005": {
-          "title": "Hardware Design Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4740145005": {
-          "title": "Hardware Electrical Validation Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005": {
-          "title": "Hardware Lab Engineer Intern (Co-Op, Spring or Fall only)",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005": {
-          "title": "Hardware Test/Mechanical Engineer Intern",
-          "location": "San Jose, California; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732420005": {
-          "title": "HR Operations Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731583005": {
-          "title": "Lab Strategy Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005": {
-          "title": "Mechanical Solutions Architect Intern",
-          "location": "Seattle, WA; Washington",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005": {
-          "title": "NPI Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005": {
-          "title": "Packaging Automation & Data Engineering Intern (Spring 2027 - January Start)",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727569005": {
-          "title": "Physical Design Engineer Intern",
-          "location": "San Jose, CA, United States; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005": {
-          "title": "Platform Software Diagnostics Intern",
-          "location": "San Jose, California; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731588005": {
-          "title": "Platform Solutions Engineer Intern (MechE)",
-          "location": "Cary, NC; North Carolina",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731590005": {
-          "title": "Platform Solutions Product Management Intern",
-          "location": "Cary, NC; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743399005": {
-          "title": "Procurement Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731993005": {
-          "title": "Procurement Operations Specialist Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732216005": {
-          "title": "Product Applications Engineer Intern (Leo)",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731410005": {
-          "title": "Product Engineering Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732835005": {
-          "title": "Product Marketing Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731425005": {
-          "title": "Sales Engineer Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005": {
-          "title": "Serdes Failure Analysis Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731991005": {
-          "title": "Supply Chain Analyst Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732415005": {
-          "title": "Talent Management Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005": {
-          "title": "Workplace Strategy & Project Management Intern",
-          "location": "San Jose, CA; California",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -3559,14 +2477,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1": {
-          "title": "PhD Research Intern, AI Accelerator Design and VLSI - 2027",
-          "location": "US, CA, Santa Clara",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Engineering_JR2023508-1": {
           "title": "NVIDIA 2027 Internships: Hardware Engineering",
@@ -3655,38 +2565,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893": {
-          "title": "PhD Research Intern, Hardware and Systems Architecture - 2027",
-          "location": "US, CA, Santa Clara",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1": {
-          "title": "Product Management MBA Intern, Data Center GPU - Summer 2027",
-          "location": "US, CA, Santa Clara",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395": {
-          "title": "PhD Research Intern, Architecture – 2027",
-          "location": "3 Locations",
-          "country": "",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174": {
-          "title": "PhD Research Intern, Circuits - 2027",
-          "location": "US, CA, Santa Clara; US, NC, Durham; United States of America",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         }
       }
     },
@@ -3717,14 +2595,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Architecture--DSP---Systems-Architecture_2604415": {
-          "title": "Ph.D. Intern - Architecture, DSP & Systems Architecture",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Design-For-Test-Intern--MS---Summer-2027_2603788-1": {
           "title": "Design For Test Intern, MS - Summer 2027",
           "location": "Santa Clara, CA",
@@ -3743,8 +2613,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -3781,22 +2651,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Advanced-Packaging---Physical-Integration_2604413": {
-          "title": "Ph.D. Intern - Advanced Packaging & Physical Integration",
-          "location": "7 Locations",
-          "country": "",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Silicon-Photonics---Optical-Communications_2604414": {
-          "title": "Ph.D. Intern - Silicon Photonics & Optical Communications",
-          "location": "9 Locations",
-          "country": "",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
           "location": "3 Locations",
@@ -3804,14 +2658,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Analog--Mixed-Signal---Circuit-Design_2604142": {
-          "title": "Ph.D. Intern - Analog, Mixed Signal & Circuit Design",
-          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1": {
           "title": "Synthesis and STA Intern, BS - Summer 2027",
@@ -3956,8 +2802,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -4084,14 +2930,6 @@
     "Apple (US)": {
       "failures": 0,
       "seen": {
-        "https://jobs.apple.com/en-us/details/200664421-3810/hardware-phd-internships?team=STDNT": {
-          "title": "Hardware PhD Internships",
-          "location": "",
-          "country": "",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://jobs.apple.com/en-us/details/200664419-3810/hardware-masters-engineering-internships?team=STDNT": {
           "title": "Hardware Masters Engineering Internships",
           "location": "",
@@ -4107,14 +2945,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://jobs.apple.com/en-us/details/200664414-3810/hardware-technologies-phd-internships?team=STDNT": {
-          "title": "Hardware Technologies PhD Internships",
-          "location": "",
-          "country": "",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://jobs.apple.com/en-us/details/200664383-3810/hardware-technologies-masters-engineering-internships?team=STDNT": {
           "title": "Hardware Technologies Masters Engineering Internships",
@@ -4136,24 +2966,7 @@
     },
     "Google": {
       "failures": 0,
-      "seen": {
-        "https://www.google.com/about/careers/applications/jobs/results/97352132356645574-hardware-engineering-intern-phd-summer-2027?employment_type=INTERN&location=Canada&location=United+States&page=1": {
-          "title": "Hardware Engineering Intern, PhD, Summer 2027",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.google.com/about/careers/applications/jobs/results/136529930677560006-silicon-engineering-intern-phd-summer-2027?employment_type=INTERN&location=Canada&location=United+States&page=1": {
-          "title": "Silicon Engineering Intern, PhD, Summer 2027",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Meta": {
       "failures": 0,
@@ -4166,94 +2979,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://www.metacareers.com/profile/job_details/3579602805553049": {
-          "title": "Optical Engineering Intern (PhD), AR Display Engines",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1198735375923955": {
-          "title": "Research Intern, Optical and Display Systems Research (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1753601116368347": {
-          "title": "Research Intern, On-Chip Laser Beam Scanning for Display and Sensing (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1510227117690776": {
-          "title": "Research Scientist Intern, Actuation Materials & Devices (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/2317716962106354": {
-          "title": "Research Scientist Intern, Image Sensor Design and Characterization (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1816476056131136": {
-          "title": "Research Scientist Intern, Display Optics & Photonics (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/989634800608919": {
-          "title": "Research Scientist Intern, Optical Design and Fabrication (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1837238490757659": {
-          "title": "Research Scientist Intern, Optical System Researcher (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1676116714093186": {
-          "title": "Research Scientist Intern, LLM Memory and Skills (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1454731929468335": {
-          "title": "Research Scientist Intern, Optical Metrology (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1446699654285629": {
-          "title": "Research Scientist Intern, PyTorch On-Device (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://www.metacareers.com/profile/job_details/1165674205921515": {
           "title": "Battery Engineering Intern, Battery Systems Engineering",
           "location": "",
@@ -4262,14 +2987,6 @@
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
-        "https://www.metacareers.com/profile/job_details/1674297360998408": {
-          "title": "Research Scientist Intern, Materials Architecture & Device Integration (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
         "https://www.metacareers.com/profile/job_details/1560905132724186": {
           "title": "Research Intern — Neural Network Training and Hardware–Software Co-Design",
           "location": "",
@@ -4277,22 +2994,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://www.metacareers.com/profile/job_details/4455569504707135": {
-          "title": "Research Scientist Intern, On-Device AI Model Optimization (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1895256495232542": {
-          "title": "Research Scientist Intern, Optical System Design (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://www.metacareers.com/profile/job_details/1296272445973940": {
           "title": "Hardware Systems Architecture Intern, Performance & Workload Analysis",
@@ -4309,30 +3010,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://www.metacareers.com/profile/job_details/2105411693413958": {
-          "title": "Research Scientist Intern, Robotics Hardware (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/2615214025585454": {
-          "title": "Research Scientist Intern, FAIR – Multi-Agent Systems and Memory (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/1445807477756644": {
-          "title": "Research Intern, Audio Hardware (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://www.metacareers.com/profile/job_details/1851348099357899": {
           "title": "Optical Engineering AI and Data Analytics Intern",
@@ -4381,14 +3058,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://www.metacareers.com/profile/job_details/1559676779328422": {
-          "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-17",
-          "missed_runs": 3
         },
         "https://www.metacareers.com/profile/job_details/1111723361506997": {
           "title": "Softgoods Product Design Engineering Intern",
