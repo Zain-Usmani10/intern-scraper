@@ -758,5 +758,29 @@
     "status": "added",
     "method": "workday",
     "reason": "No intern postings on 2026-12-17 (all 534 are full-time); internships usually open Sept-Oct. Reads all 534 jobs reliably."
+  },
+  {
+    "name": "Astera Labs Early Career (US)",
+    "careers_url": "https://job-boards.greenhouse.io/asteraearlycareer2027",
+    "entered": "2026-12-18",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Same board as Astera Labs Early Career; US hardware roles only. User confirmed it takes Canadian interns."
+  },
+  {
+    "name": "Tenstorrent University (US)",
+    "careers_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
+    "entered": "2026-12-18",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Same board as Tenstorrent University; US hardware roles only. User confirmed it takes Canadian interns."
+  },
+  {
+    "name": "Optiver (US)",
+    "careers_url": "https://optiver.com/working-at-optiver/career-opportunities/",
+    "entered": "2026-12-18",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Same board as Optiver; US hardware roles only. User confirmed it takes Canadian interns."
   }
 ]

@@ -35,6 +35,14 @@ class TitleGroup(unittest.TestCase):
         kept = self.kept({"countries": ["Canada", "United States"]})
         self.assertEqual(kept, {"https://x/1", "https://x/2", "https://x/3", "https://x/4"})
 
+    def test_design_titles_kept(self):
+        titles = ["Design Engineering Intern (CCE2)", "Synthesis and STA Intern, BS", "Microarchitecture Intern",
+                  "Verilog Developer Intern", "Digital Logic Design Intern", "GPU Design Engineer Intern",
+                  "FPGA Design Engineer Intern", "RTL Design Intern", "ASIC Design Intern"]
+        jobs = {f"https://z/{i}": {"title": t, "locations": ["Toronto, Canada"]} for i, t in enumerate(titles)}
+        kept = filters.apply_filters(jobs, {"filters": {"title_group": "hardware"}}, self.settings)
+        self.assertEqual(sorted(j["title"] for j in kept.values()), sorted(titles))
+
     def test_words_match_whole(self):
         # "rf" must not match inside "Performance"; "test" must not match "Contest".
         jobs = {"https://y/1": {"title": "Performance Marketing Intern", "locations": ["Canada"]},

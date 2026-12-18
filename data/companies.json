@@ -1659,5 +1659,68 @@
       ],
       "title_group": "hardware"
     }
+  },
+  {
+    "name": "Astera Labs Early Career (US)",
+    "method": "greenhouse",
+    "params": {
+      "board": "asteraearlycareer2027"
+    },
+    "verified": {
+      "date": "2026-12-18",
+      "status": "pass",
+      "all_jobs": 67,
+      "reported_total": 67,
+      "internships": 53,
+      "internships_in_locations": 8
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Tenstorrent University (US)",
+    "method": "greenhouse",
+    "params": {
+      "board": "tenstorrentuniversity"
+    },
+    "verified": {
+      "date": "2026-12-18",
+      "status": "pass",
+      "all_jobs": 12,
+      "reported_total": 12,
+      "internships": 12,
+      "internships_in_locations": 6
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
+  },
+  {
+    "name": "Optiver (US)",
+    "method": "greenhouse",
+    "params": {
+      "board": "optiverus"
+    },
+    "verified": {
+      "date": "2026-12-18",
+      "status": "pass",
+      "all_jobs": 138,
+      "reported_total": 138,
+      "internships": 15,
+      "internships_in_locations": 0
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
   }
 ]

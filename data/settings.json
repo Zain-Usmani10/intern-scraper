@@ -1,8 +1,7 @@
 {
   "locations": {
     "allowed_countries": [
-      "Canada",
-      "United States"
+      "Canada"
     ],
     "include_unknown_locations": true
   },
@@ -59,7 +58,27 @@
       "photonics",
       "optical",
       "sensor",
-      "sensors"
+      "sensors",
+      "design engineering",
+      "asic design",
+      "chip design",
+      "logic design",
+      "logic",
+      "verilog",
+      "systemverilog",
+      "microarchitecture",
+      "micro-architecture",
+      "synthesis",
+      "sta",
+      "static timing",
+      "timing",
+      "cad",
+      "eda",
+      "ic",
+      "serdes",
+      "hbm",
+      "system engineer",
+      "hardware engineering"
     ]
   },
   "internship_filter": {
