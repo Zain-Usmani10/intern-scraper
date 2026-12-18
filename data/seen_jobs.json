@@ -154,8 +154,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 19,
+      "failures": 20,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 19,
+      "failures": 20,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -834,7 +834,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 10,
+      "failures": 11,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1037,7 +1037,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-18",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Toronto---TOR/Hardware-Validation-Intern--MS---2027-Co-Op_2603755": {
           "title": "Signal Integrity Intern, MS – 2027 Co-Op",
@@ -1369,7 +1369,7 @@
       }
     },
     "D-Wave": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Lumentum": {
@@ -1644,21 +1644,12 @@
       }
     },
     "ABB": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "CAE": {
       "failures": 0,
-      "seen": {
-        "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Gnie-Industriel-Manufacturier-et-Amlioration-Continue---ndustrial-Manufacturing-Engineering-and-Continuous-Improvement-Intern_123650": {
-          "title": "Stagiaire - Génie Industriel/Manufacturier et Amélioration Continue / Industrial/Manufacturing Engineering and Continuous Improvement Intern",
-          "location": "Montreal (St. Laurent)",
-          "country": "",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-18",
-          "missed_runs": 3
-        }
-      }
+      "seen": {}
     },
     "Pratt & Whitney Canada": {
       "failures": 0,
@@ -2093,7 +2084,7 @@
       }
     },
     "Ciena": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2109,7 +2100,7 @@
           "country": "",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Program-Manager--Learning-Enablement---Early-Career-Development_R031982": {
           "title": "Program Manager, Learning Enablement & Early-Career Development",
@@ -2126,7 +2117,7 @@
       "seen": {}
     },
     "Hydro One": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Apple": {
@@ -2138,7 +2129,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.apple.com/en-ca/details/200696235-3965/apple-news-canada-intern?team=STDNT": {
           "title": "Apple News Canada Intern",
@@ -2146,7 +2137,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -2533,15 +2524,15 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
@@ -2549,8 +2540,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2573,8 +2564,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511": {
           "title": "Design for Test Intern, BS - Summer 2027",
-          "location": "Morrisville, NC; Westborough, MA; Boise, ID",
-          "country": "United States",
+          "location": "4 Locations",
+          "country": "",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2714,16 +2705,16 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2795,6 +2786,14 @@
         "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
           "title": "Intern - Next Gen HBM Platform Arch",
           "location": "Folsom, CA",
+          "country": "United States",
+          "first_seen": "2026-12-18",
+          "last_seen": "2026-12-18",
+          "missed_runs": 0
+        },
+        "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703": {
+          "title": "Intern - SSD Firmware",
+          "location": "San Jose, CA",
           "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-18",
