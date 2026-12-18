@@ -1,7 +1,7 @@
 name: Scrape internships
 
-# Started by cron-job.org, which keeps the schedule and timezone.
-# Weekdays scrape. Weekends only send the reminder, so nothing is scraped.
+# Retired: the Resume Factory laptop now scrapes, sends the morning and evening emails and keeps
+# this repo in sync (Listings tab). Only run this by hand, and not while the laptop is scraping.
 on:
   workflow_dispatch:
     inputs:

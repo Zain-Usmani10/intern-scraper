@@ -191,11 +191,11 @@ def main():
     )
     email_sent = True
     if state.get("last_email_slot") != slot.isoformat():
-        subject, text, body = alerts.build_email(state["email_queue"], slot)
+        jobs, earlier = alerts.digest_jobs(state, slot, state["email_queue"])
+        subject, text, body = alerts.build_email(jobs, slot, earlier)
         email_sent = alerts.send_gmail(subject, text, body, include_friend=True)
         if email_sent:
-            state["email_queue"] = []
-            state["last_email_slot"] = slot.isoformat()
+            alerts.digest_sent(state, slot, jobs)
 
     # Status alerts stay saved until one is delivered.
     pending = state.get("pending_alerts", []) + messages

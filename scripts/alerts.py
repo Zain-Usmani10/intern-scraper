@@ -18,6 +18,10 @@ def telegram_ready():
     return bool(os.getenv("TELEGRAM_BOT_TOKEN") and os.getenv("TELEGRAM_CHAT_ID"))
 
 
+# Where the morning and evening emails go (ALERT_EMAIL in .env overrides it).
+DIGEST_TO = "zain.usmani10@gmail.com"
+
+
 def gmail_ready():
     return bool(os.getenv("GMAIL_ADDRESS") and os.getenv("GMAIL_APP_PASSWORD"))
 
@@ -55,7 +59,7 @@ def send_gmail(subject, text, html_body=None, include_friend=False):
     message = EmailMessage()
     message["Subject"] = subject
     message["From"] = address
-    message["To"] = address
+    message["To"] = os.getenv("ALERT_EMAIL", "").strip() or DIGEST_TO
     friend = os.getenv("FRIEND_EMAIL", "").strip()
     if include_friend and friend:
         message["Bcc"] = friend
@@ -150,7 +154,25 @@ def group_jobs(jobs):
     }
 
 
-def build_email(jobs, slot):
+def digest_jobs(state, slot, queue):
+    """(jobs, earlier) for the email at `slot`: the evening one repeats that morning's postings, so it covers the
+    whole day. `earlier` is how many of them the morning email already had."""
+    morning = state.get("morning_digest") or {}
+    if slot.hour >= 12 and morning.get("date") == slot.date().isoformat():
+        known = {job["url"] for job in morning["jobs"]}
+        return morning["jobs"] + [job for job in queue if job["url"] not in known], len(morning["jobs"])
+    return list(queue), 0
+
+
+def digest_sent(state, slot, jobs):
+    """Record a delivered email, and keep a morning one for the evening email to include."""
+    state["last_email_slot"] = slot.isoformat()
+    state["email_queue"] = []
+    if slot.hour < 12:
+        state["morning_digest"] = {"date": slot.date().isoformat(), "jobs": jobs}
+
+
+def build_email(jobs, slot, earlier=0):
     """Return the subject, plain text, and HTML for a scheduled email.
 
     Layout: numbered companies, each country in bold, then numbered jobs with
@@ -164,7 +186,10 @@ def build_email(jobs, slot):
         if jobs
         else "No new postings since the last update."
     )
-    subject = f"Internship {edition}: {count} New | {date}"
+    if earlier:
+        summary = (f"{count} new posting{'s' if count != 1 else ''} today: {earlier} from this morning's update "
+                   f"and {count - earlier} since.")
+    subject = f"Internship {edition}: {count} New" + (" Today" if earlier else "") + f" | {date}"
 
     text = [f"Internship {edition}", date, "", summary]
     page = [

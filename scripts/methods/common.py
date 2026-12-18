@@ -12,8 +12,10 @@ edited or closed). Each entry is the posting's ID when it has one, else None.
 Skipping these keeps one bad posting from failing the whole company.
 """
 
+import gzip
 import json
 import re
+import zlib
 import time
 import urllib.error
 import urllib.parse
@@ -36,6 +38,26 @@ def require(params, *names):
         raise ValueError(f"missing params: {', '.join(missing)}")
 
 
+def decode_body(raw, headers):
+    """Response bytes as text. Some sites compress even when not asked to; read as text, that is the garbled
+    symbols people see."""
+    if raw[:2] == b"\x1f\x8b" or "gzip" in (headers.get("Content-Encoding") or "").lower():
+        try:
+            raw = gzip.decompress(raw)
+        except (OSError, EOFError, zlib.error):
+            pass
+    elif (headers.get("Content-Encoding") or "").lower() == "deflate":
+        try:
+            raw = zlib.decompress(raw)
+        except zlib.error:
+            raw = zlib.decompress(raw, -15)
+    charset = headers.get_content_charset() or "utf-8"
+    try:
+        return raw.decode(charset, "replace")
+    except LookupError:
+        return raw.decode("utf-8", "replace")
+
+
 def request_text(url, settings, body=None, headers=None):
     """GET, or POST when body is given. Waits and retries on HTTP 429."""
     scraping = settings["scraping"]
@@ -52,7 +74,7 @@ def request_text(url, settings, body=None, headers=None):
             with urllib.request.urlopen(
                 request, timeout=scraping["request_timeout_seconds"]
             ) as response:
-                return response.read().decode("utf-8", "replace")
+                return decode_body(response.read(), response.headers)
         except urllib.error.HTTPError as error:
             if error.code != 429 or wait_seconds is None:
                 raise
