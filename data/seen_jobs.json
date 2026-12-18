@@ -154,16 +154,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-18",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 20,
+      "failures": 21,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 20,
+      "failures": 21,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -834,7 +834,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 11,
+      "failures": 12,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -875,7 +875,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-18",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1037,7 +1037,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-18",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Toronto---TOR/Hardware-Validation-Intern--MS---2027-Co-Op_2603755": {
           "title": "Signal Integrity Intern, MS – 2027 Co-Op",
@@ -1302,7 +1302,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-18",
@@ -1369,7 +1369,7 @@
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1644,7 +1644,7 @@
       }
     },
     "ABB": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "CAE": {
@@ -2100,7 +2100,7 @@
           "country": "",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Program-Manager--Learning-Enablement---Early-Career-Development_R031982": {
           "title": "Program Manager, Learning Enablement & Early-Career Development",
@@ -2117,7 +2117,7 @@
       "seen": {}
     },
     "Hydro One": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Apple": {
@@ -2129,7 +2129,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.apple.com/en-ca/details/200696235-3965/apple-news-canada-intern?team=STDNT": {
           "title": "Apple News Canada Intern",
@@ -2137,7 +2137,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -2500,8 +2500,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2564,8 +2564,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511": {
           "title": "Design for Test Intern, BS - Summer 2027",
-          "location": "4 Locations",
-          "country": "",
+          "location": "Morrisville, NC; Westborough, MA; Boise, ID",
+          "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2673,8 +2673,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2713,8 +2713,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
