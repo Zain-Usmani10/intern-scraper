@@ -191,7 +191,7 @@
       }
     },
     "NVIDIA": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997": {
           "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027",
@@ -211,8 +211,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -473,7 +473,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 6,
+      "failures": 0,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -511,7 +511,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 6,
+      "failures": 0,
       "seen": {}
     },
     "OPG": {
@@ -1629,7 +1629,7 @@
       }
     },
     "General Motors": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1882,7 +1882,7 @@
       "seen": {}
     },
     "Lumentum": {
-      "failures": 3,
+      "failures": 0,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Engineering-Co-op_20261023-1": {
           "title": "Optical Engineering Co-op",
@@ -3783,8 +3783,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
@@ -3799,32 +3799,32 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Advanced-Packaging---Physical-Integration_2604413": {
           "title": "Ph.D. Intern - Advanced Packaging & Physical Integration",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
+          "location": "7 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Silicon-Photonics---Optical-Communications_2604414": {
           "title": "Ph.D. Intern - Silicon Photonics & Optical Communications",
-          "location": "Santa Clara, CA; Irvine, CA; Austin, TX",
-          "country": "United States",
+          "location": "9 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Analog--Mixed-Signal---Circuit-Design_2604142": {
           "title": "Ph.D. Intern - Analog, Mixed Signal & Circuit Design",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-17",
           "missed_runs": 0
