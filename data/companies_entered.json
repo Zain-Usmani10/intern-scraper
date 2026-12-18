@@ -750,5 +750,13 @@
     "status": "needs new method",
     "method": null,
     "reason": "Rechecked 2026-12-16: still HTTP 403 from bot protection."
+  },
+  {
+    "name": "Broadcom",
+    "careers_url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+    "entered": "2026-12-17",
+    "status": "added",
+    "method": "workday",
+    "reason": "No intern postings on 2026-12-17 (all 534 are full-time); internships usually open Sept-Oct. Reads all 534 jobs reliably."
   }
 ]

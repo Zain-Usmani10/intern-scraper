@@ -1634,5 +1634,30 @@
       ],
       "title_group": "hardware"
     }
+  },
+  {
+    "name": "Broadcom",
+    "method": "workday",
+    "params": {
+      "host": "broadcom.wd1.myworkdayjobs.com",
+      "tenant": "broadcom",
+      "site": "External_Career",
+      "search_text": ""
+    },
+    "verified": {
+      "date": "2026-12-17",
+      "status": "pass",
+      "all_jobs": 534,
+      "reported_total": 534,
+      "internships": 0,
+      "internships_in_locations": 0
+    },
+    "filters": {
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "title_group": "hardware"
+    }
   }
 ]

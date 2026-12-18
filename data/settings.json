@@ -88,6 +88,15 @@
       "summer analysts",
       "summer associate",
       "summer associates"
+    ],
+    "_exclude_note": "Titles with any of these are dropped for every company, even with the intern filter off: roles that need a PhD or MBA.",
+    "exclude_keywords": [
+      "phd",
+      "ph.d",
+      "ph. d",
+      "doctoral",
+      "doctorate",
+      "mba"
     ]
   },
   "alerts": {

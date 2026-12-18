@@ -206,12 +206,16 @@ def apply_filters(jobs, company, settings):
     # Optional: only titles in one of settings' "title_groups", like "hardware".
     group = filters.get("title_group")
     title_pattern = intern_pattern(tuple(settings["title_groups"][group])) if group else None
+    excluded = settings["internship_filter"].get("exclude_keywords")
+    exclude_pattern = intern_pattern(tuple(excluded)) if excluded else None
 
     kept = {}
     for url, job in jobs.items():
         if use_intern_filter and not is_internship(job["title"], url, settings):
             continue
         if title_pattern and not title_pattern.search(job["title"]):
+            continue
+        if exclude_pattern and exclude_pattern.search(job["title"]):
             continue
         # The location field decides. When it names no country, the title
         # and card text decide, as in "Internship Germany (Nürnberg)".
