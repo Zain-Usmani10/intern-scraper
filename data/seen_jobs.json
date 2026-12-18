@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 18,
+      "failures": 19,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 18,
+      "failures": 19,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -834,7 +834,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 9,
+      "failures": 10,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1302,7 +1302,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
+          "location": "4 Locations",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-18",
@@ -1369,7 +1369,7 @@
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1656,7 +1656,7 @@
           "country": "",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-18",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -2093,7 +2093,7 @@
       }
     },
     "Ciena": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2138,7 +2138,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.apple.com/en-ca/details/200696235-3965/apple-news-canada-intern?team=STDNT": {
           "title": "Apple News Canada Intern",
@@ -2146,7 +2146,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-18",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -2509,8 +2509,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2533,8 +2533,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2549,8 +2549,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2682,8 +2682,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
@@ -2930,22 +2930,6 @@
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-18",
           "missed_runs": 0
-        },
-        "https://www.metacareers.com/profile/job_details/1950497786328676": {
-          "title": "Signal Integrity Intern",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-18",
-          "missed_runs": 3
-        },
-        "https://www.metacareers.com/profile/job_details/4536253699919879": {
-          "title": "Production Systems Engineering Intern",
-          "location": "",
-          "country": "United States",
-          "first_seen": "2026-12-17",
-          "last_seen": "2026-12-18",
-          "missed_runs": 3
         },
         "https://www.metacareers.com/profile/job_details/1763344164969127": {
           "title": "Structural Design Engineer - FEA (Intern)",
