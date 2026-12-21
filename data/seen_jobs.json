@@ -142,7 +142,7 @@
       "seen": {}
     },
     "NVIDIA": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214": {
           "title": "Deep Learning Applied Research Intern – Summer 2027",
@@ -154,8 +154,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-21",
           "missed_runs": 0
@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 37,
+      "failures": 38,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -416,7 +416,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 37,
+      "failures": 38,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -454,7 +454,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "OPG": {
@@ -518,6 +518,62 @@
         },
         "https://jobs.opg.com/job/Summer-2027-Co-Op-Communications-&amp;-Tourism-Cornwall/60528-en_GB": {
           "title": "Summer 2027 - Co-Op - Communications & Tourism - Cornwall",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Non-Destructive-Durham-Region/60540-en_GB": {
+          "title": "Summer 2027 - Skilled Trades Co-Op - Non-Destructive - Durham Region",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Drafting-Darlington/60543-en_GB": {
+          "title": "Summer 2027 - Skilled Trades Co-Op - Drafting - Darlington",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Chemical-Durham-Region/60537-en_GB": {
+          "title": "Summer 2027 - Skilled Trades Co-Op - Chemical - Durham Region",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Co-Op-Communications-&amp;-Graphic-Design-Durham-Region/60509-en_GB": {
+          "title": "Summer 2027 - Co-Op - Communications & Graphic Design - Durham Region",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Co-Op-Business-Administration-Tiverton/60534-en_GB": {
+          "title": "Summer 2027 - Co-Op - Business Administration - Tiverton",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Co-Op-Science-&amp;-Environment-Durham-Region/60533-en_GB": {
+          "title": "Summer 2027 - Co-Op - Science & Environment - Durham Region",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Millwright%2C-Machinist%2C-Welder%2C-Plumber-Durham-Region/60519-en_GB": {
+          "title": "Summer 2027 - Skilled Trades Co-Op - Millwright, Machinist, Welder, Plumber - Durham Region",
           "location": "",
           "country": "Canada",
           "first_seen": "2026-12-21",
@@ -721,7 +777,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
           "title": "Field Service Intern-Western Canada",
@@ -899,7 +955,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 28,
+      "failures": 29,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -933,19 +989,11 @@
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-21",
           "missed_runs": 0
-        },
-        "https://altera.wd1.myworkdayjobs.com/Altera/job/Haifa-Israel/Engineering-Compute-student_R03491": {
-          "title": "Engineering Compute student",
-          "location": "2 Locations",
-          "country": "",
-          "first_seen": "2026-12-10",
-          "last_seen": "2026-12-21",
-          "missed_runs": 3
         }
       }
     },
     "Intel": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -958,7 +1006,7 @@
       }
     },
     "Aptiv": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704357": {
           "title": "Engineering Intern",
@@ -1065,7 +1113,7 @@
       }
     },
     "Analog Devices": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
@@ -1159,7 +1207,7 @@
           "country": "Canada",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-21",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/Mould-Maker-Apprentice_R00256073": {
           "title": "Mould Maker Apprentice",
@@ -1351,7 +1399,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-21",
@@ -1389,7 +1437,7 @@
       }
     },
     "ecobee": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1402,11 +1450,11 @@
       }
     },
     "D-Wave": {
-      "failures": 17,
+      "failures": 18,
       "seen": {}
     },
     "Lumentum": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Engineering-Co-op_20261023-1": {
           "title": "Optical Engineering Co-op",
@@ -1427,7 +1475,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-21",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Aerospace-and-Defense-Engineering-Associate-ON/1440660533": {
           "title": "Student Intern, Aerospace and Defense Engineering Associate",
@@ -1685,15 +1733,15 @@
       }
     },
     "ABB": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "CAE": {
-      "failures": 9,
+      "failures": 10,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1714,7 +1762,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 13,
+      "failures": 14,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2125,7 +2173,7 @@
       }
     },
     "Ciena": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2347,7 +2395,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2472,7 +2520,7 @@
       }
     },
     "Marvell (US)": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1": {
           "title": "Switch Architecture Intern, MS - Summer 2027",
@@ -2597,7 +2645,7 @@
       }
     },
     "Micron": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2989,7 +3037,7 @@
       }
     },
     "Broadcom": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
