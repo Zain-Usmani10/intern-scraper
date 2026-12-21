@@ -154,16 +154,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-21",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-21",
           "missed_runs": 0
@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 35,
+      "failures": 36,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 35,
+      "failures": 36,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -696,7 +696,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-21",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electrical-Component-Engineering-Intern--Winter-2027--16months-_R0145359": {
           "title": "Electrical Component Engineering Intern (Summer 2027, 16months)",
@@ -712,7 +712,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-21",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/Stagiaire-d-t-2027---Saint-Laurent-2027-Summer-Intern---Saint-Laurent_R0143629": {
           "title": "Stagiaire d'été 2027 - Saint-Laurent/2027 Summer Intern - Saint-Laurent",
@@ -834,7 +834,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 26,
+      "failures": 27,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -875,7 +875,7 @@
           "country": "",
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-21",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -1094,7 +1094,7 @@
           "country": "Canada",
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-21",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/Mould-Maker-Apprentice_R00256073": {
           "title": "Mould Maker Apprentice",
@@ -1286,7 +1286,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-21",
@@ -1337,7 +1337,7 @@
       }
     },
     "D-Wave": {
-      "failures": 15,
+      "failures": 16,
       "seen": {}
     },
     "Lumentum": {
@@ -1620,11 +1620,11 @@
       }
     },
     "ABB": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "CAE": {
-      "failures": 7,
+      "failures": 8,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1649,7 +1649,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 11,
+      "failures": 12,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2451,8 +2451,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-21",
           "missed_runs": 0
@@ -2483,7 +2483,7 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-21",
@@ -2624,8 +2624,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-21",
           "missed_runs": 0
@@ -2656,8 +2656,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-21",
           "missed_runs": 0
