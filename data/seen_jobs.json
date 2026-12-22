@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 49,
+      "failures": 50,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 49,
+      "failures": 50,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -454,7 +454,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "OPG": {
@@ -579,6 +579,22 @@
           "first_seen": "2026-12-21",
           "last_seen": "2026-12-22",
           "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Co-Op-Accounting-&amp;-Finance-Durham-Region/60580-en_GB": {
+          "title": "Summer 2027 - Co-Op - Accounting & Finance - Durham Region",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "missed_runs": 0
+        },
+        "https://jobs.opg.com/job/Summer-2027-Co-Op-Engineering-Atikokan/60581-en_GB": {
+          "title": "Summer 2027 - Co-Op - Engineering - Atikokan",
+          "location": "",
+          "country": "Canada",
+          "first_seen": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "missed_runs": 0
         }
       }
     },
@@ -587,7 +603,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 5,
+      "failures": 0,
       "seen": {}
     },
     "Fortinet": {
@@ -777,7 +793,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
           "title": "Field Service Intern-Western Canada",
@@ -939,7 +955,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 10,
+      "failures": 11,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -980,7 +996,7 @@
           "country": "",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
-          "missed_runs": 1
+          "missed_runs": 0
         }
       }
     },
@@ -1371,7 +1387,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
@@ -1413,7 +1429,7 @@
       }
     },
     "ecobee": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1426,11 +1442,11 @@
       }
     },
     "D-Wave": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Lumentum": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Engineering-Co-op_20261023-1": {
           "title": "Optical Engineering Co-op",
@@ -1701,11 +1717,11 @@
       }
     },
     "ABB": {
-      "failures": 16,
+      "failures": 17,
       "seen": {}
     },
     "CAE": {
-      "failures": 9,
+      "failures": 10,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1730,7 +1746,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 25,
+      "failures": 26,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1759,7 +1775,7 @@
       "seen": {}
     },
     "Bombardier": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://jobs.bombardier.com/job/Intern%2C-Project-Manager-%28Winter-2027%29/16450-en_US": {
           "title": "Intern, Project Manager (Winter 2027)",
@@ -2315,7 +2331,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2484,8 +2500,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2508,15 +2524,15 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
@@ -2546,14 +2562,6 @@
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511": {
-          "title": "Design for Test Intern, BS - Summer 2027",
-          "location": "Morrisville, NC; Westborough, MA; Boise, ID",
-          "country": "United States",
-          "first_seen": "2026-12-18",
-          "last_seen": "2026-12-22",
-          "missed_runs": 3
-        },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1": {
           "title": "Digital IC Design Intern, BS - Summer 2027",
           "location": "Santa Clara, CA",
@@ -2565,7 +2573,7 @@
       }
     },
     "Micron": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2965,7 +2973,7 @@
       }
     },
     "Broadcom": {
-      "failures": 7,
+      "failures": 8,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
