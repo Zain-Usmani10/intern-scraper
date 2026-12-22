@@ -154,16 +154,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -176,14 +176,31 @@
     },
     "Kepler Communications": {
       "failures": 0,
-      "seen": {}
+      "seen": {
+        "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7": {
+          "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
+          "location": "Toronto, Ontario; CA",
+          "country": "Canada",
+          "first_seen": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "missed_runs": 0
+        },
+        "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31": {
+          "title": "RF Engineering Intern (May 2027) (8-16 months)",
+          "location": "Toronto, Ontario; CA",
+          "country": "Canada",
+          "first_seen": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "missed_runs": 0
+        }
+      }
     },
     "Tenstorrent": {
       "failures": 0,
       "seen": {}
     },
     "Garmin": {
-      "failures": 51,
+      "failures": 52,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -445,7 +462,7 @@
       }
     },
     "AMD": {
-      "failures": 51,
+      "failures": 52,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -611,7 +628,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Fortinet": {
@@ -801,7 +818,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
           "title": "Field Service Intern-Western Canada",
@@ -963,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 12,
+      "failures": 13,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1004,7 +1021,7 @@
           "country": "",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -1150,7 +1167,7 @@
       "seen": {}
     },
     "Marvell": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/DSP---Systems-Architecture-Intern_2604806-1": {
           "title": "DSP & Systems Architecture Intern",
@@ -1399,7 +1416,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
@@ -1437,7 +1454,7 @@
       }
     },
     "ecobee": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1450,7 +1467,7 @@
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1725,15 +1742,15 @@
       }
     },
     "ABB": {
-      "failures": 18,
+      "failures": 19,
       "seen": {}
     },
     "CAE": {
-      "failures": 11,
+      "failures": 12,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1754,7 +1771,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 27,
+      "failures": 28,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1871,7 +1888,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.bombardier.com/job/Intern%2C-Continuous-Improvement-%28Winter-2027%29/16148-en_US": {
           "title": "Intern, Continuous Improvement (Winter 2027)",
@@ -2117,7 +2134,7 @@
       }
     },
     "Ciena": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2339,7 +2356,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2464,7 +2481,7 @@
       }
     },
     "Marvell (US)": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1": {
           "title": "Switch Architecture Intern, MS - Summer 2027",
@@ -2532,15 +2549,15 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "location": "3 Locations",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
@@ -2548,8 +2565,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2581,7 +2598,7 @@
       }
     },
     "Micron": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2673,8 +2690,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2705,16 +2722,16 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2815,7 +2832,8 @@
           "last_seen": "2026-12-22",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Qualcomm (US)": {
       "failures": 0,
@@ -2981,7 +2999,7 @@
       }
     },
     "Broadcom": {
-      "failures": 9,
+      "failures": 10,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
