@@ -162,8 +162,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 48,
+      "failures": 49,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -416,7 +416,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 5,
+      "failures": 0,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 48,
+      "failures": 49,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -587,7 +587,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "Fortinet": {
@@ -939,7 +939,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 9,
+      "failures": 10,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -980,7 +980,7 @@
           "country": "",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1313,7 +1313,7 @@
       }
     },
     "General Motors": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1375,7 +1375,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
@@ -1413,7 +1413,7 @@
       }
     },
     "ecobee": {
-      "failures": 6,
+      "failures": 0,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1426,11 +1426,11 @@
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Engineering-Co-op_20261023-1": {
           "title": "Optical Engineering Co-op",
@@ -1701,11 +1701,11 @@
       }
     },
     "ABB": {
-      "failures": 15,
+      "failures": 16,
       "seen": {}
     },
     "CAE": {
-      "failures": 8,
+      "failures": 9,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1730,7 +1730,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 24,
+      "failures": 25,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2315,7 +2315,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2484,8 +2484,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2516,7 +2516,7 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "location": "3 Locations",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
@@ -2552,7 +2552,7 @@
           "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1": {
           "title": "Digital IC Design Intern, BS - Summer 2027",
@@ -2657,8 +2657,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2689,16 +2689,16 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2765,7 +2765,7 @@
           "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-22",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
           "title": "Intern - Next Gen HBM Platform Arch",
@@ -2788,6 +2788,14 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-21",
+          "last_seen": "2026-12-22",
+          "missed_runs": 0
+        },
+        "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704": {
+          "title": "Intern - System Engineer, HBM",
+          "location": "Boise, ID - Main Site",
+          "country": "United States",
+          "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         }
@@ -2957,7 +2965,7 @@
       }
     },
     "Broadcom": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
