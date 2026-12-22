@@ -154,16 +154,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -183,7 +183,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 46,
+      "failures": 47,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -416,7 +416,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 3,
+      "failures": 4,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -437,7 +437,7 @@
       }
     },
     "AMD": {
-      "failures": 46,
+      "failures": 47,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -454,7 +454,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 3,
+      "failures": 4,
       "seen": {}
     },
     "OPG": {
@@ -587,7 +587,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "Fortinet": {
@@ -939,7 +939,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -998,7 +998,7 @@
       }
     },
     "Aptiv": {
-      "failures": 3,
+      "failures": 0,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704357": {
           "title": "Engineering Intern",
@@ -1292,7 +1292,7 @@
           "country": "Canada",
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://fa-epmd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/15001": {
           "title": "Apprentice - Machinist",
@@ -1379,7 +1379,7 @@
       }
     },
     "Rockwell Automation": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
@@ -1421,7 +1421,7 @@
       }
     },
     "ecobee": {
-      "failures": 4,
+      "failures": 5,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1434,7 +1434,7 @@
       }
     },
     "D-Wave": {
-      "failures": 26,
+      "failures": 27,
       "seen": {}
     },
     "Lumentum": {
@@ -1451,7 +1451,7 @@
       }
     },
     "Celestica": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Aerospace-and-Defense-Engineering-Associate-ON/1440660533": {
           "title": "Student Intern, Aerospace and Defense Engineering Associate",
@@ -1709,15 +1709,15 @@
       }
     },
     "ABB": {
-      "failures": 13,
+      "failures": 14,
       "seen": {}
     },
     "CAE": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1738,7 +1738,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 22,
+      "failures": 23,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1847,7 +1847,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern-in-the-Health%2C-Safety%2C-and-Environment-Department-%28Winter-2027%29/16139-en_US": {
           "title": "Intern in the Health, Safety, and Environment Department (Winter 2027)",
@@ -1887,7 +1887,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Supply-Chain-%28Hardware-and-Electrical%29-%28Winter-2027%29/16230-en_US": {
           "title": "Intern, Supply Chain (Hardware and Electrical) (Winter 2027)",
@@ -1895,7 +1895,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Supply-Chain-%28Systems%29-%28Winter-2027%29/16234-en_US": {
           "title": "Intern, Supply Chain (Systems) (Winter 2027)",
@@ -1911,7 +1911,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Program-Management-Office-Global-Challenger-Avionics-%28Winter-2027%29/15910-en_US": {
           "title": "Intern, Program Management Office - Global / Challenger Avionics (Winter 2027)",
@@ -1936,14 +1936,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Supply-Chain-%28New-Product-Introduction-and-New-Product-Development%29-%28Winter-2027%29/15884-en_US": {
-          "title": "Intern, Supply Chain (New Product Introduction and New Product Development) (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-22",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Quality-Analyst-%28Winter-2027%29/16097-en_US": {
           "title": "Intern, Quality Analyst (Winter 2027)",
@@ -1976,14 +1968,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Stress-Engineering-Final-Assembly-Line-%28Winter-2027%29/15981-en_US": {
-          "title": "Intern, Stress Engineering - Final Assembly Line (Winter 2027)",
-          "location": "Mississauga, ON, CAN, L5S 1W1",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-22",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Industrial-Engineering-%28Operations-support%29-%28Winter-2027%29/16128-en_US": {
           "title": "Intern, Industrial Engineering (Operations support) (Winter 2027)",
@@ -2540,8 +2524,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2608,7 +2592,7 @@
           "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-22",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1": {
           "title": "Digital IC Design Intern, BS - Summer 2027",
@@ -2745,8 +2729,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -3013,7 +2997,7 @@
       }
     },
     "Broadcom": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
