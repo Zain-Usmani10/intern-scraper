@@ -192,6 +192,14 @@
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
           "missed_runs": 0
+        },
+        "https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05": {
+          "title": "Mechanical Analysis Intern (May 2027) (12 months)",
+          "location": "Toronto, Ontario; CA",
+          "country": "Canada",
+          "first_seen": "2026-12-22",
+          "last_seen": "2026-12-22",
+          "missed_runs": 0
         }
       }
     },
@@ -200,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 52,
+      "failures": 53,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -462,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 52,
+      "failures": 53,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -628,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Fortinet": {
@@ -980,7 +988,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 13,
+      "failures": 14,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1021,7 +1029,7 @@
           "country": "",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -1454,7 +1462,7 @@
       }
     },
     "ecobee": {
-      "failures": 3,
+      "failures": 0,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1467,7 +1475,7 @@
       }
     },
     "D-Wave": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Lumentum": {
@@ -1742,15 +1750,15 @@
       }
     },
     "ABB": {
-      "failures": 19,
+      "failures": 0,
       "seen": {}
     },
     "CAE": {
-      "failures": 12,
+      "failures": 0,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1771,7 +1779,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 28,
+      "failures": 0,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1888,7 +1896,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Continuous-Improvement-%28Winter-2027%29/16148-en_US": {
           "title": "Intern, Continuous Improvement (Winter 2027)",
@@ -2134,7 +2142,7 @@
       }
     },
     "Ciena": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2525,8 +2533,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2722,8 +2730,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2798,7 +2806,7 @@
           "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-22",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
           "title": "Intern - Next Gen HBM Platform Arch",
@@ -2832,8 +2840,7 @@
           "last_seen": "2026-12-22",
           "missed_runs": 0
         }
-      },
-      "broken_runs": 1
+      }
     },
     "Qualcomm (US)": {
       "failures": 0,
@@ -2999,7 +3006,7 @@
       }
     },
     "Broadcom": {
-      "failures": 10,
+      "failures": 0,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
