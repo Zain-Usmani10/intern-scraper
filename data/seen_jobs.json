@@ -49,7 +49,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-23",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.qualcomm.com/careers/job/446721229661": {
           "title": "FY27 Intern - PAL Firmware Development Internship - Canada (16 months)",
@@ -154,16 +154,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-23",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-23",
           "missed_runs": 0
@@ -177,14 +177,6 @@
     "Kepler Communications": {
       "failures": 0,
       "seen": {
-        "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7": {
-          "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
-          "location": "Toronto, Ontario; CA",
-          "country": "Canada",
-          "first_seen": "2026-12-22",
-          "last_seen": "2026-12-23",
-          "missed_runs": 3
-        },
         "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31": {
           "title": "RF Engineering Intern (May 2027) (8-16 months)",
           "location": "Toronto, Ontario; CA",
@@ -201,13 +193,21 @@
           "last_seen": "2026-12-23",
           "missed_runs": 0
         },
-        "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803": {
-          "title": "Flight Software Engineering Intern (May 2027) (4 months)",
+        "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307": {
+          "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
           "location": "Toronto, Ontario; CA",
           "country": "Canada",
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23",
-          "missed_runs": 3
+          "missed_runs": 0
+        },
+        "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25": {
+          "title": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
+          "location": "Toronto, Ontario; CA",
+          "country": "Canada",
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23",
+          "missed_runs": 0
         }
       }
     },
@@ -216,7 +216,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 64,
+      "failures": 65,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -449,7 +449,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -478,7 +478,7 @@
       }
     },
     "AMD": {
-      "failures": 64,
+      "failures": 65,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -495,7 +495,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "OPG": {
@@ -640,11 +640,11 @@
       }
     },
     "NXP": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 9,
+      "failures": 10,
       "seen": {}
     },
     "Fortinet": {
@@ -930,7 +930,7 @@
           "country": "Canada",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-23",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern_R0141181": {
           "title": "Electro-Mechanical Engineering Intern (Winter or Summer 2027, 16months)",
@@ -996,7 +996,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 6,
+      "failures": 7,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1370,7 +1370,7 @@
       }
     },
     "General Motors": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233": {
           "title": "2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG",
@@ -1470,7 +1470,7 @@
       }
     },
     "ecobee": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1478,12 +1478,12 @@
           "country": "Canada",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-23",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
     "D-Wave": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "Lumentum": {
@@ -1523,7 +1523,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Corporate-Sustainability-ON/1454470533": {
           "title": "Student Intern, Corporate Sustainability",
@@ -1749,11 +1749,11 @@
       }
     },
     "ABB": {
-      "failures": 11,
+      "failures": 12,
       "seen": {}
     },
     "CAE": {
-      "failures": 11,
+      "failures": 12,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1778,7 +1778,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 11,
+      "failures": 12,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1895,7 +1895,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.bombardier.com/job/Intern%2C-Logistics-%28Winter-2027%29/16158-en_US": {
           "title": "Intern, Logistics (Winter 2027)",
@@ -1959,7 +1959,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.bombardier.com/job/Intern%2C-Government-and-Industry-Affairs-%28Winter-2027%29/15965-en_US": {
           "title": "Intern, Government and Industry Affairs (Winter 2027)",
@@ -2556,7 +2556,7 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
@@ -2721,8 +2721,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
           "missed_runs": 0
@@ -2997,7 +2997,7 @@
       }
     },
     "Broadcom": {
-      "failures": 4,
+      "failures": 0,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
