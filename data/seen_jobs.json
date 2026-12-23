@@ -49,7 +49,7 @@
           "country": "Canada",
           "first_seen": "2026-11-03",
           "last_seen": "2026-12-23",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.qualcomm.com/careers/job/446721229661": {
           "title": "FY27 Intern - PAL Firmware Development Internship - Canada (16 months)",
@@ -216,7 +216,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 65,
+      "failures": 66,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -449,7 +449,7 @@
       "seen": {}
     },
     "Semtech": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692": {
           "title": "Quality Engineering Intern",
@@ -478,7 +478,7 @@
       }
     },
     "AMD": {
-      "failures": 65,
+      "failures": 66,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -495,7 +495,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "OPG": {
@@ -640,11 +640,11 @@
       }
     },
     "NXP": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 10,
+      "failures": 11,
       "seen": {}
     },
     "Fortinet": {
@@ -834,7 +834,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
           "title": "Field Service Intern-Western Canada",
@@ -996,7 +996,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 7,
+      "failures": 8,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1042,7 +1042,7 @@
       }
     },
     "Intel": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": {
           "title": "Compiler Engineering Graduate Intern",
@@ -1055,7 +1055,7 @@
       }
     },
     "Aptiv": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704357": {
           "title": "Engineering Intern",
@@ -1149,7 +1149,7 @@
       }
     },
     "Cadence": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2": {
           "title": "Analog/Mixed-Signal IC Design Co-Op/Intern (Summer 2026) / Stage/Co-Op en Conception de CI Analogiques/Signal Mixte (Été 2026)",
@@ -1162,7 +1162,7 @@
       }
     },
     "Analog Devices": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
@@ -1470,7 +1470,7 @@
       }
     },
     "ecobee": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960": {
           "title": "Intern Engineering",
@@ -1483,7 +1483,7 @@
       }
     },
     "D-Wave": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Lumentum": {
@@ -1523,7 +1523,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Corporate-Sustainability-ON/1454470533": {
           "title": "Student Intern, Corporate Sustainability",
@@ -1749,15 +1749,15 @@
       }
     },
     "ABB": {
-      "failures": 12,
+      "failures": 13,
       "seen": {}
     },
     "CAE": {
-      "failures": 12,
+      "failures": 13,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1778,7 +1778,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 12,
+      "failures": 13,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1895,7 +1895,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://jobs.bombardier.com/job/Intern%2C-Logistics-%28Winter-2027%29/16158-en_US": {
           "title": "Intern, Logistics (Winter 2027)",
@@ -1959,7 +1959,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Government-and-Industry-Affairs-%28Winter-2027%29/15965-en_US": {
           "title": "Intern, Government and Industry Affairs (Winter 2027)",
@@ -2355,7 +2355,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2597,7 +2597,7 @@
       }
     },
     "Micron": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2997,7 +2997,7 @@
       }
     },
     "Broadcom": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
