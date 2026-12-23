@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 53,
+      "failures": 54,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 53,
+      "failures": 54,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -988,7 +988,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 14,
+      "failures": 15,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1029,7 +1029,7 @@
           "country": "",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-22",
-          "missed_runs": 3
+          "missed_runs": 0
         }
       }
     },
@@ -1475,7 +1475,7 @@
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1750,11 +1750,11 @@
       }
     },
     "ABB": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "CAE": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1779,7 +1779,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1889,14 +1889,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-22",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Brand-Marketing-%28Winter-2027%29/16138-en_US": {
-          "title": "Intern, Brand Marketing (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-22",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Continuous-Improvement-%28Winter-2027%29/16148-en_US": {
           "title": "Intern, Continuous Improvement (Winter 2027)",
@@ -2557,15 +2549,15 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
@@ -2698,8 +2690,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2730,8 +2722,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-22",
           "missed_runs": 0
@@ -2806,7 +2798,7 @@
           "country": "United States",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-22",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
           "title": "Intern - Next Gen HBM Platform Arch",
