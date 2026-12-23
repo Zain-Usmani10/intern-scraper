@@ -154,8 +154,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-23",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 67,
+      "failures": 68,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 67,
+      "failures": 68,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -488,8 +488,7 @@
     },
     "Teledyne": {
       "failures": 0,
-      "seen": {},
-      "broken_runs": 1
+      "seen": {}
     },
     "OPG": {
       "failures": 0,
@@ -637,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 12,
+      "failures": 13,
       "seen": {}
     },
     "Fortinet": {
@@ -981,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 9,
+      "failures": 10,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1463,12 +1462,12 @@
           "country": "Canada",
           "first_seen": "2026-12-18",
           "last_seen": "2026-12-23",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
     "D-Wave": {
-      "failures": 7,
+      "failures": 8,
       "seen": {}
     },
     "Lumentum": {
@@ -1726,11 +1725,11 @@
       }
     },
     "ABB": {
-      "failures": 14,
+      "failures": 15,
       "seen": {}
     },
     "CAE": {
-      "failures": 14,
+      "failures": 15,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1755,7 +1754,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 14,
+      "failures": 15,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -1865,14 +1864,6 @@
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
           "missed_runs": 0
-        },
-        "https://jobs.bombardier.com/job/Intern%2C-Continuous-Improvement-%28Winter-2027%29/16148-en_US": {
-          "title": "Intern, Continuous Improvement (Winter 2027)",
-          "location": "Dorval, QC, CAN, H4S 1Y9",
-          "country": "Canada",
-          "first_seen": "2026-11-05",
-          "last_seen": "2026-12-23",
-          "missed_runs": 3
         },
         "https://jobs.bombardier.com/job/Intern%2C-Logistics-%28Winter-2027%29/16158-en_US": {
           "title": "Intern, Logistics (Winter 2027)",
@@ -2658,8 +2649,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
           "missed_runs": 0
@@ -2698,8 +2689,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
           "missed_runs": 0
