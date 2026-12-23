@@ -154,16 +154,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-23",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-23",
           "missed_runs": 0
@@ -216,7 +216,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 60,
+      "failures": 61,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -478,7 +478,7 @@
       }
     },
     "AMD": {
-      "failures": 60,
+      "failures": 61,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -644,7 +644,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Fortinet": {
@@ -996,7 +996,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1037,7 +1037,7 @@
           "country": "",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-23",
-          "missed_runs": 2
+          "missed_runs": 3
         }
       }
     },
@@ -1483,7 +1483,7 @@
       }
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1495,10 +1495,9 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 0
+          "missed_runs": 1
         }
-      },
-      "broken_runs": 1
+      }
     },
     "Celestica": {
       "failures": 0,
@@ -1759,11 +1758,11 @@
       }
     },
     "ABB": {
-      "failures": 7,
+      "failures": 8,
       "seen": {}
     },
     "CAE": {
-      "failures": 7,
+      "failures": 8,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1788,7 +1787,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 7,
+      "failures": 8,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2143,7 +2142,7 @@
       }
     },
     "Ciena": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2534,8 +2533,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
           "missed_runs": 0
@@ -2558,15 +2557,15 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-23",
@@ -2607,7 +2606,7 @@
       }
     },
     "Micron": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2999,7 +2998,7 @@
       }
     },
     "Broadcom": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
