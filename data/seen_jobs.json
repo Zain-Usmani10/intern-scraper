@@ -183,7 +183,7 @@
           "country": "Canada",
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-23",
-          "missed_runs": 0
+          "missed_runs": 1
         },
         "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31": {
           "title": "RF Engineering Intern (May 2027) (8-16 months)",
@@ -207,7 +207,7 @@
           "country": "Canada",
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -216,7 +216,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 61,
+      "failures": 62,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -478,7 +478,7 @@
       }
     },
     "AMD": {
-      "failures": 61,
+      "failures": 62,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -644,7 +644,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "Fortinet": {
@@ -940,7 +940,8 @@
           "last_seen": "2026-12-23",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Skyworks": {
       "failures": 0,
@@ -996,7 +997,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 3,
+      "failures": 4,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1030,14 +1031,6 @@
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-23",
           "missed_runs": 0
-        },
-        "https://altera.wd1.myworkdayjobs.com/Altera/job/Haifa-Israel/Engineering-Compute-student_R03491": {
-          "title": "Engineering Compute student",
-          "location": "2 Locations",
-          "country": "",
-          "first_seen": "2026-12-22",
-          "last_seen": "2026-12-23",
-          "missed_runs": 3
         }
       }
     },
@@ -1483,7 +1476,7 @@
       }
     },
     "D-Wave": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Lumentum": {
@@ -1495,7 +1488,7 @@
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-23",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -1758,11 +1751,11 @@
       }
     },
     "ABB": {
-      "failures": 8,
+      "failures": 9,
       "seen": {}
     },
     "CAE": {
-      "failures": 8,
+      "failures": 9,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1787,7 +1780,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 8,
+      "failures": 9,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2142,7 +2135,7 @@
       }
     },
     "Ciena": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2160,7 +2153,8 @@
           "last_seen": "2026-12-23",
           "missed_runs": 0
         }
-      }
+      },
+      "broken_runs": 1
     },
     "Nokia": {
       "failures": 0,
@@ -2606,7 +2600,7 @@
       }
     },
     "Micron": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2998,7 +2992,7 @@
       }
     },
     "Broadcom": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
