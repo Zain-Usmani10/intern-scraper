@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 75,
+      "failures": 76,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 75,
+      "failures": 76,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 3,
+      "failures": 4,
       "seen": {}
     },
     "Fortinet": {
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1014,14 +1014,6 @@
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-24",
           "missed_runs": 0
-        },
-        "https://altera.wd1.myworkdayjobs.com/Altera/job/Haifa-Israel/Engineering-Compute-student_R03491": {
-          "title": "Engineering Compute student",
-          "location": "2 Locations",
-          "country": "",
-          "first_seen": "2026-12-23",
-          "last_seen": "2026-12-24",
-          "missed_runs": 3
         }
       }
     },
@@ -1458,7 +1450,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 15,
+      "failures": 16,
       "seen": {}
     },
     "Lumentum": {
@@ -1716,11 +1708,11 @@
       }
     },
     "ABB": {
-      "failures": 3,
+      "failures": 4,
       "seen": {}
     },
     "CAE": {
-      "failures": 22,
+      "failures": 23,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1737,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 22,
+      "failures": 23,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2093,14 +2085,6 @@
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-24",
           "missed_runs": 0
-        },
-        "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Program-Manager--Learning-Enablement---Early-Career-Development_R031982": {
-          "title": "Program Manager, Learning Enablement & Early-Career Development",
-          "location": "Ottawa",
-          "country": "",
-          "first_seen": "2026-12-15",
-          "last_seen": "2026-12-23",
-          "missed_runs": 3
         }
       }
     },
@@ -2640,8 +2624,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -2672,8 +2656,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -2956,7 +2940,7 @@
       }
     },
     "Broadcom": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
