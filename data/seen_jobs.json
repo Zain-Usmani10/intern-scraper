@@ -154,8 +154,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 78,
+      "failures": 79,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 78,
+      "failures": 79,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "Fortinet": {
@@ -826,7 +826,7 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
           "title": "Field Service Intern-Western Canada",
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 3,
+      "failures": 0,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1021,7 +1021,7 @@
           "country": "",
           "first_seen": "2026-12-24",
           "last_seen": "2026-12-24",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1039,7 +1039,7 @@
       }
     },
     "Aptiv": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704357": {
           "title": "Engineering Intern",
@@ -1416,7 +1416,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-24",
@@ -1429,7 +1429,7 @@
       "seen": {}
     },
     "Groq": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Sanctuary AI": {
@@ -1454,11 +1454,11 @@
       }
     },
     "ecobee": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "D-Wave": {
-      "failures": 18,
+      "failures": 0,
       "seen": {}
     },
     "Lumentum": {
@@ -1716,11 +1716,11 @@
       }
     },
     "ABB": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "CAE": {
-      "failures": 25,
+      "failures": 26,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1745,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 25,
+      "failures": 26,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2298,7 +2298,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2499,7 +2499,7 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "3 Locations",
+          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
@@ -2507,8 +2507,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -2540,7 +2540,7 @@
       }
     },
     "Micron": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2632,8 +2632,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -2664,8 +2664,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
           "missed_runs": 0
