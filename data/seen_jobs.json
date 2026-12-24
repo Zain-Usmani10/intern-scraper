@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 82,
+      "failures": 83,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 82,
+      "failures": 83,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 10,
+      "failures": 11,
       "seen": {}
     },
     "Fortinet": {
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 3,
+      "failures": 4,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1021,7 +1021,7 @@
           "country": "",
           "first_seen": "2026-12-24",
           "last_seen": "2026-12-24",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1429,7 +1429,7 @@
       "seen": {}
     },
     "Groq": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Sanctuary AI": {
@@ -1454,11 +1454,11 @@
       }
     },
     "ecobee": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "D-Wave": {
-      "failures": 3,
+      "failures": 0,
       "seen": {}
     },
     "Lumentum": {
@@ -1716,11 +1716,11 @@
       }
     },
     "ABB": {
-      "failures": 10,
+      "failures": 11,
       "seen": {}
     },
     "CAE": {
-      "failures": 29,
+      "failures": 30,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1745,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 29,
+      "failures": 30,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2491,8 +2491,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Irvine, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -2540,7 +2540,7 @@
       }
     },
     "Micron": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2948,7 +2948,7 @@
       }
     },
     "Broadcom": {
-      "failures": 3,
+      "failures": 0,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
