@@ -146,8 +146,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 76,
+      "failures": 77,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 76,
+      "failures": 77,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "Fortinet": {
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1446,15 +1446,15 @@
       }
     },
     "ecobee": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "D-Wave": {
-      "failures": 16,
+      "failures": 17,
       "seen": {}
     },
     "Lumentum": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Celestica": {
@@ -1708,15 +1708,15 @@
       }
     },
     "ABB": {
-      "failures": 4,
+      "failures": 5,
       "seen": {}
     },
     "CAE": {
-      "failures": 23,
+      "failures": 24,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01883260": {
           "title": "Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student",
@@ -1737,7 +1737,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 23,
+      "failures": 24,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2076,7 +2076,7 @@
       }
     },
     "Ciena": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302": {
           "title": "Services Academy Intern",
@@ -2290,7 +2290,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
           "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
@@ -2415,7 +2415,7 @@
       }
     },
     "Marvell (US)": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1": {
           "title": "Switch Architecture Intern, MS - Summer 2027",
@@ -2532,7 +2532,7 @@
       }
     },
     "Micron": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
@@ -2940,7 +2940,7 @@
       }
     },
     "Broadcom": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
