@@ -146,16 +146,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-24",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 72,
+      "failures": 73,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 72,
+      "failures": 73,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -487,7 +487,7 @@
       "seen": {}
     },
     "Teledyne": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "OPG": {
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Fortinet": {
@@ -826,14 +826,14 @@
       "seen": {}
     },
     "Hitachi Rail": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kelowna-British-Columbia-Canada/Field-Service-Intern-Western-Canada_R0147271": {
           "title": "Field Service Intern-Western Canada",
           "location": "Kelowna, British Columbia, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187": {
@@ -841,7 +841,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/Stagiaire-en-administration---t-2027---Administrative-Intern---Summer-2027_R0145352": {
@@ -849,7 +849,7 @@
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stoney-Creek-Ontario-Canada/Improvement-Project-Implementation-Intern_R0146693": {
@@ -857,7 +857,7 @@
           "location": "Stoney Creek, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electrical-Component-Engineering-Intern--Winter-2027--16months-_R0145359": {
@@ -865,7 +865,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/Stagiaire-d-t-2027---Saint-Laurent-2027-Summer-Intern---Saint-Laurent_R0143629": {
@@ -873,7 +873,7 @@
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Stagiaire-d-t-2027---Varennes-2027-Summer-Intern---Varennes_R0143628": {
@@ -881,7 +881,7 @@
           "location": "Varennes, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern--Fall-2026--16-months-_R0139829": {
@@ -889,7 +889,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Saint-Laurent-Quebec-Canada/HVDC-Intern---Electrical-Engineering_R0077925": {
@@ -897,7 +897,7 @@
           "location": "Saint-Laurent, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-04",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Varennes-Quebec-Canada/Logistique-et-gestion-des-inventaires-Logistics-and-Inventory-Management-Intern_R0150385": {
@@ -905,7 +905,7 @@
           "location": "Varennes, Quebec, Canada",
           "country": "Canada",
           "first_seen": "2026-11-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Network-Design-Intern--Winter-2027--4months-_R0146650": {
@@ -913,7 +913,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-12-15",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electro-Mechanical-Engineering-Intern_R0141181": {
@@ -921,7 +921,7 @@
           "location": "Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-12-15",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         }
       }
@@ -980,14 +980,14 @@
       }
     },
     "4AG Robotics": {
-      "failures": 14,
+      "failures": 0,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
           "location": "Salmon Arm, British Columbia, Canada",
           "country": "Canada",
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         }
       }
@@ -1021,7 +1021,7 @@
           "country": "",
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-24",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1454,11 +1454,11 @@
       }
     },
     "ecobee": {
-      "failures": 2,
+      "failures": 0,
       "seen": {}
     },
     "D-Wave": {
-      "failures": 12,
+      "failures": 13,
       "seen": {}
     },
     "Lumentum": {
@@ -1716,11 +1716,11 @@
       }
     },
     "ABB": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "CAE": {
-      "failures": 19,
+      "failures": 20,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1745,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 19,
+      "failures": 20,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2100,7 +2100,7 @@
           "country": "",
           "first_seen": "2026-12-15",
           "last_seen": "2026-12-23",
-          "missed_runs": 1
+          "missed_runs": 2
         }
       }
     },
@@ -2431,14 +2431,14 @@
       }
     },
     "Marvell (US)": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1": {
           "title": "Switch Architecture Intern, MS - Summer 2027",
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006": {
@@ -2446,7 +2446,7 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1": {
@@ -2454,7 +2454,7 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Design-For-Test-Intern--MS---Summer-2027_2603788-1": {
@@ -2462,7 +2462,7 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877-1": {
@@ -2470,7 +2470,7 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
@@ -2478,7 +2478,7 @@
           "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513": {
@@ -2486,7 +2486,7 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148-1": {
@@ -2494,7 +2494,7 @@
           "location": "Chandler, AZ",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
@@ -2502,7 +2502,7 @@
           "location": "2 Locations",
           "country": "",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
@@ -2510,7 +2510,7 @@
           "location": "3 Locations",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
@@ -2518,7 +2518,7 @@
           "location": "3 Locations",
           "country": "",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1": {
@@ -2526,7 +2526,7 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-18",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571": {
@@ -2534,7 +2534,7 @@
           "location": "Irvine, CA",
           "country": "United States",
           "first_seen": "2026-12-18",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1": {
@@ -2542,20 +2542,20 @@
           "location": "Santa Clara, CA",
           "country": "United States",
           "first_seen": "2026-12-18",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         }
       }
     },
     "Micron": {
-      "failures": 2,
+      "failures": 0,
       "seen": {
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
           "title": "Intern - TSE, DRAM",
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814": {
@@ -2563,7 +2563,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341": {
@@ -2571,7 +2571,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379": {
@@ -2579,7 +2579,7 @@
           "location": "San Jose, CA",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794": {
@@ -2587,7 +2587,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SSD-Architecture-Modeling_JR113803": {
@@ -2595,7 +2595,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440": {
@@ -2603,7 +2603,7 @@
           "location": "Manassas, VA - Fab 6",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---SSD-Hardware-Engineering_JR114232": {
@@ -2611,7 +2611,7 @@
           "location": "Longmont-MAX- Office, CO",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115380": {
@@ -2619,7 +2619,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115379": {
@@ -2627,7 +2627,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838": {
@@ -2635,15 +2635,15 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR110452": {
@@ -2651,7 +2651,7 @@
           "location": "Richardson, TX",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111821": {
@@ -2659,7 +2659,7 @@
           "location": "Richardson, TX",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Albany-NY/Intern---Semiconductor-Research---Technology-Development_JR110876": {
@@ -2667,7 +2667,7 @@
           "location": "Albany, NY",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
@@ -2675,15 +2675,15 @@
           "location": "2 Locations",
           "country": "",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Technology-Physical-Design-and-Block-Level-PPA-Optimization_JR109584": {
@@ -2691,7 +2691,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111814": {
@@ -2699,7 +2699,7 @@
           "location": "Richardson, TX",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Technology-DTCO---PPA-Assessment-Engineer_JR109582": {
@@ -2707,7 +2707,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Process-Integration_JR110655": {
@@ -2715,7 +2715,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Planar-DRAM-CMP_JR108060": {
@@ -2723,7 +2723,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Advanced-DRAM-Process-Integration_JR107205": {
@@ -2731,7 +2731,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Pathfinding--DRAM-Dry-Etch_JR107347": {
@@ -2739,7 +2739,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-17",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
@@ -2747,7 +2747,7 @@
           "location": "Folsom, CA",
           "country": "United States",
           "first_seen": "2026-12-18",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703": {
@@ -2755,7 +2755,7 @@
           "location": "San Jose, CA",
           "country": "United States",
           "first_seen": "2026-12-18",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Advanced-TEM-Analysis-for-Semiconductor-Characterization-Intern---Summer-2027_JR120911": {
@@ -2763,7 +2763,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-21",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704": {
@@ -2771,7 +2771,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017": {
@@ -2779,7 +2779,7 @@
           "location": "Folsom, CA",
           "country": "United States",
           "first_seen": "2026-12-23",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333": {
@@ -2787,7 +2787,7 @@
           "location": "Boise, ID - Main Site",
           "country": "United States",
           "first_seen": "2026-12-23",
-          "last_seen": "2026-12-23",
+          "last_seen": "2026-12-24",
           "missed_runs": 0
         }
       }
