@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 96,
+      "failures": 97,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 96,
+      "failures": 97,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Fortinet": {
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1429,7 +1429,7 @@
       "seen": {}
     },
     "Groq": {
-      "failures": 19,
+      "failures": 20,
       "seen": {}
     },
     "Sanctuary AI": {
@@ -1458,7 +1458,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 11,
+      "failures": 12,
       "seen": {}
     },
     "Lumentum": {
@@ -1716,11 +1716,11 @@
       }
     },
     "ABB": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "CAE": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1745,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2467,8 +2467,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
           "missed_runs": 0
@@ -2672,8 +2672,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
           "missed_runs": 0
