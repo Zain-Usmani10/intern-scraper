@@ -154,8 +154,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-25",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 97,
+      "failures": 98,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 97,
+      "failures": 98,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Fortinet": {
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1021,7 +1021,7 @@
           "country": "",
           "first_seen": "2026-12-24",
           "last_seen": "2026-12-25",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1429,7 +1429,7 @@
       "seen": {}
     },
     "Groq": {
-      "failures": 20,
+      "failures": 21,
       "seen": {}
     },
     "Sanctuary AI": {
@@ -1458,7 +1458,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 12,
+      "failures": 13,
       "seen": {}
     },
     "Lumentum": {
@@ -1716,11 +1716,11 @@
       }
     },
     "ABB": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "CAE": {
-      "failures": 3,
+      "failures": 4,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1745,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 3,
+      "failures": 4,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2467,8 +2467,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
           "missed_runs": 0
@@ -2499,7 +2499,7 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
           "title": "IC Validation Engineer Intern, MS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; Westlake Village, CA",
+          "location": "3 Locations",
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
@@ -2507,8 +2507,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
           "missed_runs": 0
@@ -2664,8 +2664,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
           "missed_runs": 0
