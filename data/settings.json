@@ -79,6 +79,17 @@
       "hbm",
       "system engineer",
       "hardware engineering"
+    ],
+    "internship": [
+      "intern",
+      "interns",
+      "internship",
+      "internships",
+      "co-op",
+      "co-ops",
+      "stagiaire",
+      "summer analyst",
+      "summer associate"
     ]
   },
   "internship_filter": {

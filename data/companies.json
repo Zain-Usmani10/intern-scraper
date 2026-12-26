@@ -1720,7 +1720,92 @@
       "countries": [
         "United States"
       ],
-      "title_group": "hardware"
+      "title_group": "internship"
+    }
+  },
+  {
+    "name": "Jane Street (US)",
+    "method": "greenhouse",
+    "params": {
+      "board": "janestreet"
+    },
+    "verified": {
+      "date": "2026-12-26",
+      "status": "pass",
+      "all_jobs": 212,
+      "reported_total": 212,
+      "internships": 5,
+      "internships_in_locations": 0
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "internship"
+    }
+  },
+  {
+    "name": "IMC (US)",
+    "method": "greenhouse",
+    "params": {
+      "board": "imc"
+    },
+    "verified": {
+      "date": "2026-12-26",
+      "status": "pass",
+      "all_jobs": 141,
+      "reported_total": 141,
+      "internships": 13,
+      "internships_in_locations": 1
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "internship"
+    }
+  },
+  {
+    "name": "Hudson River Trading (US)",
+    "method": "greenhouse",
+    "params": {
+      "board": "wehrtyou"
+    },
+    "verified": {
+      "date": "2026-12-26",
+      "status": "pass",
+      "all_jobs": 80,
+      "reported_total": 80,
+      "internships": 5,
+      "internships_in_locations": 0
+    },
+    "filters": {
+      "countries": [
+        "United States"
+      ],
+      "title_group": "internship"
+    }
+  },
+  {
+    "name": "Akuna Capital",
+    "method": "greenhouse",
+    "params": {
+      "board": "akunacapital"
+    },
+    "verified": {
+      "date": "2026-12-26",
+      "status": "pass",
+      "all_jobs": 31,
+      "reported_total": 31,
+      "internships": 1,
+      "internships_in_locations": 0
+    },
+    "filters": {
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "title_group": "internship"
     }
   }
 ]

@@ -782,5 +782,37 @@
     "status": "added",
     "method": "greenhouse",
     "reason": "Same board as Optiver; US hardware roles only. User confirmed it takes Canadian interns."
+  },
+  {
+    "name": "Jane Street (US)",
+    "careers_url": "https://www.janestreet.com/join-jane-street/open-roles/",
+    "entered": "2026-12-26",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Same board as Jane Street; US internships. Tracker lists its US intern roles as offering sponsorship."
+  },
+  {
+    "name": "IMC (US)",
+    "careers_url": "https://www.imc.com/us/search-careers",
+    "entered": "2026-12-26",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Same board as IMC; US internships. Intern form asks about TN and J-1 sponsorship; the Research Analyst posting says none is offered."
+  },
+  {
+    "name": "Hudson River Trading (US)",
+    "careers_url": "https://www.hudsonrivertrading.com/careers/",
+    "entered": "2026-12-26",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Same board as Hudson River Trading; US internships. Its US immigration role covers TN and J-1."
+  },
+  {
+    "name": "Akuna Capital",
+    "careers_url": "https://akunacapital.com/careers",
+    "entered": "2026-12-26",
+    "status": "added",
+    "method": "greenhouse",
+    "reason": "Intern form says it will sponsor any qualified candidate, including TN."
   }
 ]

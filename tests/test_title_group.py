@@ -35,6 +35,15 @@ class TitleGroup(unittest.TestCase):
         kept = self.kept({"countries": ["Canada", "United States"]})
         self.assertEqual(kept, {"https://x/1", "https://x/2", "https://x/3", "https://x/4"})
 
+    def test_internship_group_drops_recruiter_and_full_time(self):
+        place = {"locations": ["Chicago, IL, United States"]}
+        jobs = {"https://x/a": {"title": "Quantitative Research Intern", **place},
+                "https://x/b": {"title": "Campus Recruiter, Technology", **place},
+                "https://x/c": {"title": "Campus Full Time 2027 - Software Developer", **place},
+                "https://x/d": {"title": "Software Engineering Internship", **place}}
+        rules = {"filters": {"countries": ["United States"], "title_group": "internship"}}
+        self.assertEqual(set(filters.apply_filters(jobs, rules, self.settings)), {"https://x/a", "https://x/d"})
+
     def test_design_titles_kept(self):
         titles = ["Design Engineering Intern (CCE2)", "Synthesis and STA Intern, BS", "Microarchitecture Intern",
                   "Verilog Developer Intern", "Digital Logic Design Intern", "GPU Design Engineer Intern",
