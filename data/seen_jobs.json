@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 101,
+      "failures": 102,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 101,
+      "failures": 102,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Fortinet": {
@@ -980,14 +980,14 @@
       }
     },
     "4AG Robotics": {
-      "failures": 5,
+      "failures": 0,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
           "location": "Salmon Arm, British Columbia, Canada",
           "country": "Canada",
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-25",
+          "last_seen": "2026-12-28",
           "missed_runs": 0
         }
       }
@@ -1416,7 +1416,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-28",
@@ -1429,7 +1429,7 @@
       "seen": {}
     },
     "Groq": {
-      "failures": 24,
+      "failures": 25,
       "seen": {}
     },
     "Sanctuary AI": {
@@ -1458,7 +1458,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 16,
+      "failures": 17,
       "seen": {}
     },
     "Lumentum": {
@@ -1618,7 +1618,7 @@
           "country": "Canada",
           "first_seen": "2026-11-26",
           "last_seen": "2026-12-25",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Commodity-Management-Associate-ON/1454884433": {
           "title": "Student Intern, Commodity Management Associate",
@@ -1720,7 +1720,7 @@
       "seen": {}
     },
     "CAE": {
-      "failures": 7,
+      "failures": 0,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1745,7 +1745,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 1,
+      "failures": 0,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2306,7 +2306,7 @@
           "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-25",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120": {
           "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
@@ -2491,8 +2491,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1": {
           "title": "Analog Layout Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Irvine, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-28",
           "missed_runs": 0
@@ -2507,8 +2507,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "3 Locations",
-          "country": "",
+          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-28",
           "missed_runs": 0
@@ -2664,8 +2664,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2026-12-28",
           "missed_runs": 0
