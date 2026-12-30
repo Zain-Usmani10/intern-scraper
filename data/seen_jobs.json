@@ -146,16 +146,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-30",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "Canada, Toronto; Canada, Remote; Canada",
-          "country": "Canada",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-02",
           "last_seen": "2026-12-30",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 134,
+      "failures": 135,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 134,
+      "failures": 135,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1408,7 +1408,7 @@
       "seen": {
         "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Brampton-Ontario-Canada/Intern--Technical-Sales---Consulting--Canada-_R26-5965-2": {
           "title": "Intern, Technical Sales & Consulting (Canada)",
-          "location": "4 Locations",
+          "location": "Brampton, Ontario, Canada; Cambridge, Ontario, Canada; Toronto, Ontario, Canada",
           "country": "Canada",
           "first_seen": "2026-11-05",
           "last_seen": "2026-12-30",
@@ -1450,7 +1450,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 3,
+      "failures": 4,
       "seen": {}
     },
     "Lumentum": {
@@ -1700,11 +1700,11 @@
       }
     },
     "ABB": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "CAE": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1729,7 +1729,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lockheed Martin Canada": {
