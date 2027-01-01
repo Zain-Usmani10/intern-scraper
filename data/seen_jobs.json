@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 158,
+      "failures": 159,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 158,
+      "failures": 159,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Fortinet": {
@@ -858,7 +858,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-31",
-          "missed_runs": 1
+          "missed_runs": 2
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electrical-Component-Engineering-Intern--Winter-2027--16months-_R0145359": {
           "title": "Electrical Component Engineering Intern (Summer 2027, 16months)",
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 1,
+      "failures": 2,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1458,7 +1458,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Lumentum": {
@@ -1708,11 +1708,11 @@
       }
     },
     "ABB": {
-      "failures": 22,
+      "failures": 23,
       "seen": {}
     },
     "CAE": {
-      "failures": 9,
+      "failures": 10,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1737,7 +1737,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 1,
+      "failures": 2,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2656,8 +2656,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935": {
           "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician",
-          "location": "Boise, ID - ID1; Manassas, VA - Fab 6; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
