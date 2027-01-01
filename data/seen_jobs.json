@@ -154,8 +154,8 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 159,
+      "failures": 160,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 159,
+      "failures": 160,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "Fortinet": {
@@ -858,7 +858,7 @@
           "country": "Canada",
           "first_seen": "2026-11-04",
           "last_seen": "2026-12-31",
-          "missed_runs": 2
+          "missed_runs": 3
         },
         "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electrical-Component-Engineering-Intern--Winter-2027--16months-_R0145359": {
           "title": "Electrical Component Engineering Intern (Summer 2027, 16months)",
@@ -980,7 +980,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 2,
+      "failures": 3,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1458,7 +1458,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "Lumentum": {
@@ -1708,11 +1708,11 @@
       }
     },
     "ABB": {
-      "failures": 23,
+      "failures": 24,
       "seen": {}
     },
     "CAE": {
-      "failures": 10,
+      "failures": 11,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1737,7 +1737,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 2,
+      "failures": 3,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2451,8 +2451,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -2491,8 +2491,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Functional-Validation-Intern--BS---Summer-2027_2604514-1": {
           "title": "Functional Validation Intern, BS - Summer 2027",
-          "location": "Westborough, MA; Boise, ID; Santa Clara, CA",
-          "country": "United States",
+          "location": "3 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -2648,8 +2648,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
-          "country": "United States",
+          "location": "2 Locations",
+          "country": "",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -2924,7 +2924,7 @@
       }
     },
     "Broadcom": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Astera Labs Early Career (US)": {
