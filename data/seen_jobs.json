@@ -146,16 +146,16 @@
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1": {
           "title": "Deep Learning Software Engineering Intern - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2027-01-01",
           "missed_runs": 0
         },
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": {
           "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Canada, Toronto; Canada, Remote; Canada",
+          "country": "Canada",
           "first_seen": "2026-12-02",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -208,7 +208,7 @@
       "seen": {}
     },
     "Garmin": {
-      "failures": 170,
+      "failures": 171,
       "seen": {
         "https://careers.garmin.com/jobs/20080": {
           "title": "Software Engineer Intern - Aviation Web Development",
@@ -470,7 +470,7 @@
       }
     },
     "AMD": {
-      "failures": 170,
+      "failures": 171,
       "seen": {
         "https://careers.amd.com/careers-home/jobs/113610": {
           "title": "University Recruiting Coordinator (Contract)",
@@ -636,7 +636,7 @@
       "seen": {}
     },
     "BlackBerry QNX": {
-      "failures": 3,
+      "failures": 0,
       "seen": {}
     },
     "Fortinet": {
@@ -972,7 +972,7 @@
       }
     },
     "4AG Robotics": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077": {
           "title": "Robotics Software Co-op Student (Winter 2027)",
@@ -1013,7 +1013,7 @@
           "country": "",
           "first_seen": "2026-12-30",
           "last_seen": "2027-01-01",
-          "missed_runs": 0
+          "missed_runs": 1
         }
       }
     },
@@ -1138,7 +1138,7 @@
       }
     },
     "Analog Devices": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447": {
           "title": "Product Engineering (Prod Dev) Intern",
@@ -1450,7 +1450,7 @@
       "seen": {}
     },
     "D-Wave": {
-      "failures": 0,
+      "failures": 1,
       "seen": {}
     },
     "Lumentum": {
@@ -1700,11 +1700,11 @@
       }
     },
     "ABB": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "CAE": {
-      "failures": 5,
+      "failures": 6,
       "seen": {}
     },
     "Pratt & Whitney Canada": {
@@ -1729,7 +1729,7 @@
       }
     },
     "Thales Canada": {
-      "failures": 6,
+      "failures": 7,
       "seen": {}
     },
     "Lockheed Martin Canada": {
@@ -2282,7 +2282,7 @@
       }
     },
     "NVIDIA (US)": {
-      "failures": 0,
+      "failures": 1,
       "seen": {
         "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120": {
           "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
@@ -2399,7 +2399,7 @@
       }
     },
     "Marvell (US)": {
-      "failures": 1,
+      "failures": 0,
       "seen": {
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1": {
           "title": "Switch Architecture Intern, MS - Summer 2027",
@@ -2443,8 +2443,8 @@
         },
         "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461": {
           "title": "Firmware Engineer Intern, BS - Summer 2027",
-          "location": "2 Locations",
-          "country": "",
+          "location": "Santa Clara, CA; Westlake Village, CA; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -2608,8 +2608,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763": {
           "title": "Intern - Semiconductor Global Category Supplier Management",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - North Office; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
@@ -2640,8 +2640,8 @@
         },
         "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295": {
           "title": "Intern - DRAM ARCHITECTURE",
-          "location": "2 Locations",
-          "country": "",
+          "location": "San Jose, CA; Boise, ID - Main Site; United States of America",
+          "country": "United States",
           "first_seen": "2026-12-17",
           "last_seen": "2027-01-01",
           "missed_runs": 0
